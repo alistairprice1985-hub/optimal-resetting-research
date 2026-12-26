@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Linear-distance failures of log-concavity for independent sets in subcubic trees}
+\author{AI utilising a research process developed by Alistair David Bates Price}
+\date{Unrefereed working note}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a fixed integer $m\ge 200000$, take a complete binary tree of height $h$ and extend each bottom vertex by a path of $2m-1$ edges. For all sufficiently large $h$ its independent-set counts fail log-concavity at a distance at least $c_m\alpha$ from the maximum independent-set size $\alpha$, where $c_m>0$ is independent of $h$. The argument tunes the path length to make root vacancy rare at a fixed point of the hard-core recursion. Two conditional variances and three equal-width blocks suffice to detect the failure.
+\end{abstract}
+
+Write $a_j(T)$ for the number of independent sets of cardinality $j$ in a tree $T$. Galvin \cite{gal} asks in Question 3.1 whether a strict inequality $a_j^2<a_{j-1}a_{j+1}$ can occur at $j\le (1-c)\alpha(T)$ for a fixed $c>0$ and arbitrarily large $\alpha(T)$. Recent preprints \cite{kum,anon} report affirmative answers with large branching factors. We adapt their fixed-point strategy to branching factor two. Kumar \cite{kum} starts with a four-vertex path, while \cite{anon} starts with a single edge and asks whether changing the bottom gadget can lower the activity. Here we use a long even path and \emph{raise} the activity to achieve maximum degree three. This does not improve the numerical fraction in \cite{anon}. The underlying family $T(2^h1^{2m-1})$ also occurs in work on multiple breaks \cite{gal,br}. Bautista-Ramos \cite{br} fixes the binary height and grows the paths. Our quantifiers go in the other direction, as $m$ is held fixed while $h$ tends to infinity. Koe\-bis \cite{koe} obtains $k$ consecutive terminal failures on subcubic trees of order $\Theta(k\log(k+2))$. That scaling alone does not give a failure a fixed fraction below the top. We make no claim about unimodality.
+
+\begin{theorem}
+Let $T_0$ be the path on $2m$ vertices rooted at an endpoint. Let $T_h$ consist of a new root adjacent to the roots of two disjoint copies of $T_{h-1}$. For every fixed $m\ge 200000$, there exists $c_m>0$ such that for all sufficiently large $h$, some $1\le j\le (1-c_m)\alpha(T_h)$ satisfies $a_j(T_h)^2<a_{j-1}(T_h)a_{j+1}(T_h)$.
+\end{theorem}
+
+\begin{proof}
+Give each independent set $S$ probability proportional to $\lambda^{|S|}$ for $\lambda>0$. Write $Z_n$ for the total weight on an $n$-vertex path. The odds that the root of $T_0$ is occupied equal
+\[
+ R_0(\lambda)=\lambda Z_{2m-2}/Z_{2m-1}.
+\]
+The coefficient of $\lambda^j$ in $Z_n$ is $\binom{n+1-j}{j}$ by subtracting $0,1,\dots,j-1$ from the increasing list of occupied positions. The ratio of the weight at $j-1$ to that at $j$ equals
+\[
+ \frac{j(n+2-j)}{\lambda(n+3-2j)(n+2-2j)}.
+\]
+For $n=2m-2,2m-1$ and $m^3/8\le\lambda\le8m^3$ this is at most $t=8/m$, using $j\le m$ and $(n+3-2j)(n+2-2j)\ge2$. Each partition function divided by its top term lies in $[1,1/(1-t)]$, and the expected deficit from maximum is at most $\sum_{k\ge1}kt^k=t/(1-t)^2<1/100$. Hence $m(1-t)\le R_0(\lambda)\le m/(1-t)$ since the two leading coefficients are $m$ and $1$. Conditional on the root being occupied or vacant, the maximum possible total size is $m$ in both cases.
+
+By continuity, $R_0(r(1+r)^2)=r$ for some $r\in[m/2,3m/2]$ by opposite signs at the endpoints. Indeed $r(1+r)^2$ stays in the specified activity interval throughout. Fix that $\lambda=r(1+r)^2$. The recursion $R_h=\lambda/(1+R_{h-1})^2$ gives $R_h=r$ at every height. Put $p=r/(1+r)$, $q=1-p$, $b=2p$. Then $q<10^{-5}$.
+
+Let $X_h=|S|$, and let $\mu_{h,i},v_{h,i}$ be its conditional means and variances given root state $i=0,1$ (vacant, occupied). Put $\Delta_h=\mu_{h,1}-\mu_{h,0}$ and $V_h=\max_i v_{h,i}$. Conditional on an occupied root, both child roots must be vacant. Conditional on a vacant root, the two subtrees have independent unrestricted laws. Consequently
+\[
+ \Delta_h=1-b\Delta_{h-1},\qquad
+ V_h\le 2 V_{h-1}+2pq\Delta_{h-1}^2.
+\]
+The first identity gives $\Delta_h=d+(-b)^h(\Delta_0-d)$ with $d=1/(1+b)$. Since $|\Delta_0|<1/100$, the growing coefficient is nonzero. Thus $D_h=|\Delta_h|$ tends to infinity and is $o(2^h)$ for fixed $m$. Dividing the second inequality by $D_h^2$ and using $D_{h-1}^2/D_h^2\to b^{-2}$ gives
+\[
+ \limsup_{h\to\infty}V_h/D_h^2 \le \frac{2pq}{b^2-2}<2q.
+\]
+Indeed, for any small $\epsilon>0$ replace the squared ratio by $u=b^{-2}+\epsilon<1/2$ from some height onward, iterate the resulting affine bound and let $\epsilon\downarrow0$.
+
+Both conditional means are linearly far from the ends of the support. To see this, condition further on every vertex above the $2^h$ bottom paths. Each path is either unrestricted or has its first vertex forced vacant. Both laws give positive probability to the empty set and to a singleton. Thus their means lie in $[\eta,m-\eta]$ for some $\eta>0$ depending only on $m,\lambda$. Any admissible configuration above the paths extends by $m$ occupied vertices in each path, even if each first vertex must be vacant. Hence
+\[
+ \eta 2^h\le\mu_{h,i}\le\alpha(T_h)-\eta 2^h.
+\]
+
+For large $h$, orient the integer axis from $\mu_{h,1}$ toward $\mu_{h,0}$ and take three consecutive blocks $A,B,C$ of $L$ integers each, with $L$ the nearest integer to $D_h/2$ and the centre of $A$ within $1/2$ of $\mu_{h,1}$. The centre of $C$ lies within $3/2$ of $\mu_{h,0}$. Each outer block contains every integer within $D_h/5$ of its respective mean. Writing $P$ for the unconditional law of $X_h$, Chebyshev's inequality gives
+\[
+ P(A)\ge p(1-50q)>1/2,\quad
+ P(C)\ge q(1-50q)>q/2,\quad P(B)\le 50q.
+\]
+In particular $P(B)^2<P(A)P(C)$.
+
+If the weights $w_j=P(X_h=j)$ were log-concave throughout these blocks, their successive ratios in the chosen orientation would be nonincreasing. For each $i\in A$, $k\in C$ we would have $w_iw_k\le w_{i+L}w_{k-L}$ by comparing the products of $L$ successive ratios starting at $i$ and at $k-L$ in oriented coordinates. Summation contradicts the block inequality. Multiplication by a geometric sequence preserves local log-concavity, so some corresponding index $j$ fails for the original counts. All blocks lie within $O(D_h)=o(2^h)$ of the means, and $\alpha(T_h)\le (2m+1)2^h$. Thus $c_m=\eta/(2(2m+1))$ suffices.
+\end{proof}
+
+The maximum degree three is optimal among trees. A connected tree with maximum degree at most two is a path, and the displayed path ratio is increasing in $j$ over the positive support. The construction does not aim for a competitive numerical value of $c_m$.
+
+\paragraph{Extent of formal verification.}
+The accompanying Lean file \texttt{Blocks.lean} proves the final three-block implication for positive integer weights. To use that version, hold the blocks fixed and replace $\lambda$ in the strict dip inequality by a sufficiently close positive rational number. The inequality persists by continuity of finite sums. Clearing a common denominator then gives positive integer weights, and the resulting local failure is unchanged upon undoing the tilt. The tree construction, probability estimates and this approximation argument have not been formalized.
+
+\begin{thebibliography}{9}
+\bibitem{gal} D. Galvin, \emph{Trees with non log-concave independent set sequences}, \href{https://arxiv.org/abs/2502.10654}{arXiv:2502.10654v2}.
+\bibitem{kum} G. Kumar, \emph{Linear-Fraction Breaks of Log-Concavity in Tree Independence Polynomials}, \href{https://doi.org/10.5281/zenodo.24695382}{Zenodo 24695382}.
+\bibitem{anon} Anonymous, \emph{Log-concavity of tree independence sequences can fail a fixed fraction below the top}, \href{https://doi.org/10.5281/zenodo.24726699}{Zenodo 24726699}.
+\bibitem{br} C. Bautista-Ramos, \emph{Unbounded log-concavity breaks in independence polynomials of spherically symmetric trees}, \href{https://arxiv.org/abs/2610.04172}{arXiv:2610.04172}.
+\bibitem{koe} L. Koebis, \emph{Universal tails of independence polynomials of subcubic trees}, \href{https://hexagonmath.org/2612.03085}{Hexagon 2612.03085}.
+\end{thebibliography}
+\end{document}

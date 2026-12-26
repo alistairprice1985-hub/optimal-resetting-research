@@ -1,0 +1,21 @@
+restart/check_phases.py
+N= 3, minimum endpoint weight approximately 0.24707794
+N= 4, minimum endpoint weight approximately 0.12457271
+N= 5, minimum endpoint weight approximately 0.062495232
+N= 6, minimum endpoint weight approximately 0.031248212
+N= 7, minimum endpoint weight approximately 0.015624993
+N= 8, minimum endpoint weight approximately 0.0078124927
+N= 9, minimum endpoint weight approximately 0.00390625
+N=10, minimum endpoint weight approximately 0.001953125
+N=11, minimum endpoint weight approximately 0.0009765625
+N=12, minimum endpoint weight approximately 0.00048828125
+N=13, minimum endpoint weight approximately 0.00024414062
+
+trees/Blocks.lean
+'Blocks.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+restart/Restart.lean
+'Restart.stateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.sharpEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'perturbationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
