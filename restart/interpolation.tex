@@ -1,0 +1,69 @@
+\section{A single generator for prescribed crossings}
+The fixed generator gives more freedom than a single critical exponent.
+Write $d=N-1\ge 1$, $\varepsilon=16^{-d}$, $a=1+(-1)^{d+1}\varepsilon$
+and $D=(r+a)(r+2)^d$. Use the same serial chain as above, with one
+rate-$a$ stage and then $d$ rate-2 stages.
+\begin{theorem}
+For every polynomial $P$ of degree at most $d$ satisfying
+\[
+ P(-1)=(-1)^d,\qquad \sum_{j=0}^d |[r^j]P| \le 3,
+\]
+one can choose a strictly positive starting distribution, affine in the
+coefficients of $P$, such that
+\[
+ M(r)-1=\frac{\varepsilon P(r)}{A(r)},\qquad
+ A(r)=\frac{D(r)-\varepsilon r P(r)}{1+r}>0\quad (r\ge0).
+\]
+For $d=1$ take $\varepsilon=16^{-2}$ instead.
+\end{theorem}
+\begin{proof}
+The normalization cancels the pole at $-1$. The triangular basis in
+the serial-chain construction gives unique affine weights summing to one.
+To prove positivity, set $F=A/D$, $z=2/(2+r)$, $g=2-z+(a-1)z$ and
+$F_0=z/(2-z)$. If $P(r)=\sum p_jr^j$, then
+\[
+ g(F-F_0)=-\frac{2\varepsilon z(1-z)}{2-z}
+ \sum_{j=0}^{d}p_j(1-z)^j(z/2)^{d-j}.
+\]
+Hence $\|F-F_0\|_1\le 12\varepsilon 2^d/(1-\varepsilon)<2^{-d}$,
+since $12<4^d(1-16^{-d})$ for $d\ge2$ and the smaller perturbation
+works for $d=1$. The same first-$d$ coefficient and final-weight
+argument proves positivity. The restart formula now gives the result,
+including $r=0$ by continuity.
+\end{proof}
+For example, let $\xi_1,\ldots,\xi_d$ be any nonnegative finite numbers,
+with repetitions allowed. Set
+\[
+ P(r)=\prod_{i=1}^d\frac{r-\xi_i}{1+\xi_i}.
+\]
+The coefficient norm is one because the coefficients alternate in sign.
+Thus \emph{one fixed chain for each size} can prescribe all $d$ crossings
+or tangencies of the unit level, with multiplicity, through its initial
+law alone. When $d=2k$, taking each of $k$ distinct positive points
+twice gives exactly those global minima. For $d=2k+1$, adding one
+root at zero gives those minima together with zero. These state counts
+are minimal for a nonconstant objective by the degree bound, since an
+interior minimum has even multiplicity and a boundary minimum has
+multiplicity at least one.
+
+There is also a converse for the full-dimensional control of the contact
+polynomial. On the affine hyperplane $P(-1)=(-1)^d$, the map to the
+weights is injective, since equal transforms give equal $P$. Both affine
+spaces have dimension $d$, so the map is an affine isomorphism onto the
+hyperplane of signed weights summing to one. Positivity restricts this
+space to a simplex containing the entire specified norm ball in the
+normalization hyperplane. This is a statement about signed weights
+before imposing positivity.
+
+Taking $P(r)=r[r^{d-1}-t(1+r)]$ for $d\ge2$ recovers our original
+family. To obtain a transition with another power, fix $1\le j<d$
+and use $P(r)=r^d-t r^j(1+r)$ for $|t|\le1$. The global minimizer
+for small positive $t$ satisfies
+\[
+ r_*(t)\sim (jt/d)^{1/(d-j)} .
+\]
+Indeed it must have negative gap, hence $0<r_*^{d-j}<t(1+r_*)$
+and $r_*<1$ for $t<1/2$. After setting $r=t^{1/(d-j)}x$ and dividing
+the gap by $\varepsilon t^{d/(d-j)}$, the limiting profile on $[0,2]$
+is $(x^d-x^j)/A(0,0)$. Its unique minimizer gives the assertion by
+the compactness argument above.

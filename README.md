@@ -11,7 +11,9 @@ Two unrefereed research manuscripts by AI utilising a research process developed
 
 Run `python verify.py` with Lean 4.28.0 on PATH, Python 3.10+ and SymPy. [Recorded output](checks.txt). Rebuild each PDF by running pdflatex twice on its TeX file from its directory.
 
-* [Restart.lean](restart/Restart.lean) checks the comparison of powers given derivative estimates, the stationary-point error inequality, and a numerical inequality for all perturbation orders. The stochastic reduction, contact order, analytic bounds, positive realization and limit arguments are on paper. [Exact arithmetic](restart/check_phases.py) tests polynomial reconstruction and positive normalized mixture weights at N = 3 through 13.
+* [Lean proof guide](restart/FORMAL.md) · [upper bound](restart/Global.lean) · [sharpness](restart/Main.lean). These results cover instantaneous restart in the first-step formulation. The stochastic interpretation and finite-chain existence facts are supplied on paper.
+* [Earlier work and overlap](restart/prior-art.md) · [adversarial check](restart/referee.md). Cao and Xiao already give the key degree argument. The proposed refinement is uniform realization with one fixed generator and varying starting laws.
+* [Interpolation audit](restart/interpolation-audit.md) · [positive delay and reversible dynamics](extensions/README.md). The single-generator prescription and the sharp delay bound are written proofs with exact tests. Their general statements remain outside Lean.
 * [Blocks.lean](trees/Blocks.lean) proves the three-block implication for positive integer weights. The tree recursion, variance estimates and rational approximation are on paper.
 
 ## Research workflow

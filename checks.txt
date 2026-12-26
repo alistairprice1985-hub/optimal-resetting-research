@@ -1,3 +1,42 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PASS Blocks 'Blocks.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Mixture 'Mixture.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixture.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Restart 'Restart.stateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.sharpEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'perturbationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Sharp 'Sharp.globalMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.relativeError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.zeroStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Upper
+PASS Compact 'Upper.polyCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Contact
+PASS Degree 'Degree.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Degree.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Mean 'Upper.meanOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Transform 'Mixture.objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Affine 'Mixture.laplaceMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixture.affineOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixture.affineObjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Factor
+PASS Bounds 'Upper.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bridge 'Bridge.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.atMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Chain 'Chain.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Serial 'Serial.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS FirstStep 'FirstStep.cramer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstStep.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstStep.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS SerialAffine 'Serial.affineFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Attainment 'Upper.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Global 'FirstStep.globalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Renewal 'Upper.uniqueMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Main 'FirstStep.globalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper.serialSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean modules checked 22
 restart/check_phases.py
 N= 3, minimum endpoint weight approximately 0.24707794
 N= 4, minimum endpoint weight approximately 0.12457271
@@ -10,12 +49,39 @@ N=10, minimum endpoint weight approximately 0.001953125
 N=11, minimum endpoint weight approximately 0.0009765625
 N=12, minimum endpoint weight approximately 0.00048828125
 N=13, minimum endpoint weight approximately 0.00024414062
-
-trees/Blocks.lean
-'Blocks.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-restart/Restart.lean
-'Restart.stateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Restart.sharpEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
-'perturbationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
-
+restart/check_interpolation.py
+PASS: 1402 exact polynomial identities across 38 orders.
+All affine weights strictly positive on the entire specified polytope at each order.
+extensions/stress.py
+serial 3 passed
+serial 4 passed
+serial 5 passed
+serial 6 passed
+serial 7 passed
+serial 8 passed
+serial 9 passed
+reversible 3 passed
+reversible 4 passed
+reversible 5 passed
+reversible 6 passed
+reversible 7 passed
+reversible 8 passed
+reversible 9 passed
+fee 2 passed
+fee 3 passed
+fee 4 passed
+fee 5 passed
+fee 6 passed
+fee 7 passed
+fee 8 passed
+fee 9 passed
+delay 2 passed
+delay 3 passed
+delay 4 passed
+delay 5 passed
+delay 6 passed
+delay 7 passed
+delay 8 passed
+delay 9 passed
+restart/check_endpoints.py
+Passed 80 endpoint choices and 1880 exact rational evaluations, N=3 through N=42

@@ -1,7 +1,7 @@
 # A sharp bound on how an optimal Poisson restart rate can approach zero
 
 **Research note for independent review**  
-Derived by AI utilising a research process developed by Alistair David Bates Price. Priority has not been established. No machine verification of this theorem is claimed.
+Derived by AI utilising a research process developed by Alistair David Bates Price. Priority has not been established. See the [revised paper](physics.pdf), [formal scope](FORMAL.md) and [updated prior-art audit](prior-art.md). This note covers the original instantaneous restart claim only. Cao and Xiao already use the key degree bound.
 
 ## Statement
 

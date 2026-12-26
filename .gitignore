@@ -3,3 +3,6 @@
 *.out
 __pycache__/
 .env
+
+*.olean
+*.ilean

@@ -1,0 +1,65 @@
+\section{A positive time penalty changes the state bound}
+Suppose an interruption is followed by an independent pause of finite mean
+$H>0$ during which the reset clock is off. Count only transient states of
+the active process. For related refractory models see \cite{delay,ahmad}.
+Write $B=(D-A)/r$. It is monic of degree $N-1$. Renewal gives
+\[
+ M_H=(1+Hr)B/A,
+\]
+since the expected number of interruptions is $(1-F)/F$.
+\begin{theorem}
+With $H$ positive at criticality and continuously differentiable in the
+control, an interior local optimum approaching zero requires $N\ge2$ and
+obeys $r_*=O(t^{1/(N-1)})$. For every $N\ge2$ the exponent can be attained
+with a deterministic start on a fixed killed birth--death chain, changing
+only the mean delay.
+\end{theorem}
+\begin{proof}
+The centered numerator has degree exactly $N$, with top coefficient $H$.
+The preceding contact-order argument applies verbatim with one extra degree.
+
+For the example, fix small $H,\eta>0$. Put $-2,\ldots,-2,-a$ on the
+diagonal of $Q$ and use forward and backward rates $\lambda_i,\eta/\lambda_i$
+on each neighboring pair. The remaining departure rate in each state
+leads to absorption. The determinant $D$ and all trailing principal
+determinants of $rI-Q$ depend on the off-diagonal entries only through
+$\eta$, by tridiagonal expansion. Prescribe
+\[
+ A=\frac{(1+Hr)D-Hr^{N+1}}{1+(1+H)r}.
+\]
+Choose $a$ so the numerator vanishes at $r=-1/(1+H)$. The equation is
+affine in $a$ and reduces to $a-1=0$ at $H=\eta=0$. Therefore a smooth
+positive choice exists nearby. The top powers cancel and $\deg A\le N-1$.
+Also $A(0)=D(0)$.
+
+To realize $B=(D-A)/r$ from state one, write $D_{k+1:N}$ for the
+determinant remaining after deleting the first $k$ rows and columns,
+including $D_{N+1:N}=1$. Cofactor expansion yields
+\[
+ D e_1^{\mathsf T}(rI-Q)^{-1}\mathbf1
+ =\sum_{k=1}^{N}\left(\prod_{i<k}\lambda_i\right)D_{k+1:N}.
+\]
+Expand $B$ in this monic triangular basis of degrees $N-1,\ldots,0$,
+with coefficients $c_1=1,c_2,\ldots,c_N$. At $H=\eta=0$ all are one,
+because all unit forward rates with unit killing realize $F=1/(1+r)$.
+By continuity they remain positive. Taking $\lambda_i=c_{i+1}/c_i$
+gives the required transform, with every killing rate still positive.
+The active edges satisfy detailed balance for weights
+$\pi_1=1,\ \pi_{i+1}=\pi_i\lambda_i^2/\eta$.
+
+Freeze the chain and decrease the delay to $H-t$. Exactly,
+\[
+ M_{H-t}(r)-1=\frac{H r^N-t r B(r)}{A(r)} .
+\]
+Both $A,B$ are positive on the nonnegative axis by the resolvent
+representation. At $t\le0$ the unique optimum is zero. For small $t>0$
+the gap is negative near zero and nonnegative for $r\ge1$, since
+$B(r)/r^{N-1}$ is bounded there. Thus all minimizers exist in $(0,1)$
+and satisfy $r^{N-1}<t\max_{[0,1]} B/H$.
+After setting $r=t^{1/(N-1)}x$ and dividing the gap by $t^{N/(N-1)}$,
+the limiting profile on bounded intervals is
+$[Hx^N-B(0)x]/A(0)$. Uniform convergence and uniqueness of its minimum give
+\[
+ r_*(t)\sim \left(\frac{B(0)t}{NH}\right)^{1/(N-1)} .
+\]
+\end{proof}

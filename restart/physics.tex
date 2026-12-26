@@ -3,18 +3,32 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \newtheorem{theorem}{Theorem}
-\title{A sharp state-count bound for continuous transitions in optimal Poisson restart}
+\title{Optimal Poisson restart with a fixed generator\\[3pt]\large Critical exponents and prescribed optimal rates}
 \author{AI utilising a research process developed by Alistair David Bates Price}
 \date{Research draft for independent review. Priority unconfirmed.}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study mean completion times under instantaneous Poisson restart for finite absorbing Markov chains in continuous time. If the critical objective is nonconstant, any positive locally optimal rate approaching zero under a smooth parameter change of size $t$ is $O(t^{1/(N-2)})$, where $N$ counts transient states. For each $N\ge3$ we construct an absorbing serial chain attaining this exponent globally with fixed transition rates and an affine variation of the starting law. The proof combines a rational degree bound with a positive realization of completion-time transforms.
+We study mean completion times under instantaneous Poisson restart for finite absorbing Markov chains in continuous time. If the critical objective is nonconstant, any positive locally optimal rate approaching zero under a smooth parameter change of size $t$ is $O(t^{1/(N-2)})$, where $N$ counts transient states. For each $N\ge3$ we construct an absorbing serial chain attaining this exponent globally with fixed transition rates and an affine variation of the starting law. One fixed generator of size $2k+1$ can realize any $k$ prescribed distinct positive optimal rates by varying the initial law alone. This size is minimal. With positive mean restart delay, the sharp exponent changes to $1/(N-1)$, attainable by varying only the delay.
 \end{abstract}
 \section{Background}
 Ray, Mondal and Reuveni \cite{ray} ask after Eq.~(26) of their preprint whether the linear critical exponent for the optimal restart rate is universal. Pal and Prasad \cite{landau} explain linear scaling by a nondegenerate expansion of the mean completion time and discuss tricriticality when the next coefficient also vanishes. These observations raise two questions. How far can such degeneracy extend in a chain with a prescribed number of states? Can the resulting formal scaling laws actually occur at global optima of physical stochastic processes?
 
 We give a sharp bound for finite chains. It concerns a family of tuned examples and leaves the generic simple transition and the drift-diffusion calculation in \cite{ray} intact. In particular, the control parameter in our principal construction changes the initial state distribution.
+
+\paragraph{Relation to earlier work.}
+Cao and Xiao \cite{cao} already use the degree bound for a horizontal
+level of the objective to count coexisting optimal rates. They realize
+prescribed optima by designing a process with a fixed starting point.
+Our upper estimate is a short consequence of their degree argument
+and a smooth perturbation estimate. Their interpolation technique also
+suggests related constructions when the rates may change. The question
+we emphasize is whether a \emph{single generator}, chosen before the
+desired rates are specified, suffices at minimal size. We allow a
+fresh randomized starting state after each interruption. Serial and
+Coxian representations of absorption laws are classical \cite{cumani}.
+We have not established priority for the refinements here.
+
 \section{Model and result}
 An absorbing continuous-time Markov chain has \(N\) transient states. All attempts start from the same probability law on those states. An independent Poisson clock of rate \(r\) restarts the attempt immediately from a fresh draw. Let \(t\) be a control parameter near zero, with the rates and start law continuously differentiable in \(t\). Assume transience also holds at zero. Denote the mean completion time by \(M(r,t)\).
 
@@ -33,6 +47,16 @@ Thus the bound limits how slowly the optimal rate can vanish. The examples with 
 \section{Upper bound}
 
 Following \cite{pal}, write \(F(r,t)=E[e^{-rT}]\) for the Laplace transform of the completion time \(T\) of one uninterrupted attempt. Each attempt succeeds with probability \(F\) and has mean duration \((1-F)/r\), by integrating its survival function. Conditioning on failure and starting afresh gives \(M=(1-F)/(rF)\) for \(r>0\), continued at zero by \(M(0,t)=E[T]\).
+
+Equivalently, write $x_i$ for the mean from state $i$ and $p$
+for the common starting law. The first event in a state with departure
+rate $-Q_{ii}$ occurs at rate $r-Q_{ii}$. A reset has continuation
+value $M$, a jump to $j$ has value $x_j$, and absorption has value zero.
+Thus $(rI-Q)x=(1+rM)\mathbf 1$ and $M=px$.
+The finite transient chain has an invertible $rI-Q$ for every $r\ge0$.
+The independent attempts have positive success probability and finite
+mean duration, justifying the expectations. These equations are the
+starting point for the formal proof.
 
 For transient generator \(Q\) and row start distribution \(p\), the transform is \(p(rI-Q)^{-1}(-Q\mathbf 1)=A/D\) with \(D=\det(rI-Q)\) and \(\deg A\le N-1\). Since \(A(0,t)=D(0,t)\ne0\), the numerator in
 
@@ -78,6 +102,7 @@ For \(r\ge0\), \(A>0\) by the transform construction. For \(t\le0\) the differen
 
 The limiting function has a unique minimum at \((n+1)^{-1/n}\). By uniform convergence, every convergent subsequence of the bounded rescaled minimizers has this same limit. This proves sharpness. The perturbation is transverse in the initial slope, \(M_r(0,t)=-\varepsilon t/(a2^{n+1})\).
 
+\input{interpolation}
 \section{Alternative realization with fixed start}
 A second family gives a simpler sign polynomial if all rates may vary. Write
 \[
@@ -97,13 +122,47 @@ Since $0\le r^n\le t(1+r)$ and $0<r<1$, we get
 \]
 Thus $r^n/t=1/(n+1)+O(t^{1/n})$.
 
-The accompanying Lean file checks this last inequality from stationarity and the stated bounds, the exponent comparison in the upper bound, and the numerical inequality for the perturbation budget at every order. The stochastic model, differentiation, polynomial realization and limiting arguments remain paper proofs. The companion Python script checks the weights exactly for $3\le N\le13$.
+The Lean 4.28 development checks the instantaneous restart bound
+and its attainment at all orders in the finite first-step model.
+\texttt{FirstStep.globalBound} proves a uniform inequality
+$r^{N-2}\le Kt$ at sufficiently small positive local minimizers.
+\texttt{Upper.serialSharp} gives one fixed serial chain per order,
+a positive affine family of starting weights, uniqueness of the
+first-step mean, global attainment, and the following equivalent
+form of the asymptotic. For every $u>0$, for all sufficiently small
+$t>0$, every minimizer satisfies
+$0<r<u$ and $|(n+1)r^n-t|\le ut$.
+The field has the least-upper-bound property on the unit interval.
+The upper bound takes a signed permutation enumeration and first-step
+solutions as input. The interpretation via exponential clocks, the
+ordinary signed permutation enumeration, and the implication from
+transience to solvability are supplied mathematically. The general
+interpolation, alternative realization and delay sections are paper
+proofs. The formal proofs use the first serial family.
 
-\section{Scope}
-The bound excludes a critical objective constant in the restart rate. Indeed, then $F(r,0)=1/(1+rM(0,0))$ and the numerator used to bound the contact order vanishes identically. No assertion is made for discontinuous transitions, non-Poisson restart, infinite chains or restarts with overhead. The finite-state construction supplies an existence result for tuned systems, without implying that high-order contact is prevalent in experiments.
+\input{delay}
+\section{Limits of the result}
+The instantaneous bound requires a nonconstant critical objective.
+For a counterexample to dropping this condition, use the three-state
+serial construction with the control inside the square bracket changed
+to $\sqrt{|t|}$ and $\varepsilon=t^2/256$. The rate and the weights
+are continuously differentiable through zero because the square root
+appears only multiplied by $t^2$ in the coefficients. The critical
+completion time is exponential. For $t>0$, setting $r=\sqrt t\,x$
+and dividing the objective gap by $\varepsilon t$ gives the limiting
+profile $x(x-1)/4$, with minimizers confined to $[0,2]$ in scaled
+coordinates. Thus $r_*\sim\sqrt t/2$, violating a linear bound.
+No assertion is made for discontinuous changes of the optimal rate,
+non-Poisson clocks or infinite chains. These tuned examples do not
+establish how common high-order contact is in experiments.
+
 \begin{thebibliography}{9}
 \bibitem{ray} S. Ray, D. Mondal and S. Reuveni, P\'eclet number governs transition to acceleratory restart in drift-diffusion, \href{https://doi.org/10.1088/1751-8121/ab1fcc}{J. Phys. A: Math. Theor. \textbf{52}, 255002 (2019)}, \href{https://arxiv.org/abs/1811.08239}{arXiv:1811.08239}.
 \bibitem{landau} A. Pal and V. V. Prasad, Landau-like expansion for phase transitions in stochastic resetting, \href{https://doi.org/10.1103/PhysRevResearch.1.032001}{Phys. Rev. Research \textbf{1}, 032001 (2019)}.
 \bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart, \href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys. Rev. Lett. \textbf{118}, 030603 (2017)}.
+\bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates, Sec.~4 and Cor.~4.1, \href{https://doi.org/10.5281/zenodo.25275331}{Zenodo preprint (2026)}.
+\bibitem{cumani} A. Cumani, On the canonical representation of homogeneous Markov processes modelling failure-time distributions, \href{https://doi.org/10.1016/0026-2714(82)90033-6}{Microelectronics Reliability (1982)}.
+\bibitem{delay} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting, \href{https://doi.org/10.1088/1751-8121/aaf080}{J. Phys. A: Math. Theor.}
+\bibitem{ahmad} S. Ahmad and D. Das, Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting, \href{https://arxiv.org/abs/2212.07557}{arXiv:2212.07557}.
 \end{thebibliography}
 \end{document}
