@@ -1,0 +1,11 @@
+[
+  {
+    "title": "How many optimal resetting rates can a Y-shaped diffusion have?",
+    "date": "2026-12-27",
+    "url": "https://www.alphaxiv.org/abs/2612.optimal-resetting-rates-y-shaped-diffusion",
+    "pdf": "https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e/junction/junction.pdf",
+    "commit": "0fc5fc0ccfe6d9997d19dc742855944d71b4b68e",
+    "sha256": "db215c5efe1409b1c7a6ebc6138e5abadf38911988559979573dcb0f9064884e",
+    "guide": "https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e/junction/FORMAL.md"
+  }
+]
