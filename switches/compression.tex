@@ -1,0 +1,115 @@
+\subsection{Compressing Brownian launch laws}
+\label{sec:compression}
+
+There is an independent bound in terms of how many optimal
+rates one wishes to preserve. The proof uses the extremal
+quadrature argument for a Chebyshev system \cite{ks}.
+
+\begin{theorem}\label{thm:compress}
+Take a compactly supported launch law on $(0,\infty)$ and
+specify $k$ distinct positive rates. There exists a law on at
+most $k+1$ positive sites with the same charged means at all
+the specified rates and no smaller charged mean anywhere else,
+simultaneously at every price. If the original support contains
+at least $k+1$ points, the inequality can be made strict away
+from the specified rates on the positive rate axis.
+\end{theorem}
+\begin{proof}
+Write the rates as $s_i^2$, and the original transform as
+$f(s)=\int e^{-st}\dd\mu(t)$. Enclose the support strictly
+inside $[a,b]\subset(0,\infty)$. If it has at most $k$ points
+there is nothing to prove. Use the $2k+1$ functions
+\[
+ 1,\quad e^{-s_i t},\quad t e^{-s_i t}\qquad(1\le i\le k)
+\]
+and adjoin $e^{-s_*t}$ with $s_*>0$ distinct from all $s_i$.
+Each list has the property that a nontrivial combination has
+fewer zeros than its length, with multiplicities. Indeed for
+any list of exponential polynomials comprising consecutive
+powers from degree zero at each real exponent, divide by one
+of the exponentials and differentiate. The resulting list
+loses one dimension at that exponent. Induction and Rolle's
+theorem give the property, including linear independence.
+
+Minimize the last moment over probability laws on $[a,b]$
+preserving the first list. Include the constant by normalization.
+The moment set in the remaining coordinates is the compact convex
+hull of the evaluation curve. The original moment vector is
+interior even in the enlarged set: a supporting hyperplane would
+give a nonzero function of constant weak sign vanishing at
+$k+1$ or more interior points, hence at least $2k+2$ zeros.
+At the minimizing vector a supporting hyperplane therefore has
+nonzero last coefficient, positive when the supporting function
+is oriented to be nonnegative, by comparison with the original
+vector. Thus an extremal law $\nu$ is supported on the zeros of
+$e^{-s_*t}-P_*(t)\ge0$, where $P_*$ belongs to the first span.
+
+Count each interior support point twice and each endpoint once.
+The resulting index is at most $2k+1$ by the zero count, so
+there are at most $k+1$ sites. The index is exactly $2k+1$.
+Otherwise impose these vanishing conditions in the first span
+and pad to $2k$ conditions by adding zeros or multiplicities at
+the left endpoint. A nontrivial solution exists, with exactly
+those zeros. All interior orders are even, so it gives a
+supporting hyperplane in the original moment set, impossible.
+
+For any $s>0$ interpolate $e^{-st}$ in the first span by $P_s$
+at these sites, matching also first derivatives at interior
+sites. The $2k+1$ conditions are nonsingular by the zero count.
+Fix any nonsite $t_0$ in the interval. As a function of $s$,
+\[
+ e^{-st_0}-P_s(t_0)
+\]
+belongs to an exponential polynomial list of length $2k+2$,
+one term from $t_0$ and the remaining terms from the data.
+It vanishes at zero and doubly at all $s_i$, by reproduction
+of the first span. At $s_*$ it is strictly positive since the
+supporting function already uses its full zero budget on the
+sites. Hence it is positive on the whole positive axis except
+at the $s_i$. Integrating in $t_0$ gives
+$\int e^{-st}\dd\nu(t)\le f(s)$, since both laws integrate
+$P_s$ identically. The original law has some mass off the
+sites by its interior moment vector. This proves the strict
+assertion as well, since the mean decreases strictly in the
+transform at fixed positive rate.
+\end{proof}
+
+\begin{theorem}\label{thm:three}
+Three sites suffice for every compatible Brownian pair in
+Theorem~\ref{thm:spacing}. This number is best possible.
+\end{theorem}
+\begin{proof}
+Apply Theorem~\ref{thm:compress} to the two unique optimizers
+constructed there. For sharpness take $x=1$, $y=2$, $C=10^5$
+and $D=C/4$. They satisfy the strict spacing condition.
+Suppose a two-site transform $f(s)=p e^{-as}+q e^{-bs}$
+works, where $0<a\le b$, $p,q>0$ and $p+q=1$. Allowing equal
+sites includes one-site laws. Write $f_i=f(i)$ and
+$h_i=-f'(i)/(f_i(1-f_i))$. Stationarity requires
+\[
+ h_1=2/(1+C),\qquad h_2=1/(1+C).
+\]
+The tilted mean at one gives $a\le h_1$. Also $b>2$ since
+$t e^{-t}\ge(1-e^{-t})/4$ on $[0,2]$ would otherwise give
+$h_1\ge1/4$. Applying this same inequality at $a$ yields
+\[
+ p(1-e^{-a})\le4h_1(1-f_1),\qquad 1-f_1\le2q,\qquad
+ 1-f_2\le(1+16h_1)q .
+\]
+Compare the score at one with its value at $s=1/b$. Writing
+$g=f(1/b)$, optimality implies
+\[
+ (b^2-1)f_1(1-g)\ge(1+C)(g-f_1)
+ \ge(1+C)q/5
+\]
+since $e^{-1}-e^{-2}>1/5$. Hence $b^2 f_1\ge(1+C)/10$ and
+$b\ge100$. But $a\le h_2(1-f_2)$ and $1-f_1\ge q(1-e^{-b})$
+now imply
+\[
+ h_1\le \frac{1+16h_1}{1-e^{-b}}h_2+
+          \frac{10b^3 e^{-b}}{(1+C)(1-e^{-b})}
+      <\frac32 h_2 ,
+\]
+using $e^b\ge b^7/7!$ for the last inequality. This contradicts
+$h_1=2h_2$.
+\end{proof}

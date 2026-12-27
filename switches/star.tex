@@ -1,0 +1,136 @@
+\subsection{A fixed launch state and strictly positive killing}
+\label{sec:star}
+
+The path construction allows the initial law to vary in the design.
+Here is an alternative with a prescribed point launch. It also gives a
+convergent procedure for finding the parameters from comparisons of
+one-variable maxima.
+
+\begin{theorem}\label{thm:star}
+Given a list of $k\ge1$ positive costs, including repetitions, there
+is a chain with $2k+1$ transient states and precisely that switching
+multiset, started and restarted at one fixed state. With $2k+2$ states
+one can additionally require every tied rate to be positive. In both
+cases the internal graph is strongly connected and every transient
+state has positive killing rate.
+\end{theorem}
+
+\begin{proof}
+Order the list as $c_1\le\cdots\le c_k$. Put $B=c_k$.
+For positive scales $a_i$ write $m_i=c_i a_i$ and put
+$T_1=\infty$, $T_{i+1}=d_i$ for positive cuts $d_i$.
+The extra state, when requested, uses $H=4B\tau$ with
+$0<\tau<\min_i a_i$. Otherwise set $H=0$ and still choose such a $\tau$.
+We use the following separation conditions:
+\begin{align*}
+ 4a_i&\le T_i,\qquad 10^6d_i\le a_i,\qquad
+ H+\sum_i m_i\le 10^{-3},\\
+ 10^6T_i\sum_{j<i} c_j/a_j&\le c_i\quad(i>1),\qquad
+ 10^6\left(H+\sum_{j>i}m_j\right)\le c_i d_i.
+\end{align*}
+To arrange them, fix $a_i$ and then $d_i$, proceeding in increasing
+index. Make $d_i$ small enough for the next condition involving
+$T_{i+1}$. Each new mass and finally $H$ can be made less than
+$1/(k+1)$ times each previously imposed mass budget, including the
+initial $10^{-3}$ budget.
+
+\paragraph{The chain.}
+Set $u=\tau/32$, $\kappa=8u$, and
+$\theta_i=3+2X_i$ with $X\in[0,1]^k$. The launch state is a hub
+with killing rate $\kappa(1+H+\sum_i\theta_i m_i)$.
+For each $i$ it jumps at rate $16m_i a_i$ to the first state
+of a pair. Both states have total exit rate $a_i$. Their respective
+killing rates are $(8-\theta_i)u$ and $(8+\theta_i)u$.
+The first jumps to the second at rate $a_i/2$. All remaining
+exit rates return to the hub. When $H>0$, the hub also jumps
+at rate $2H\tau$ to a state of exit rate $\tau$, killing rate
+$4u$, and return rate $\tau-4u$. The inequalities on $\tau$
+give strictly positive rates on all the indicated edges.
+
+For $r\ge0$ put
+\begin{align*}
+ b_i(r)&=m_i\frac{r^2}{(r+a_i)^2},\qquad
+ A(r)=\frac{Hr}{r+\tau},\\
+ E(r)&=1+\frac{2H\tau}{r+\tau}
+       +\sum_i16m_i a_i\frac{r+3a_i/2}{(r+a_i)^2}.
+\end{align*}
+In particular $1\le E\le1+2H+24\sum_i m_i\le17/16$.
+The score to maximize at price $C$ is
+\begin{equation}\label{eq:star-score}
+ V_X(C,r)=\frac{U(r)}{\kappa(1+Cr)}
+ =\frac{E(r)+A(r)+\sum_i\theta_i b_i(r)}{E(r)(1+Cr)} .
+\end{equation}
+To verify this formula let $M$ be the hub mean with free restart
+and let $x,y$ be the corresponding means from one pair, suppressing
+its index. First-step conditioning gives
+\begin{align*}
+ (r+a)(x-M)&=1-(8-\theta)uM+\tfrac a2(y-M),\\
+ (r+a)(y-M)&=1-(8+\theta)uM.
+\end{align*}
+Thus $16ma(M-x)$ is $(\kappa M-1)$ times the pair's summand in
+$E$, plus $\kappa M\theta(b-m)$. The extra state's contribution
+to the hub row is $(\kappa M-1)2H\tau/(r+\tau)+\kappa M(A-H)$.
+Adding the hub killing rate times $M$ and equating the sum to
+one gives $\kappa M(E+A+\sum_i\theta_i b_i)=E$, proving
+\eqref{eq:star-score}. If the extra state is present, then
+$A(\tau)=2B\tau>E(\tau)c_i\tau$, so $V_X(c_i,\tau)>V_X(c_i,0)$
+for every $i$ and every $X$.
+
+\paragraph{Local comparisons.}
+Fix $i$, use $c=c_i$, $a=a_i$, $d=d_i$, $m=m_i$, and write
+$V(r)=V_X(c,r)$. Compare the window $I=[a/4,4a]$ to $J=[0,d]$.
+Put $P(r)=H+\sum_{j\ne i} b_j(r)$. Since
+$b_j(r)\le\min(m_j,c_j r^2/a_j)$, separation gives
+\[
+ 10^6P(r)\le c(r+d)\quad(0\le r\le T_i).
+\]
+In particular $P\le10^{-5}cr$ for $d<r\le T_i$ and
+$P\le10^{-5}m$ for $0\le r\le4a$.
+The numerator of $V(r)-1$ is between
+$\theta_i b_i(r)-E(r)cr$ and
+$\theta_i b_i(r)+5P(r)-E(r)cr$.
+Off $I$ we have $b_i(r)\le4cr/25$, while everywhere
+$b_i(r)\le cr/4$. Thus every point in $[0,T_i]$ outside
+$I\cup J$ scores below $V(0)=1$, and when $X_i=0$ this
+holds also throughout $I$. On $J$, $b_i\le10^{-6}m$,
+so $V\le1+m/100$. At $X_i=1$, $b_i(a)=m/4$ gives
+$V(a)>1+m/100$, since $E(a)(1+ca)\le10$.
+
+\paragraph{Matching all comparisons.}
+Let $F_i(X)=\max_I V-\max_J V$. For two parameter vectors
+$X,Y$ write $D=X_i-Y_i\ge0$ and suppose $|X_j-Y_j|\le h$
+for $j\ne i$. Affine dependence in \eqref{eq:star-score}
+and the bound $1\le E(r)(1+cr)\le10$ on $[0,4a]$
+give
+\[
+ \frac{2D b_i(r)}{10}-2\cdot10^{-5}mh
+ \le V_X(c,r)-V_Y(c,r)
+ \le 2D b_i(r)+2\cdot10^{-5}mh .
+\]
+The difference of two maxima lies between the minimum and
+maximum of the pointwise difference. Use $m/25\le b_i\le m$
+on $I$ and $b_i\le10^{-6}m$ on $J$ to conclude
+\[
+ F_i(X)-F_i(Y)\ge m(4D-h)/1000,\qquad
+ F_i(X)-F_i(Y)\le4mD\quad(h=0).
+\]
+For each choice of the other coordinates there is therefore a
+unique $X_i$ giving $F_i=0$, by the face comparisons and
+continuity. The simultaneous map replacing each coordinate by
+this scalar solution contracts the supremum norm with factor
+at most $1/4$, by the lower inequality applied to two solutions.
+Iteration converges to a common solution.
+
+At this solution a maximizer on $[0,d_i]$ at cost $c_i$ is
+joined by a further maximizer in $I_i=[a_i/4,4a_i]$ on enlarging
+the domain to $[0,T_i]$. Proceed from $i=k$ downwards.
+A higher cost $C>c_i$ preserves all its earlier maximizers:
+for $r>d_i$ the multiplier $(1+c_i r)/(1+C r)$ is strictly
+smaller than at any earlier point, and at $c_i$ a point of
+$[0,d_i]$ already attains the enlarged maximum. Equal costs
+retain every old maximum and gain a new one. Thus the full
+domain has at least the requested multiplicities. The finite
+chain upper bound $\lfloor(N-1)/2\rfloor=k$ in both sizes
+excludes all extra ties. The test at $\tau$ excludes zero
+at every listed cost in the enlarged construction.
+\end{proof}

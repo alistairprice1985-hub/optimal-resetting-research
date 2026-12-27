@@ -1,0 +1,171 @@
+\subsection{The exact state count for two observations}
+\label{sec:two-size}
+
+There is a dimension-sensitive form of Theorem~\ref{thm:spacing}.
+It can require many states even though neither observation is a
+tie. In this subsection $x,y$ are the actual restart rates.
+
+\begin{theorem}\label{thm:dimension}
+Let $C>D>0$, $0<x<y$, and put
+\[
+ L=\frac{y+Dy^2-x-Cx^2}{y-x}.
+\]
+For $N\ge2$, a chain on at most $N$ transient states having
+$x,y$ as respective global optimizers exists if and only if
+$L>1/(N-1)$. If $L>0$, the minimum size is therefore
+$\lfloor 1/L\rfloor+2$. At the minimum size one can realize
+the two rates as unique optima on a path with reversible
+internal transitions, killing only at one end and a strictly
+positive launch law.
+\end{theorem}
+
+\begin{proof}
+A single state has constant $U$. For two states, $U$ is affine
+over a positive monic linear polynomial. In order to have a
+positive optimum it must be increasing. Thus up to a positive
+multiplier it takes the form
+\[
+ U(r)=u+\frac r{r+c},\qquad u,c>0.
+\]
+Stationarity at price $E$ requires
+$E=c/(r^2+u(r+c)^2)$, and any positive solution is the unique
+optimum by the sign of the derivative. Thus $Er^2$ increases
+strictly along the optimum as $r$ increases, giving $L>1$.
+Conversely if $Cx^2<Dy^2$ choose $c>Dy^2$ with
+\[
+ u=\frac{c/C-x^2}{(x+c)^2}=\frac{c/D-y^2}{(y+c)^2}.
+\]
+The first ratio is larger at $c=Dy^2$ and smaller for large $c$.
+To realize $U$, use killing rate $a$ at the first state, return
+rate $uc/a$ from the second to the first and forward rate
+$c+u+1-a-uc/a$ from the first to the second. Launch at the first
+with probability $(u+1)/a$. Taking $a$ just above $u+1$ gives
+strict positivity, and the resolvent gives exactly this $U$.
+
+\paragraph{A logarithmic slope bound for $N\ge3$.}
+Set $g=F/(1-F)=U/r$ and $h=-(\log g)'$. We claim
+\begin{equation}\label{eq:dispersion}
+ -h'(r)\ \ge\ \frac{h(r)^2}{N-1}
+ \qquad\text{whenever}\quad 0<h(r)<1/r .
+\end{equation}
+Use the conservative generator $G=Q+\kappa p$, so
+$g=p(rI-G)^{-1}\kappa$ by the resolvent identity.
+On a subset $S$ write $R^S=(rI-G_{SS})^{-1}$. The Schur
+complement at $i\in S$ gives, with $T=S\setminus\{i\}$,
+\[
+ R^S_{ii}=\frac1{r-G_{ii}-G_{iT}R^T G_{Ti}},\qquad
+ R^S_{ij}=R^S_{ii}\sum_{\ell\in T}G_{i\ell}R^T_{\ell j}
+ \quad(j\ne i).
+\]
+Empty products with the submatrix are interpreted as zero.
+Iterating gives a finite positive sum of products of at most
+$N$ diagonal factors, with constant weights and zero terms
+discarded. The denominator $d$ of each diagonal factor is
+positive, increasing and concave, since $R^T$ is entrywise the
+Laplace transform of a substochastic transition matrix.
+Thus for a factor $f=1/d$,
+$(\log f)''\ge ((\log f)')^2$. For a product of $j$ factors,
+put $m$ equal to its negative logarithmic derivative and $v$
+to its second logarithmic derivative. Then $v\ge m^2/j$
+by addition and Cauchy--Schwarz.
+
+Weight the products by their contributions divided by $g$ at
+this $r$. Differentiating the sum yields
+\[
+ h=\mathbb E m,\qquad -h'=\mathbb E\big[v+(m-h)^2\big].
+\]
+It suffices to show termwise
+\begin{equation}\label{eq:tangent}
+ v+(m-h)^2\ge(2hm-h^2)/(N-1).
+\end{equation}
+This follows immediately if $j<N$. For $j=N$ the diagonal
+factors telescope as ratios of principal minors to give
+$1/\det(rI-G)=1/(rB)$ by \eqref{eq:lap}. Write $b=B'/B>0$.
+The coefficient inequality $(B')^2\ge BB''/2$ proved above
+gives
+\[
+ m=1/r+b,\qquad v=1/r^2+b^2-B''/B\ge 1/r^2-b^2 .
+\]
+If $b\le1/(2r)$ the left side of \eqref{eq:tangent} is
+at least $1/r^2$, while the right side is at most
+$(1/r^2+2b/r)/(N-1)\le1/r^2$. Otherwise $m>3h/2$ and
+$m/h>N/(N-1)$. In this case even $v\ge m^2/N$ suffices:
+subtracting the right side of \eqref{eq:tangent} from
+$m^2/N+(m-h)^2$ gives
+\[
+ \frac{((N-1)m-Nh)((N+1)m-Nh)}{N(N-1)}\ge0 .
+\]
+This proves \eqref{eq:dispersion}.
+
+Now $J=1/h$ takes values $x+Cx^2$ and $y+Dy^2$ at the
+two observations. If $L\le1/(N-1)$, the line from
+$(x,J(x))$ of slope $1/(N-1)$ stays strictly above the
+diagonal throughout $[x,y]$. Since $J'\ge1/(N-1)$ wherever
+$J(r)>r$, a first intersection with the diagonal is impossible.
+Integrating forces equality throughout the interval. But $J$
+is rational, and $J(r)\sim r$ at zero by $g=U/r$ and $U(0)>0$.
+It cannot agree on an interval with an affine function of
+slope less than one. This proves necessity.
+
+\paragraph{Attaining the dimension threshold.}
+Suppose $0<L<1$. Put $m=\lfloor1/L\rfloor+1$, $A=x+Cx^2$,
+$B_*=y+Dy^2$ and $q=(y-x)/A$. Choose positive $b_j$ for
+$j=1,\ldots,m$ such that
+\[
+ \sum_j b_j=1,\qquad
+ \sum_j\frac{b_j}{1+qb_j}=\frac{1}{1+qL}.
+\]
+Indeed $1/m<L<1$ places the desired value strictly between
+those at the equal vector and at a vertex. Use a point in the
+open segment connecting them. Set $c_j=A/b_j-x>0$ and
+\[
+ G_0(r)=\prod_j\frac{c_j}{c_j+r}.
+\]
+Its negative logarithmic derivative $\sum_j1/(r+c_j)$ takes
+the values $1/A,1/B_*$ at $x,y$. Consequently the limiting
+scores $rG_0(r)/(1+Er)$ at $E=C,D$ have unique maxima with
+negative second derivative at the required rates: the sum
+$\sum_j r/(r+c_j)$ increases strictly and $1/(1+Er)$
+decreases strictly. Two distinct $c_j$ give independent
+derivative columns for the pair of logarithmic slopes since
+$(y+c)/(x+c)$ varies strictly with $c$.
+
+Use a serial chain with a slow stage of rate $p^2$ followed by
+the $m$ stages of rates $c_j$ leading to absorption. Starting at the first of the $m$ stages with
+probability $p$, and at the slow stage otherwise, gives
+\[
+ f_p(r)=G_0(r)\left(p+(1-p)\frac{p^2}{r+p^2}\right).
+\]
+For positive $r$ the negative log slope of
+$f_p/[p(1-f_p)]$ extends smoothly to $p=0$ with precisely
+the limiting slope above. By the implicit function theorem
+the two selected stage rates can be adjusted for small $p>0$
+to preserve both stationarity equations.
+
+The remaining case $L=1$ has $c_0=Cx^2=Dy^2$.
+Use two fast stages with
+$G_0(r)=c/[(r+c)(1+ar)]$, targeting $a=0,c=c_0$ at $p=0$.
+The derivative columns of the limiting log slope in $a,c$
+are $1$ and $-1/(r+c_0)^2$. The implicit function theorem again
+applies, and the sign of $a(p)$ matters. At the base point
+the partial derivative in $p$ of the negative log slope is
+$1/r^2+c_0/(r+c_0)^2$. Hence
+\[
+ a'(0)\big((y+c_0)^2-(x+c_0)^2\big)
+   =(1+c_0/x)^2-(1+c_0/y)^2>0 .
+\]
+Thus the second rate $1/a(p)$ is finite and positive for small
+positive $p$, giving exactly three stages.
+
+In both cases the actual scores divided by $p$ converge with
+two derivatives on positive compact intervals to the limiting
+scores. The same small- and large-rate estimates as in
+Theorem~\ref{thm:spacing} apply, since the slow component has
+transform at most $p^2/(r+p^2)$. Thus the stationary rates
+are the unique global optima for small positive $p$. Now
+fix such a $p$ with nonsingular Jacobian. Add tiny reverse
+rates and a tiny uniform launch component, readjusting the same
+two parameters by the implicit function theorem. Uniqueness
+persists by compactification and the strict local concavity tests
+as before. This gives the claimed path with positive launch.
+\end{proof}

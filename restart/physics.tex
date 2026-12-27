@@ -3,18 +3,37 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \newtheorem{theorem}{Theorem}
+\hypersetup{pdftitle={Optimal Poisson restart with a fixed generator. Critical exponents and prescribed optimal rates},pdfauthor={AI utilising a research process developed by Alistair David Bates Price}}
 \title{Optimal Poisson restart with a fixed generator\\[3pt]\large Critical exponents and prescribed optimal rates}
 \author{AI utilising a research process developed by Alistair David Bates Price}
-\date{Research draft for independent review. Priority unconfirmed.}
+\date{Preprint, 27 December 2026. Not peer reviewed.}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study mean completion times under instantaneous Poisson restart for finite absorbing Markov chains in continuous time. If the critical objective is nonconstant, any positive locally optimal rate approaching zero under a smooth parameter change of size $t$ is $O(t^{1/(N-2)})$, where $N$ counts transient states. For each $N\ge3$ we construct an absorbing serial chain attaining this exponent globally with fixed transition rates and an affine variation of the starting law. One fixed generator of size $2k+1$ can realize any $k$ prescribed distinct positive optimal rates by varying the starting law alone. This size is minimal. More generally, for each fixed irreducible transient generator, the dimension $S$ of the span of iterates of the ones vector determines the exact freedom to prescribe global optima and stationary rates. A nonconstant mean has at most $S-2$ stationary rates even with multiplicities, and every such multiset is realizable. With positive mean restart delay, the sharp exponent changes to $1/(N-1)$, attainable by varying only the delay. We also find a parity effect for stationary rates far from zero. A stationary rate of multiplicity $m$ at $R\to\infty$ requires delay $O(R^{-m-1})$ for odd $m$ and $O(R^{-m})$ for even $m$ on any fixed chain. Both powers are attained on reversible paths.
+How many different Poisson restart rates can minimize a mean
+absorption time when the active dynamics are fixed? For a finite
+transient generator $Q$ let $S$ be the dimension of the span of
+$\mathbf1,Q\mathbf1,Q^2\mathbf1,\ldots$. With instantaneous restart
+a nonconstant mean has at most $S-2$ stationary rates, counted
+with multiplicities. For every irreducible $Q$ with $S\ge2$, every
+such multiset is realizable by changing only the common law of
+the initial and reset states. Any $k$ specified positive global
+optima and an optional optimum at zero, indicated by $z$, can
+be prescribed exactly if $2k+z\le S-1$. With positive mean delay
+paid per interruption the budget becomes $2k+z\le S$ for a
+sufficiently small delay depending on the list. For smooth
+families on $N$ transient states we prove sharp exponents
+$1/(N-2)$ and $1/(N-1)$ for continuous onset of an optimal
+rate, respectively, assuming a nonconstant critical mean in the
+instantaneous case. Finally, as the starting law and delay vary
+on a fixed chain, a stationary rate of multiplicity $m$ at
+$R\to\infty$ requires delay $O(R^{-m-1})$ for odd $m$ and
+$O(R^{-m})$ for even $m$. Reversible paths attain both powers.
 \end{abstract}
 \section{Background}
 Ray, Mondal and Reuveni \cite{ray} ask after Eq.~(26) of their preprint whether the linear critical exponent for the optimal restart rate is universal. Pal and Prasad \cite{landau} explain linear scaling by a nondegenerate expansion of the mean completion time and discuss tricriticality when the next coefficient also vanishes. These observations raise two questions. How far can such degeneracy extend in a chain with a prescribed number of states? Can the resulting formal scaling laws actually occur at global optima of physical stochastic processes?
 
-We give a sharp bound for finite chains. It concerns a family of tuned examples and leaves the generic simple transition and the drift-diffusion calculation in \cite{ray} intact. In particular, the control parameter in our principal construction changes the initial state distribution.
+Our finite-chain result shows how a smooth change of the starting law can give nonlinear onset. It concerns a family of tuned examples and leaves the generic simple transition and the drift-diffusion calculation in \cite{ray} intact.
 
 \paragraph{Relation to earlier work.}
 Cao and Xiao \cite{cao} already use the degree bound for a horizontal
@@ -31,10 +50,44 @@ He \cite{he} reports unique optima and continuous onset in several
 one-dimensional confining diffusion models. The renewal optimization
 in \cite{latent} retains a latent state between attempts and allows
 general clock laws. Here the clock is exponential and the starting
-state is redrawn. We have not established priority for the refinements here.
+state is redrawn.
+Avrachenkov et al.\ \cite{hit} derive hitting-time equations
+for a discrete-time chain with geometric restart.
+Lindqvist \cite{lindqvist} treats phase-type models with restarting
+and instantaneous transitions. In particular the absorption time
+of the active process is a phase-type random variable. Algebraic
+degree and its dependence on the initial law for a fixed generator
+are classical. Fackrell et al.\ \cite[Theorem~4.1]{fackrell}
+identify the maximal degree and the poles at maximal degree.
+Our question is which prescribed stationary points and global
+optima of a restart mean can be realized within that finite
+dimension. We give the degree arguments needed for this application
+and make no priority claim for the underlying rational-function
+or phase-type results.
+
+\paragraph{Physical interpretation.}
+One interpretation is a network of kinetic states with a single
+completion event. The launch law determines the populations
+prepared at the start of each attempt. At a quasi-stationary law
+the uninterrupted survival probability is exponential and the
+instantaneous mean is independent of the reset rate. Nearby
+preparations can select quite different optima. This flexibility
+requires the ability to reprepare the population, and small changes
+in mean time may be hard to resolve. For a reversible active network,
+preparation proportional to its reversibility weights can even rule
+out positive optimal rates, as shown below. A protocol that retains
+the pre-interruption state or charges the initial preparation has a
+different renewal equation.
 
 \section{Model and result}
-An absorbing continuous-time Markov chain has \(N\) transient states. All attempts start from the same probability law on those states. An independent Poisson clock of rate \(r\) restarts the attempt immediately from a fresh draw. Let \(t\) be a control parameter near zero, with the rates and start law continuously differentiable in \(t\). Assume transience also holds at zero. Denote the mean completion time by \(M(r,t)\).
+An absorbing continuous-time Markov chain has \(N\) transient states.
+Its transient generator $Q$ has nonnegative off-diagonal entries,
+row sums at most zero, and eventual absorption with probability
+one from every state. The killing rates are $-Q\mathbf1$.
+Irreducibility refers to communication among the transient states.
+All rates and times below are numerical values in fixed reciprocal
+units. Thus constants in asymptotic equivalents are specific to
+the indicated normalization. All attempts start from the same probability law on those states. An independent Poisson clock of rate \(r\) restarts the attempt immediately from a fresh draw. Let \(t\) be a control parameter near zero, with the rates and start law continuously differentiable in \(t\). Assume transience also holds at zero. Denote the mean completion time by \(M(r,t)\).
 
 \begin{theorem}
 Suppose \(M(r,0)\) is nonconstant in \(r\). If a positive local minimizer \(r_*(t)\) tends to zero as \(t\) decreases to zero, then \(N\ge3\) and
@@ -109,12 +162,12 @@ The limiting function has a unique minimum at \((n+1)^{-1/n}\). By uniform conve
 \input{extrema}
 \input{fixed}
 \section{Alternative realization with fixed start}
-A second family gives a simpler sign polynomial if all rates may vary. Write
+A second family gives a simpler sign polynomial if all rates may vary. Return to $N\ge3$ and $n=N-2$. Write
 \[
  B=\prod_{j=2}^N(r+j),\quad D_0=(1+r)B,\qquad
  D=D_0+\varepsilon r^2(r^n-t).
 \]
-Then $F=B/D$ gives $M-1=\varepsilon r(r^n-t)/B$. For small $\varepsilon>0$ the roots of $D$ remain simple, negative and real by continuity of the simple real roots at $\varepsilon=0$, uniformly for $|t|\le1$. Write them as $-b_j$ with $b_j$ near $j$. Expand $F$ in the $N$ products $\prod_{j=N-k+1}^N b_j/(r+b_j)$ for $1\le k\le N$. As before these form a basis after clearing denominators. At zero perturbation the coefficients are all $1/N$. Indeed, starting at stage $N$ and descending to stage 1, at each stage $j$ the total departure rate is $j$ and the absorption probability is $1/j$. The instantaneous absorption rate is always 1, giving $F=1/(1+r)$, and the probability of absorption at each stage is $1/N$ by telescoping. Continuity gives positive coefficients for small perturbations. The fixed-start construction of the preceding section therefore applies using the rates $b_j$ in descending order. For $t>0$ all minimizers now satisfy $0<r<t^{1/n}$, and the same compact rescaling proves the same asymptotic.
+Then $F=B/D$ gives $M-1=\varepsilon r(r^n-t)/B$. For small $\varepsilon>0$ the roots of $D$ remain simple, negative and real by continuity of the simple real roots at $\varepsilon=0$, uniformly for $|t|\le1$. Write them as $-b_j$ with $b_j$ near $j$. Expand $F$ in the $N$ products $\prod_{j=N-k+1}^N b_j/(r+b_j)$ for $1\le k\le N$. As before these form a basis after clearing denominators. At zero perturbation the coefficients are all $1/N$. Indeed, starting at stage $N$ and descending to stage 1, at each stage $j$ the total departure rate is $j$ and the absorption probability is $1/j$. The instantaneous absorption rate is always 1, giving $F=1/(1+r)$, and the probability of absorption at each stage is $1/N$ by telescoping. Continuity gives positive coefficients for small perturbations. The fixed-start construction of Section~4 therefore applies using the rates $b_j$ in descending order. For $t>0$ all minimizers now satisfy $0<r<t^{1/n}$, and the same compact rescaling proves the same asymptotic.
 
 \section{A quantitative check on the instantaneous onset}
 One can also recover the leading constant without compactness of minimizer subsequences. In the fixed-rate construction write $L=A_r/A$ and choose $K$ bounding $|L|$ near the origin. At a positive global minimizer, differentiation gives
@@ -128,6 +181,42 @@ Since $0\le r^n\le t(1+r)$ and $0<r<1$, we get
 Thus $r^n/t=1/(n+1)+O(t^{1/n})$.
 
 \input{delay}
+\subsection{A four-state example with an exact delay threshold}
+
+The following dimensionless example distinguishes sensitivity
+of the optimal rate from the size of the improvement. Use the
+serial chain of Section~4 with the larger perturbation
+$\varepsilon=1/16$, first-stage rate $17/16$ and three subsequent
+rates equal to two. For $|t|\le1$ take the following probabilities
+in order of increasing number of stages remaining.
+\[
+ (w_1,w_2,w_3,w_4)=\frac1{32768}
+ \big(15360,\ 32(353+16t),\ 1199-784t,\ 17(289+16t)\big).
+\]
+They are positive and sum to one. Direct substitution in the
+four-term transform gives
+\begin{align*}
+ A&=\tfrac{17}2+\tfrac{49}4r+(\tfrac{49}8+t/16)r^2+\tfrac{15}{16}r^3,\\
+ B&=\tfrac{17}2+(\tfrac{49}4-t/16)r+\tfrac{49}8r^2+r^3,\\
+ M_H(r)-1&=\frac rA\left(\frac{r^2-t(1+r)}{16}+HB\right).
+\end{align*}
+For $0<t<1/2$ the unique global optimum is zero exactly when
+$H\ge t/136$. Indeed $B>(17/2)(1+r)$ for $r>0$, so in that
+range of delays the bracket is positive at every positive rate.
+Below the threshold the initial slope is negative, while the gap
+is nonnegative for $r\ge1$. For $H=\lambda t$ with fixed
+$0\le\lambda<1/136$ every minimizer satisfies $r^2<t(1+r)$.
+Writing $r=\sqrt t\,x$ and dividing the displayed gap by $t^{3/2}$
+gives the uniform limit $[x^3-(1-136\lambda)x]/136$ on $[0,2]$.
+Consequently
+\[
+ r_*\sim\sqrt{\frac{(1-136\lambda)t}{3}},\qquad
+ 1-\min M_H\sim\frac{(1-136\lambda)^{3/2}}{204\sqrt3}\,t^{3/2}.
+\]
+Thus the rate can have a square-root onset while the relative
+time saved vanishes much faster. Any fixed positive delay eventually
+eliminates that improvement as $t$ decreases to zero.
+
 \input{paidfixed}
 \input{paidcontacts}
 \input{critical-uniform}
@@ -175,6 +264,10 @@ of the law. The refinement to
 reduced degree, the arbitrary irreducible generator theorems,
 the reversible example and the alternative deterministic-start
 realizations are analytical results beyond these Lean statements.
+The compactified interpolation, high-rate parity theorem and
+four-state delay calculation are also written arguments.
+The real-number specializations of the onset bounds and the
+attaining families are in \texttt{Realize.lean}.
 
 \section{Limits of the result}
 The instantaneous bound requires a nonconstant critical objective.
@@ -191,7 +284,16 @@ No assertion is made for discontinuous changes of the optimal rate,
 non-Poisson clocks or infinite chains. These tuned examples do not
 establish how common high-order contact is in experiments.
 
-\begin{thebibliography}{9}
+\paragraph{Research and authorship disclosure.}
+AI systems generated the mathematical arguments, examples, code,
+literature comparisons and manuscript using a research process
+developed by Alistair David Bates Price. OpenAI Codex coordinated
+the work and Gemini was used for adversarial discussion of selected
+finite-chain arguments. The checks by AI systems are internal
+reviews. The process attribution does not imply human authorship,
+independent peer review or a guarantee of priority.
+
+\begin{thebibliography}{99}
 \bibitem{ray} S. Ray, D. Mondal and S. Reuveni, P\'eclet number governs transition to acceleratory restart in drift-diffusion, \href{https://doi.org/10.1088/1751-8121/ab1fcc}{J. Phys. A: Math. Theor. \textbf{52}, 255002 (2019)}, \href{https://arxiv.org/abs/1811.08239}{arXiv:1811.08239}.
 \bibitem{landau} A. Pal and V. V. Prasad, Landau-like expansion for phase transitions in stochastic resetting, \href{https://doi.org/10.1103/PhysRevResearch.1.032001}{Phys. Rev. Research \textbf{1}, 032001 (2019)}.
 \bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart, \href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys. Rev. Lett. \textbf{118}, 030603 (2017)}.
@@ -202,7 +304,14 @@ establish how common high-order contact is in experiments.
 initiated and published by youzibig,
 \href{https://doi.org/10.5281/zenodo.25151441}{Zenodo release v1.0.1 (2026)}.
 \bibitem{cumani} A. Cumani, On the canonical representation of homogeneous Markov processes modelling failure-time distributions, \href{https://doi.org/10.1016/0026-2714(82)90033-6}{Microelectronics Reliability (1982)}.
-\bibitem{delay} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting, \href{https://doi.org/10.1088/1751-8121/aaf080}{J. Phys. A: Math. Theor.}
-\bibitem{ahmad} S. Ahmad and D. Das, Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting, \href{https://arxiv.org/abs/2212.07557}{arXiv:2212.07557}.
+\bibitem{hit} K. E. Avrachenkov, A. Piunovskiy and Y. Zhang, Hitting times in Markov chains with restart and their application to network centrality,
+\href{https://doi.org/10.1007/s11009-017-9600-5}{Methodol. Comput. Appl. Probab.}, \href{https://arxiv.org/abs/1503.08548}{arXiv:1503.08548}.
+\bibitem{fackrell} M. Fackrell, Q.-M. He, P. G. Taylor and H. Zhang,
+The algebraic degree of phase-type distributions,
+\href{https://doi.org/10.1017/S0021900200006963}{J. Appl. Probab. (2010)}.
+\bibitem{lindqvist} B. H. Lindqvist, Phase-type models involving restarting and instantaneous transitions, with applications to degradation and maintenance,
+\href{https://doi.org/10.1002/asmb.2771}{Appl. Stoch. Models Bus. Ind. (2023)}.
+\bibitem{delay} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting, \href{https://doi.org/10.1088/1751-8121/aaf080}{J. Phys. A: Math. Theor.}, \href{https://arxiv.org/abs/1809.01551}{arXiv:1809.01551}.
+\bibitem{ahmad} S. Ahmad and D. Das, Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting, \href{https://doi.org/10.1088/1751-8121/acbb43}{J. Phys. A: Math. Theor. (2023)}, \href{https://arxiv.org/abs/2212.07557}{arXiv:2212.07557}.
 \end{thebibliography}
 \end{document}

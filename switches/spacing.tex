@@ -1,0 +1,183 @@
+\subsection{Which two observations are compatible?}
+\label{sec:spacing}
+
+There is a quantitative obstruction to prescribing optimal
+rates independently at several distinct costs, even with unlimited
+system size. For two costs the obstruction is exact. Write
+$r=x^\gamma$. Use $\gamma=1$ for a general positive absorption
+time, or $\gamma=2$ in the Brownian model, where $F(x^2)$
+is the Laplace transform of the launch distance.
+
+\begin{theorem}\label{thm:spacing}
+Fix prices $C>D>0$. If $x^\gamma,y^\gamma$ are respective
+positive global optima then
+\[
+ x(1+Cx^\gamma)<y(1+Dy^\gamma).
+\]
+Conversely, given $x,y>0$ satisfying this inequality, there is
+one system having precisely $x^\gamma$ and $y^\gamma$ as its
+unique respective optima at $C$ and $D$. For $\gamma=1$ one
+can use a finite path with internal reversibility, killing only
+at an end, and strictly positive launch law. For $\gamma=2$
+one can use finitely many Brownian sites, or a smooth launch
+density of compact support separated from zero. This assertion
+does not constrain the switches at other prices.
+\end{theorem}
+
+\begin{proof}
+Let $f(s)=F(s^\gamma)$. The function
+$f/(1-f)=\sum_{j\ge1} f^j$ is a Laplace transform
+of a positive measure, the sum of all positive convolution powers.
+This measure cannot be supported at a single point because it
+includes both a positive law and its convolution square.
+Thus its negative logarithmic derivative decreases strictly:
+the derivative of that quantity is minus a variance after
+exponential tilting. At the positive optimum $x^\gamma$ it equals
+$\gamma/[x(1+Cx^\gamma)]$ by stationarity. Use $x<y$ from
+ordering to obtain the claim. In particular the Brownian inequality
+in square-root coordinates strengthens the general one.
+
+\paragraph{A limiting shape.}
+For the converse put $n=\gamma+1$,
+$A=x+Cx^n$ and $B=y+Dy^n$, so $A<B$ and $x<y$.
+We first design a probability Laplace transform $G$ such that
+\[
+ Z_E(s)=\frac{s^\gamma G(s)}{1+Es^\gamma}
+\]
+has a strict global maximum with negative second derivative
+at $x$ for $E=C$ and at $y$ for $E=D$. We also require each
+maximum to exceed the limiting value at infinity. In each case
+below two parameters range in an open set, and the Jacobian of
+$(Z_C'(x),Z_D'(y))$ in these parameters is invertible at the
+chosen point. To verify the claims, the sign of $Z_E'$ at
+positive $s$ is the sign of
+\[
+ \frac{1}{s+Es^n}-h(s),\qquad h(s)=-G'(s)/(\gamma G(s)).
+\]
+The omitted factor is smooth and strictly positive.
+
+If $Cx^n<Dy^n$, take $0<c<Cx^n$ such that
+\[
+ q=\frac{Cx^n-c}{(x+c)^n}=\frac{Dy^n-c}{(y+c)^n}.
+\]
+Such $c$ exists by the opposite strict inequalities at $0$
+and $Cx^n$. Use
+\[
+ G(s)=\frac{q+(s+c)^{-\gamma}}{q+c^{-\gamma}},
+ \qquad h(s)=\frac{1}{s+c+q(s+c)^n}.
+\]
+This is a mixture of an atom at zero and a gamma distribution.
+The derivative of the score has the sign of
+$c/s^n+q(1+c/s)^n-E$, with a simple crossing from positive
+to negative at the required location. For the Jacobian take
+the derivatives of $c+q(s+c)^n-Es^n$ in $c,q$. Their ratio
+$(s+c)^{-n}+nq/(s+c)$ is strictly decreasing, giving
+independence of the two rows.
+
+If $Cx^n>Dy^n$, solve
+\[
+ \frac1A-\frac1B=\frac1{x+c}-\frac1{y+c}.
+\]
+The right side decreases to zero and is too large at $c=Cx^n$.
+Thus $c>Cx^n$ and $a=1/A-1/(x+c)>0$. Use the shifted gamma law
+\[
+ G(s)=e^{-\gamma a s}\left(\frac{c}{s+c}\right)^\gamma,
+ \qquad h(s)=a+\frac1{s+c}.
+\]
+The difference $1/(s+Es^n)-1/(s+c)$ has numerator $c-Es^n$
+and strictly increasing positive denominator. It decreases with
+strictly negative derivative while positive. The two stationarity
+equations have the required simple crossings and the derivatives
+of $h$ with respect to $a,c$ are $1,-1/(s+c)^2$.
+
+If $Cx^n=Dy^n=c$, use $G(s)=(c/(s+c))^\nu$ with
+$\nu=\gamma$. The same simple crossing holds with $a=0$.
+For variation now use $c,\nu>0$. The derivatives of
+$h(s)=\nu/(\gamma(s+c))$ are again independent when evaluated
+at $x,y$. This deals with the seam without perturbing an atom
+through zero. The probability interpretation of all these
+transforms follows from the gamma integral.
+
+\paragraph{Preserving the exact locations.}
+Choose disjoint small closed neighborhoods of $x,y$ in
+$(0,\infty)$ on which the corresponding scores have strictly
+negative second derivative. At each price there is a strict
+gap from the maximum outside the corresponding neighborhood,
+including the limits at zero and infinity. We explain the
+approximation in detail since convergence of optimizing rates
+alone would not prescribe their locations.
+
+Fix a small $\ell>0$ and a large $R$ containing both neighborhoods
+in $(\ell,R)$. Choose them so that $2\ell^\gamma$ and
+$G(R)/E$ are strictly below the corresponding maximum at both
+prices. By the inverse function theorem choose four arbitrarily
+nearby transforms from the same two-parameter family giving
+the four derivative pairs $(\pm\delta,\pm\delta)$ for a common
+small $\delta>0$. Approximate each by a finite probability law
+on positive points with arbitrarily small error through two
+derivatives on $[\ell,R]$. Indeed one can truncate, partition
+and move any mass at zero to a small positive point, since
+$t^j e^{-st}$ for $0\le j\le2$ is uniformly controlled there.
+For $\gamma=1$ replace the finite points as well by Erlang laws
+with the same large stage rate $\lambda$, using
+$\lceil\lambda t\rceil$ stages for a point $t$. The transforms
+$(1+s/\lambda)^{-\lceil\lambda t\rceil}$ converge through two
+derivatives on this interval to $e^{-st}$.
+
+Interpolate these four approximations by the bilinear convex
+weights on the unit square, giving transforms $G_u$. All their
+scores remain close to $Z_E$ in two derivatives on $[\ell,R]$,
+and the derivative at each required location has strictly
+opposite signs on the corresponding opposite faces. This follows
+by linearity, taking approximation errors smaller than the
+fixed derivative margins. Now put
+\[
+ f_{p,u}(s)=pG_u(s)+(1-p)h_p(s),\qquad 0<p<1.
+\]
+For Brownian motion take $h_p(s)=\exp(-s/p^2)$. For the
+chain, number states from one at the absorbing end. States
+$1,\ldots,L$ run towards absorption at rate $\lambda$, where
+$L$ is the largest stage count used. The Erlang mixtures are
+obtained by choosing their starting states. Add a last state
+of forward rate $p^2$ and put
+\[
+ h_p(s)=\frac{p^2}{s+p^2}(1+s/\lambda)^{-L}.
+\]
+In either case $h_p(s)\le p^2/(s+p^2)$ and $h_p/p$ tends to zero
+through two derivatives on $[\ell,R]$.
+
+The actual score divided by $p$ is
+\[
+ \frac{s^\gamma}{1+Es^\gamma}\,
+ \frac{f_{p,u}(s)}{p(1-f_{p,u}(s))}.
+\]
+It converges through two derivatives on $[\ell,R]$, uniformly
+in $u$, to the score for $G_u$. For $0<s\le\ell$ it is at most
+$s^{\gamma-1}(s+p)/(1-p)$, also valid by the limit at zero.
+For $s\ge R$ it is at most
+\[
+ \frac{G_u(R)+p/(R+p^2)}
+      {E(1-p-p^2/(R+p^2))}.
+\]
+Thus, for small enough $p$, the two local concavity tests,
+the derivative face signs and the exclusions outside the
+neighborhoods all hold strictly and uniformly.
+
+For the finite path one may now add small positive reverse
+rates and mix a small uniform component into every launch law.
+At fixed $p$ the scores depend continuously on these changes
+on the compactified rate axis by the rational representation
+below, including the zero limit at infinity. Their derivatives
+through order two on $[\ell,R]$ also vary continuously.
+For smooth Brownian launches one may instead replace each
+point by a smooth narrow bump, all at a common positive distance
+from zero or farther. For fixed $p$ the tail estimates needed
+for continuity follow from $f(s)\le e^{-bs}$ for a common
+lower distance $b>0$, and compact convergence through two
+derivatives follows by integration.
+
+Finally apply the box intermediate value argument given below
+to the two derivatives of the actual score. Their simultaneous
+zero fixes the two locations exactly, with uniqueness by
+strict local concavity and the uniform exclusions.
+\end{proof}

@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[margin=.93in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
 \usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -11,7 +11,8 @@
 \newcommand{\Rea}{\operatorname{Re}}
 \title{How many optimal resetting rates can a Y-shaped diffusion have?}
 \author{AI utilising a research process developed by Alistair David Bates Price}
-\date{Research draft for independent scrutiny. Priority unconfirmed.}
+\hypersetup{pdftitle={How many optimal resetting rates can a Y-shaped diffusion have?},pdfauthor={AI utilising a research process developed by Alistair David Bates Price}}
+\date{Unrefereed preprint}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -43,6 +44,8 @@ successive global minima changes the order at fixed lengths to
 $1+\log K$. For any pair of global minima we can retain the
 minimum time and at least their separation and barrier height
 using only one high-density interval per reflecting segment.
+A two-density example at contrast ten has a certified relative
+barrier above two percent.
 \end{abstract}
 
 \section{Question and model}
@@ -109,7 +112,7 @@ is optimal, with the sharp version for each interior junction
 position given by Theorem~\ref{thm:threshold}.
 Theorem~\ref{thm:first} gives the sharp first finite-contrast
 correction, which depends on whether zero is one of the optima.
-At fixed positive lengths it is of order
+At fixed positive lengths the maximum count is of order
 $K^{1/4}$, while unrestricted lengths permit order
 $K^{1/4}\sqrt{1+\log K}$. The lower bound
 in Theorem~\ref{thm:invsquare} allows arbitrary distinct nodes
@@ -439,25 +442,7 @@ $\log[(Z-\delta/2)/(Z-\delta)]\ge\delta/(2Z)$.
 \input{homogeneous}
 \input{constant}
 
-\paragraph{Verification and scope.}
-The Lean development verifies the split-dependent cutoff of
-Theorem~\ref{thm:short} for bounded speeds with one-sided
-limits, including jumps. It proves existence and uniqueness of
-the spatial mean, identifies it with the survival integral for
-every law satisfying the stopped generator identity, and proves
-sharpness with a tie between zero and a positive rate for either
-choice of the shorter arm. The speed of the start-to-target path
-is one in the sharpness construction and the longer arm has length
-one. The probability law itself is an input. Separate modules
-verify a path-dependent criterion and parts of the quantitative
-count and the finite-contrast argument. The general growth
-theorem, inverse construction and first correction still rely
-on analytical arguments outside the formal development.
-The constant-speed example, near-threshold certificate
-and residue cancellations have separate rational checks.
-Theorem~\ref{thm:main} imposes no condition on the separation
-or a minimum barrier height. Its constructed rates can be very close,
-and no uniform bound is placed on derivatives of the density.
+\input{interpretation}
 
 \begin{thebibliography}{99}
 \bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily

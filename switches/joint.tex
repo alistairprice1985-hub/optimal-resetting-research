@@ -1,0 +1,179 @@
+\subsection{Joint prescription of one cost and all its optimal rates}
+\label{sec:joint}
+
+When all switches occur at a single cost, one can specify the
+actual tied rates as well. No smallness relation between that cost
+and the rates is necessary. We first give the algebraic statement
+behind this additional freedom.
+
+\begin{theorem}\label{thm:joint}
+Fix $N\ge2$, a bounded family of monic real polynomials $P$ of
+degree $N$ (bounded in coefficient norm), and an upper price
+$C_{\max}>0$. There is a single path with $N$ transient states,
+reversible internal rates and killing at one end only, with the
+following property. For every such $P$ and $0<C\le C_{\max}$
+one can choose a strictly positive launch law and $m>0$ such that
+\[
+ M_C(r)-m=\frac{C P(r)}{A(r)},\qquad
+ A(r)=D(r)-rB(r)>0\quad(r\ge0).
+\]
+Here $D,B$ are the determinant and survival numerator of this
+path and law. The diameter of the family of launch laws can be
+made arbitrarily small in total variation. The same assertion
+holds for a family of pairs $(C,P)$ with $C>0$ when only
+$CP$ has bounded coefficients, provided the coefficient of
+$r^{N-1}$ in $P$ is nonpositive.
+\end{theorem}
+
+\begin{proof}
+Put $d=N-1$ and $Q_C=CP$. Use the compact closure of the
+pairs $(C,Q_C)$, allowing $C=0$ in the estimates. The coefficient
+of $r^N$ in $Q_C$ equals $C$ even in this closure. Choose
+fixed positive $u_1,\ldots,u_{d-1}$
+and a large $u_d$. Set
+\[
+ L_j(r)=\prod_{\ell=1}^j(r+u_\ell),\quad L_0=1,\quad L=L_d,
+ \qquad D_\eta(r)=(r+\eta)L(r).
+\]
+First use the directed path whose rates, listed from the killing
+end, are $u_d,\ldots,u_1,\eta$. Its determinant is $D_\eta$.
+Choose $u_d$ so that $L(0)-Q_C(0)$ is uniformly positive.
+
+We seek $t=1/m>0$ small. With $x=-t/(1+Ct)$ solve
+\[
+ D_\eta(x)+tQ_C(x)=0.
+\]
+At $\eta=t=0$ the left side vanishes and its partial derivatives
+in $\eta,t$ are $L(0)$ and $-L(0)+Q_C(0)$, respectively. Thus
+there is a small positive solution for all sufficiently small
+$\eta>0$, tending uniformly to zero. Indeed in a fixed neighborhood
+the derivative in $t$ stays uniformly negative by compactness, and
+the value at $t=0$ is $\eta L(0)$. Define
+\[
+ B=\frac{D_\eta+tQ_C}{r+t(1+Cr)},\qquad
+ A=D_\eta-rB=t\big((1+Cr)B-Q_C\big).
+\]
+Then $B$ is monic of degree $d$ by divisibility and leading
+coefficients. It tends uniformly in coefficients to $L$.
+The desired mean identity follows from $M_C=(1+Cr)B/A$ as
+soon as we realize $A$ as the absorption numerator.
+
+Label by $j=0,\ldots,d-1$ the state with rate $u_{j+1}$.
+Its absorption numerator is
+\[
+ \frac{L(0)}{L_j(0)}(r+\eta)L_j(r).
+\]
+From the last state of rate $\eta$ the numerator is the constant
+$\eta L(0)$. These polynomials form a basis, and evaluating at
+zero gives unit sum for the expansion weights of $A$. The weight
+of state $j$ divided by $t$ is $L_j(0)/L(0)$ times coefficient $j$
+in the basis $L_0,\ldots,L_{d-1}$ of the polynomial
+\[
+ \frac{A(r)-A(-\eta)}{t(r+\eta)}.
+\]
+This polynomial tends uniformly in coefficients to
+\[
+ S(r)=\frac{L(r)-L(0)}r+
+       CL(r)-\frac{Q_C(r)-Q_C(0)}r.
+\]
+Write $(Q_C-Q_C(0))/r=CL_d+\sum_{j<d} e_j L_j$. By telescoping,
+\[
+ \frac{L(r)-L(0)}r
+   =\sum_{j=0}^{d-1}\left(\prod_{\ell=j+2}^{d}u_\ell\right)L_j(r).
+\]
+The coefficients $e_j$ for $j<d-1$ are independent of $u_d$
+since changing $u_d$ only adds a multiple of $L_{d-1}$ to
+$L_d$. They are uniformly bounded. The top coefficient
+$e_{d-1}$ is the coefficient of $r^{N-1}$ in $Q_C$ minus
+$C\sum_{\ell=1}^d u_\ell$. It is nonpositive for sufficiently
+large $u_d$ in the first setting, by the uniform bound for the
+coefficients of $P$, and is already nonpositive in the second.
+Thus taking $u_d$ sufficiently large makes every coefficient of
+$S$ in this basis uniformly positive, including the last one
+$1-e_{d-1}$. This choice
+precedes that of $\eta$. All first $d$ weights are then positive
+and uniformly $O(t)$, leaving a positive weight tending to one
+at the last state.
+
+Finally fix $\eta$ sufficiently small. Add the same sufficiently
+small positive reverse rate on each internal edge. Use the new
+determinant in place of $D_\eta$ in the scalar equation and the
+formulas for $B,A$. The root persists uniformly, by the same
+strict derivative bound and continuity. The actual state
+absorption numerators remain a basis by continuity, and expansion
+of $A$ in that basis still normalizes at zero. For this fixed
+$\eta$ the old weights had a uniform positive margin on the
+compact parameter set. Hence positivity persists, and we can retain any
+strict diameter bound arranged before perturbation. The resulting
+path is internally reversible by detailed balance. Positivity
+of $A$ on the nonnegative axis follows from the positive
+absorption transform and determinant.
+\end{proof}
+
+In particular, for any $k\ge1$ and any $k$ distinct prescribed
+positive rates $s_j$, use
+\[
+ P(r)=r\prod_{j=1}^k(r-s_j)^2,\qquad N=2k+1 .
+\]
+Precisely zero and these $k$ rates minimize at the prescribed
+cost. Alternatively, use $N=2k+2$ and
+$P(r)=\prod_{j=1}^{k+1}(r-s_j)^2$ for $k+1$ distinct positive
+rates. In either case the upper bound leaves no further switches.
+One path suffices simultaneously for all lists under any fixed
+finite upper bounds on rates and cost. No positive lower bound
+on rates, on their separation or on the cost is needed.
+The same even size also realizes a tie involving zero with
+tangency there, by taking $P(r)=r^2\prod_{j=1}^k(r-s_j)^2$.
+
+\begin{theorem}\label{thm:envelope}
+Fix $k\ge1$. Consider a family of specifications, each giving
+one price $C>0$ and either
+\begin{itemize}
+\item zero and $k$ distinct positive rates $s_1,\ldots,s_k$, or
+\item $k+1$ distinct positive rates $s_1,\ldots,s_{k+1}$.
+\end{itemize}
+Work with one of these two types throughout the family.
+One fixed finite generator with varying launch law realizes
+every specification as the exact list of optimal rates at
+its price, with no other switches, if and only if
+\[
+ \sup_{\text{family}} C\prod_j(1+s_j)^2<\infty.
+\]
+When possible, a path of the minimum size $2k+1$ or $2k+2$,
+respectively, suffices. Necessity holds even if one allows
+additional optimal rates and other switches, and any finite
+number of states in the common generator.
+\end{theorem}
+\begin{proof}
+For sufficiency, use the odd polynomial with a simple zero at
+the origin or the even polynomial with only positive roots,
+respectively. The sum of the
+absolute values of the coefficients of $CP$ is exactly the
+displayed product times $C$, by alternating signs, and the
+coefficient of $r^{N-1}$ in $P$ is nonpositive. Apply
+Theorem~\ref{thm:joint}.
+
+For necessity fix an arbitrary generator on $n$ transient states.
+The values $U(0)$ are uniformly bounded away from zero over
+the compact simplex of launch laws. Also $U'$ is uniformly
+bounded on $[0,\infty)$ by the rational formula $U=A/B$,
+since the denominators are positive, monic of fixed degree,
+and all coefficients depend continuously on the law.
+Optimality of any $s_j>0$ implies
+$C\le (U(s_j)-U(0))/(s_jU(0))$, so the prices are bounded.
+The optimal mean $m$ is bounded by the largest no-restart
+state mean. Thus
+\[
+ H(r)=(1+Cr)B(r)-mA(r)
+\]
+has bounded coefficients, degree $n$ and leading coefficient
+$C$. Every $s_j$ is at least a double root by nonnegativity.
+Divide $H$ by $\prod_j(r-s_j)^2$. At each of
+$-1,-2,\ldots,-(n+1)$ the quotient has absolute value at most
+a fixed constant divided by $\prod_j(1+s_j)^2$. Interpolation
+at these fixed points gives the same bound, up to a constant,
+for each coefficient, in particular $C$.
+\end{proof}
+
+This criterion allows unbounded optimal rates as prices tend
+to zero, but specifies how quickly they may grow together.

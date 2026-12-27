@@ -1,0 +1,176 @@
+\subsection{One path for a whole range of switching costs}
+\label{sec:uniform-path}
+
+Even the rates on the path can be chosen before the switching
+multiset is known. Moreover a small change in the launch law can
+encode a whole interval of possible costs. The construction below
+also explains the stability of the inverse problem when costs coalesce.
+
+\begin{theorem}\label{thm:uniform-path}
+Fix $k\ge1$, $0<b<B<\infty$, $\rho>0$ and $z\in\{0,1\}$.
+There is a single path of $2k+1+z$ transient states with reversible
+internal rates and killing only at one end, and a bi-Lipschitz map
+\[
+ (c_1,\ldots,c_k)\longmapsto p(c)
+ \qquad (b\le c_1\le\cdots\le c_k\le B)
+\]
+into the strictly positive probability vectors. Its image has
+diameter less than $\rho$ in total variation. Starting and restarting
+with $p(c)$ gives exactly the switching multiset $c_1,\ldots,c_k$.
+For $z=1$ all rates in every tie are positive.
+\end{theorem}
+
+\begin{proof}
+Use the scales, cuts and notation of Theorem~\ref{thm:star}. Choose
+them simultaneously for the whole ordered box, using $B$ for every
+cost in an upper estimate and $b$ for every lower bound. Set
+$H=4zB\tau$, choose $0<\kappa<\tau$ and write
+\[
+ W(r)=\frac{Hr}{r+\tau}+
+       \sum_{i=1}^k(3+2X_i)c_i a_i\frac{r^2}{(r+a_i)^2}.
+\]
+All parameters $X_i$ range from zero to one. Throughout the proof
+a uniform error bound in $r$ also bounds the Lipschitz constant of
+the error in $(c,X)$ in the supremum norm.
+
+\paragraph{A path and a reference law.}
+Index the path from zero at the absorbing end. In order, use rates
+\[
+ (\lambda_0,\ldots,\lambda_{N-1})
+   =(a_1,a_1,\ldots,a_k,a_k,[\tau],\kappa),
+ \qquad N=2k+1+z,
+\]
+including $\tau$ exactly when $z=1$. Before the final time scaling,
+state $i$ moves towards the target at rate $\lambda_i$ (absorption
+at $i=0$) and away at rate $t^2\lambda_i$ when $i<N-1$.
+For $t>0$ detailed balance holds internally with weights
+$t^{2i}/\lambda_i$.
+
+For free restart rate $r$, set $Q_N=Q_{N+1}=0$ and define backwards
+\[
+ Q_i=(1+r/\lambda_i)Q_{i+1}+1/\lambda_i+
+                    t^2(Q_{i+1}-Q_{i+2}),\qquad 0\le i<N.
+\]
+For launch law $p$, put $J=\sum_i p_iQ_{i+1}$. The active mean is
+\[
+ M(r)=\frac{Q_0-J}{1+rJ}.
+\]
+Indeed $Q_i>Q_{i+1}$ for $i<N$, by induction. Substitution into
+the restart equations gives state means $(Q_0-Q_{i+1})/(1+rJ)$
+with average $M(r)$. Here the subscripts refer to the starting
+index of each suffix, so $Q_0$ is the full recurrence.
+
+Write $L(r)=\prod_{i<N-1}(1+r/\lambda_i)$.
+At $t=0$ one has $1+rQ_0=(1+r/\kappa)L$.
+Starting with unit mass at the last state, prepend each new state
+of rate $a$ with mass $\kappa/a$, multiplying all previous masses
+by $1-\kappa/a$. This gives a positive law $p^0$ satisfying, at
+$t=0$,
+\[
+ 1+rJ^0=L,\qquad \kappa(Q_0-J^0)=L .
+\]
+For example, prepending the stage replaces $1+rJ^0$ by
+$(1-\kappa/a)L+(\kappa/a)(1+r/\kappa)L$.
+
+\paragraph{The signed correction.}
+All $Q$'s in this paragraph are at $t=0$. Choose a zero-sum vector
+$w$ such that
+\[
+ (r+\kappa)\sum_i w_i Q_{i+1}(r)
+      = \bigl(W(r)-W(-\kappa)\bigr)L(r).
+\]
+After division by $r+\kappa$ the right side is a polynomial of
+degree at most $N-2$, by cancellation at $-\kappa$ and the factors
+in $L$. The polynomials $Q_1,\ldots,Q_{N-1}$ have distinct
+degrees $N-2,\ldots,0$, with positive leading coefficients.
+Thus they give a fixed triangular basis, and $Q_N=0$ allows the
+last weight to enforce zero sum. In particular $w$ depends
+Lipschitz continuously on $(c,X)$, including at repeated costs.
+Use $p=p^0+t w$. For sufficiently small positive $t$ this law
+is strictly positive throughout the parameter box, and its range
+has total variation diameter below $\rho$.
+
+\paragraph{A uniform expansion.}
+Now evaluate the recurrence at the actual $t$.
+The degrees of $Q_i$ in $r$ are at most $N-1-i$ for $i<N$,
+with coefficients polynomial in $t^2$. After division by $L$,
+the quantities $Q_0,Q_{i+1},rQ_{i+1}$ each differ from their
+$t=0$ values, likewise divided by $L$, by $O(t^2)$ uniformly
+on $[0,\infty)$. Indeed every $r^j/L(r)$ for $j\le N-1$ is
+bounded there. The same estimate holds after taking a linear
+combination with coefficients from $p^0$ or $w$. Thus
+\[
+ \frac{1+rJ}{L}=1+tA,\qquad \frac{\kappa(Q_0-J)}L=1+tD,\qquad
+ A-D=W(r)-W(-\kappa)+O(t),
+\]
+where $A,D$ are uniformly bounded, also in the parameter Lipschitz
+norm. Since the denominators stay away from zero, division first
+at $r$ and then by the value at zero gives
+\[
+ Y(r):=\frac{M(0)/M(r)-1}{t}=W(r)+O(t).
+\]
+The error has the same uniform Lipschitz control by the quotient
+identity, and vanishes at $r=0$.
+
+Multiply all physical rates by $t$. At physical reset rate $tr$
+and cost $C$ the elapsed mean is $M(r)(1+tCr)/t$. Hence the
+equivalent score to maximize is
+\[
+ S(C,r)=\frac{Y(r)-Cr}{1+tCr}.
+\]
+Choose $0<t<1$ small enough that the error in $Y$, including its
+parameter Lipschitz constant, is bounded by
+$10^{-5}\min_i\{ba_i,bd_i\}$ and by $B\tau/2$.
+
+\paragraph{Uniform comparison and inversion.}
+Use $I_i=[a_i/4,4a_i]$ and $J_i=[0,d_i]$ in the unscaled
+coordinate. With $c=c_i$, $m=c_i a_i$, the estimates of
+Theorem~\ref{thm:star} give $W(r)\le 5c r\,10^{-5}+
+(4/5)cr$ off both intervals up to $T_i$, and the same bound
+on $I_i$ if $X_i=0$. Since $r>d_i$ there, the score is negative.
+On $J_i$, $S(c,r)\le m/100$, whereas at $X_i=1$,
+$S(c,a_i)>m/100$. If $z=1$, then $S(c,\tau)>0=S(c,0)$.
+
+For fixed $c_1,\ldots,c_k$ and an increase $D_0\ge0$ in $X_i$
+with changes of magnitude at most $h$ elsewhere, the change in
+$S(c,r)$ on $[0,4a_i]$ lies between
+\[
+ \frac{2D_0 b_i(r)}{10}-10^{-5}m(D_0+3h)
+ \quad\hbox{and}\quad
+ 2D_0 b_i(r)+10^{-5}m(D_0+3h).
+\]
+Here $1\le1+tcr\le10$ on this interval. Consequently, for
+$F_i=\max_{I_i}S(c_i,\cdot)-\max_{J_i}S(c_i,\cdot)$
+the change is at least $m(4D_0-h)/1000$, using the same
+bounds on $b_i$ as before. Each scalar solution $F_i=0$ is
+Lipschitz in the cost vector, uniformly in the other coordinates:
+the two maxima are Lipschitz in the costs on their compact
+intervals, and the slope bound in $X_i$ is at least
+$4ba_i/1000$. The simultaneous response map is again a
+$1/4$-contraction in $X$. Subtracting the two fixed point
+equations gives a Lipschitz solution $X(c)$ and hence a
+Lipschitz launch law $p(c)$. The nested-interval argument
+of Theorem~\ref{thm:star} and the upper bound give the claimed
+exact multiset.
+
+For the inverse estimate fix the resulting path and let
+$U_p=1/M_p$ before the final time scaling. With $D$ now denoting
+a trial price, put
+\[
+ L_i(p,D)=\max_{r\in I_i}\log\frac{U_p(r)}{1+tDr}
+          -\max_{r\in J_i}\log\frac{U_p(r)}{1+tDr}.
+\]
+It is uniformly Lipschitz in $p$ on the constructed family by
+the formula for $M_p$ and compactness. Its decrease per unit
+increase in $D\in[b,B]$ is at least
+\[
+ \frac{t(a_i/4-d_i)}{(1+4tBa_i)^2}>0.
+\]
+Indeed for $r\in I_i$ and $s\in J_i$ the two logarithms have
+price derivatives differing by $-t(r-s)/[(1+tDr)(1+tDs)]$.
+Integrate this inequality and bound the changes of the two
+maxima by the extreme pointwise changes. Since $L_i(p(c),c_i)=0$,
+the cost coordinate $c_i$ is Lipschitz in the launch law, with
+no separation required between adjacent costs. This proves the
+inverse estimate.
+\end{proof}

@@ -1,0 +1,64 @@
+\subsection{A two-density design with a larger margin}
+The small rise just computed is not forced by the geometry.
+\begin{theorem}\label{thm:resolution}
+Fix $b=c=1/2$, unit density along the path and density $10$ on
+both reflecting segments, each of length $x$. There is a unique
+$x$ in $[0.4899,0.4900]$ at which zero and a positive rate are
+both globally optimal. The positive optimum lies in $(1,2)$.
+The mean at $r=1/3$ exceeds the common minimum by more than two
+percent. Within this length interval, zero alone is optimal to
+the left of the tie and the positive rate alone to its right.
+\end{theorem}
+\begin{proof}
+Write $C(t)=\cosh\sqrt t$, $S(t)=\sinh(\sqrt t)/\sqrt t$,
+$P(t)=(C(t)-1)/t$, with continuous values at zero. The arm
+admittance $h=\sqrt{10r}\tanh(x\sqrt{10r})$ is common to both
+segments. Thus
+\[
+ r M_x(r)= C(r)-1+\tfrac32 S(r)h+P(r)h^2/2,\qquad
+ m_x=M_x(0)=1/2+15x .
+\]
+Let $l=0.4899$, $u=0.4900$, $a=1.62471$, $d=1.62472$.
+The following conservative bounds suffice. The first line is
+uniform in $x\in[l,u]$.
+\begin{align*}
+ M_x'(0)&>1.38,\quad M_x'(1)<-0.16,\quad M_x'(2)>0.08,\\
+ M_l'(a)&<-10^{-6},\quad M_l'(d)>10^{-6},\\
+ a M_l(a)/d-m_l&>0.00047,\quad m_u-M_u(1.625)>0.00067,\\
+ M_l(1/3)-1.02m_u&>0.0095.
+\end{align*}
+For reproducibility, $M_x'(0)=1/24+5x/2-50x^3+25x^2$.
+For the other bounds put $v=10x^2r$, use
+$h=10xr S(v)/C(v)$, $h'=h/(2r)+5x/C(v)^2$,
+$C'=S/2$ and $S'=(C-S)/(2r)$.
+Evaluate by rational interval arithmetic. For $C,S$ respectively
+use $\sum_{i=0}^{18}t^i/(2i+j)!$, $j=0,1$, with error between
+zero and $2\cdot6^{19}/(38+j)!$ on $[0,6]$ by the ratio test.
+These operations are given in \texttt{junction/resolution.py}.
+
+By Theorem~\ref{thm:homogeneous} the derivative has at most three
+zeros counting orders. It starts positive and is eventually
+positive by \eqref{eq:anchor}, so its total positive multiplicity
+is even. The signs at one and two force exactly two simple zeros,
+a maximum followed by a minimum. Hence only zero and the minimizer
+on $[1,2]$ can compete. At $x=l$ this minimizer lies between $a$
+and $d$. Since $rM_l(r)$ increases by the displayed formula, its
+mean is at least $a M_l(a)/d>m_l$. At $u$ the test at $1.625$
+reverses the comparison.
+
+On $1\le r\le2$, $x\in[l,u]$,
+\[
+ \partial_x M_x(r)
+ =10\frac{3S(r)/2+P(r)h}{C(v)^2}
+ \le10\frac{3S(2)/2+9(C(2)-1)/4}{C(10l^2)^2}<8 ,
+\]
+using $h<9/2$ and the same series bounds. Therefore
+$\min_{1\le r\le2}(M_x(r)-m_x)$ decreases strictly and
+continuously with $x$. The sign change proves the unique tie.
+Finally $M_x(1/3)\ge M_l(1/3)>1.02m_u\ge1.02m_x$.
+\end{proof}
+
+The barrier describes a penalty for a poor intermediate choice.
+It does not make the equality of the two minima robust to
+fabrication errors. The derivative comparison in the proof shows
+that even a small common length change selects one strategy.

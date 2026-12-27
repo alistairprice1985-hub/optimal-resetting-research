@@ -1,0 +1,1245 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\hypersetup{pdftitle={Prescribing optimal and stationary resetting rates for Brownian exit on a fixed bounded domain},
+ pdfauthor={AI utilising a research process developed by Alistair David Bates Price}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\dist}{\operatorname{dist}}
+\title{Prescribing optimal and stationary resetting rates for Brownian exit on a fixed bounded domain}
+\author{AI utilising a research process developed by Alistair David Bates Price}
+\date{Preprint for independent scrutiny}
+\begin{document}
+\maketitle
+\begin{abstract}
+Brownian motion is killed on leaving a bounded connected open set.
+At time zero and after each Poisson reset, its position is drawn
+independently from the same probability law. We characterize the
+infinite proper sets of rates that can globally minimize the mean
+exit time. The positive rates must have summable reciprocal square
+roots, and this condition suffices on every such domain. Zero may
+be included independently. We prescribe the orders of contact as well.
+At the reciprocal first Dirichlet eigenvalue, smooth positive
+densities achieve the prescription by an arbitrarily small change
+to the normalized ground state inside any preassigned interior ball.
+Allowing changes near the boundary, we can vary the common
+minimum over an open interval. The proof uses a half-plane zero condition
+and a compactly supported wave kernel. On a reflected interval
+one can impose strict log-concavity, but analyticity through the
+absorbing endpoint and throughout the interval precludes an
+infinite proper minimizing set. A separate construction on smooth
+domains prescribes the entire stationary set with multiplicities
+under the same summability test. It uses rational interpolation with
+movable poles to match the fixed Dirichlet spectrum.
+\end{abstract}
+
+\section{The inverse problem}
+
+Fix a nonempty bounded connected open set $\Omega\subset\R^d$,
+$d\ge1$. Run Brownian motion of generator $\Delta$ until its exit
+time $T$ from $\Omega$. The starting point is drawn from a probability
+law $\mu$ on $\Omega$. An independent Poisson clock of rate $s$
+interrupts each unfinished attempt. Every interruption starts a new
+independent attempt immediately, including a fresh draw from $\mu$.
+Write $M_\mu(s)$ for the resulting mean completion time, and take
+$s=0$ to mean that the clock is off. Unless qualified as local, minima are global over $[0,\infty)$.
+
+For example, a law can have precisely the optimal rates
+$1,16,81,256,\ldots$, the positive fourth powers. No law can have
+precisely the positive squares. In fact, if all positive squares
+are optimal, every rate is optimal.
+
+Let $A=-\Delta_D$ be the positive Dirichlet Laplacian on $\Omega$,
+$\lambda_1$ its first eigenvalue and $p$ its positive first
+eigenfunction normalized by $\int_\Omega p=1$. Set $m_0=1/\lambda_1$.
+The order of a contact at $s_*$ means the order of vanishing of
+$M_\mu(s)-M_\mu(s_*)$ as a real analytic function, including its
+extension through zero.
+
+\begin{theorem}[Exact rate sets]\label{thm:sets}
+Let $(s_j)_{j\ge1}$ be an infinite sequence of distinct positive numbers.
+Prescribe either the set of these numbers or its union with $\{0\}$.
+It is the complete minimizing set for some $\mu$ if and only if
+\begin{equation}\label{eq:condition}
+ \sum_j \frac1{\sqrt{s_j}}<\infty .
+\end{equation}
+Every infinite proper minimizing set has this form.
+One can require nondegenerate positive minima and, when zero
+is included, $M_\mu'(0)>0$.
+
+More generally, prescribe positive even orders $2a_j$ at the
+positive minima. The necessary and sufficient condition becomes
+$\sum_j a_j/\sqrt{s_j}<\infty$. At zero one can independently
+require any finite positive order, or exclude zero.
+\end{theorem}
+
+\begin{theorem}[Densities and common levels]\label{thm:levels}
+In each admissible prescription of Theorem~\ref{thm:sets} the
+following assertions hold.
+\begin{enumerate}
+\item The common minimum can equal $m_0$. Given any open ball
+$B$ with closure in $\Omega$, a realizing density can be chosen
+as $p+\varepsilon h$ for a fixed real $h\in C_c^\infty(B)$ and
+all sufficiently small $\varepsilon>0$. It is strictly positive
+in $\Omega$. If $\Omega$ is convex it can be strictly log-concave.
+\item There is an open interval about $m_0$ on which every value
+$m$ can be the common minimum of a strictly positive density
+smooth in $\Omega$. For $m\ne m_0$ these densities may be chosen
+to converge to $p$ in $L^2(\Omega)$ and in $C^\infty$ on compact
+subsets as $m\to m_0$. On a convex domain with smooth boundary
+the densities may also be strictly log-concave at all these levels.
+\end{enumerate}
+\end{theorem}
+
+The characterization and positive smooth realizations impose no
+boundary regularity on $\Omega$. The log-concavity improvement
+at shifted levels uses smooth boundary.
+The construction also works for any nonempty finite prescription,
+including zero alone. It does not optimize the size of a discrete
+support for finite prescriptions.
+
+We also ask which rates can be stationary. Write $M=M_\mu$.
+The next result concerns a separate choice of launch law.
+
+\begin{theorem}[Exact stationary sets]\label{main}
+Suppose $\Omega$ has $C^\infty$ boundary. Prescribe a finite or
+countably infinite multiset of positive rates $r_i$, and a finite
+order $k\ge0$ at zero. There exists a law with nonconstant $M$ for
+which the positive zeros of $M'$ are exactly this multiset and
+$M'$ has order $k$ at zero if and only if
+\begin{equation}\label{test}
+ \sum_i r_i^{-1/2}<\infty .
+\end{equation}
+Order zero means a nonzero value. Either sign of $M'$ just to
+the right of zero can be prescribed. The density can be chosen
+strictly positive inside $\Omega$, smooth on $\overline\Omega$,
+vanishing on the boundary, and arbitrarily close to $p$ in
+$C^\infty(\overline\Omega)$. On convex domains it can also be
+strictly log-concave.
+\end{theorem}
+
+In particular the empty multiset is allowed. At positive roots
+of odd multiplicity the extrema alternate, and even multiplicity
+gives stationary points without an extremum. Thus the theorem
+prescribes arbitrary alternating extrema with no other stationary
+rates, including infinitely many nondegenerate extrema whenever
+\eqref{test} holds for the distinct locations. It does not prescribe
+their heights. This differs from specifying only the locations
+of equal global minima, which necessarily leaves intervening
+critical points. For infinite lists the values in our realization
+approach a limiting level faster than every inverse power of the
+rate, as shown in Corollary~\ref{tail}.
+
+\paragraph{Relation to earlier work.}
+The renewal formula for first passage under restart is classical
+\cite{renew,review}. Random reset positions have been studied for
+Brownian search on the line \cite{mendez}. Juli\'an-Salgado, Dagdug
+and Boyer explicitly consider drawing the initial position and
+subsequent reset positions from the same law \cite{two,abrupt}.
+Their two-site and distributed examples exhibit competing minima
+and abrupt changes of optimal rate. Pal and Prasad \cite{interval}
+study escape from a bounded interval with a fixed reset point.
+Abundo \cite[Theorem 2.4]{abundo} gives the random-start transform
+for reflected Brownian first passage and studies the inverse problem
+of choosing a starting law to obtain a prescribed hitting-time law.
+His resetting inverse problem \cite{abundoreset} includes recovery
+of an initial density at a fixed reset site and a fixed rate.
+The recent preprint of Cao and Xiao \cite[Theorems 1.1--1.2]{cao}
+gives uniqueness results for a fixed site on an interval and
+prescribes arbitrary finite positive optimal rates by designing a
+tree with a junction. Here the domain and the motion are fixed.
+We vary only the common spatial law. Our companion study
+\cite{finite} optimizes the number of sites for finite prescriptions
+on an interval. Here we ask which infinite sets are possible in
+any dimension.
+
+The summability test in \eqref{eq:condition} has classical roots.
+After the change of spectral variable $z=\sqrt{s}$ it is the
+reciprocal summability condition familiar from M\"untz--Sz\'asz
+approximation and half-plane zeros \cite{almira,lux}.
+Luxemburg and Korevaar \cite{lux} construct entire functions of
+exponential type with prescribed zeros and controlled real-axis
+decay. Their use of canonical products and damping factors is a
+direct antecedent of our kernel. We give an explicit version with
+a prescribed sign on the imaginary axis. Finite propagation of
+waves \cite{rauch,coulhon} then transfers the scalar construction
+to a small ball in any domain. The claims here concern the precise
+minimizing set, positivity of the launch law, and the attainable
+common levels. The analytic zero test, product method and propagation
+principle are established tools.
+
+For stationary rates we use the cancellation behind Borchardt's
+determinant identity \cite{singer}. Prescribing critical points of
+finite Blaschke products also leads to rational interpolation
+\cite{semmler,dale}. Our poles must permit an exit transform on a
+fixed Dirichlet spectrum, with a positive starting density.
+The selection of eigenfunctions below is related to spectral heat
+content \cite{watson} and to completeness of normal derivative
+traces in frequency windows \cite{han}, since integrating the
+eigenfunction equation relates these traces to spatial means.
+We give an elementary collar argument and derive the required
+large-rate expansion directly, in the spirit of heat content
+asymptotics \cite{gilkey}.
+
+\section{Exit transforms and necessary conditions}
+Write $U_s(x)=\E_x e^{-sT}$, $F_\mu(s)=\int U_s\dd\mu$ and
+$g_\mu(s)=\int_0^\infty e^{-st}\PP_\mu(T>t)\dd t$.
+For $s>0$, one attempt succeeds with probability $F_\mu(s)$
+and takes expected time $g_\mu(s)$. Renewal gives
+\begin{equation}\label{eq:mean}
+ F_\mu(s)=1-sg_\mu(s),\qquad
+ M_\mu(s)=\frac{g_\mu(s)}{F_\mu(s)}
+ =\frac{1-F_\mu(s)}{sF_\mu(s)} .
+\end{equation}
+A displacement larger than the diameter of $\Omega$ in one unit
+of time forces exit in that time. Iteration gives
+$\sup_x\PP_x(T>t)\le C e^{-ct}$ for some $c>0$.
+Thus the transforms are analytic near the nonnegative real axis,
+$F_\mu>0$ on that axis, and $M_\mu(0)=\E_\mu T$ by continuity.
+The mean is strictly positive. Unless constant, it has only isolated
+contacts with a given level, with no finite accumulation even at
+zero. Interior minima have even order.
+
+We use standard facts about the Dirichlet heat semigroup
+$S_t=e^{-tA}$ \cite{davies,arendt}. It is the transition semigroup
+of the killed process. On arbitrary open sets this identification
+also follows by exhaustion by smooth relatively compact subdomains.
+The exit times increase to $T$ by continuity of paths and compactness
+of a path segment before exit. The Dirichlet forms converge by
+density of compactly supported smooth functions in $H^1_0(\Omega)$.
+The Dirichlet resolvent is compact by zero extension and compact
+embedding on a containing ball. Connectedness and interior positivity
+give a simple first eigenvalue. In particular $p$ is smooth and
+strictly positive in the interior. Normalization and self-adjointness
+give the classical quasi-stationary law (see also \cite{bramburger}
+for the spectral viewpoint on Brownian escape). In particular
+$\PP_p(T>t)=e^{-\lambda_1 t}$ and
+\begin{equation}\label{eq:qsd}
+ F_p(s)=\frac{\lambda_1}{s+\lambda_1},\qquad M_p(s)=m_0 .
+\end{equation}
+
+\begin{lemma}\label{lem:growth}
+For every probability law $\mu$, the function $z\mapsto F_\mu(z^2)$
+initially defined for $z>0$ continues holomorphically to $\Rea z>0$
+and has at most polynomial growth on $\Rea z>1$.
+\end{lemma}
+\begin{proof}
+A direct expectation at complex $z^2$ may diverge.
+For each fixed $\delta>0$ let $p_\delta$ be the density of the
+surviving mass at time $\delta$ from $\mu$. Domination by the free
+Gaussian transition kernel gives
+$\|p_\delta\|_2\le C_d\delta^{-d/4}$, also for singular $\mu$.
+Splitting the survival integral, for real $z>0$ we obtain
+\begin{equation}\label{eq:split}
+ g_\mu(z^2)=
+ \int_0^\delta e^{-z^2 t}\PP_\mu(T>t)\dd t+
+ e^{-z^2\delta}\int_\Omega p_\delta(x)
+             \big[(A+z^2)^{-1}1\big](x)\dd x .
+\end{equation}
+The last pairing is bilinear. Both terms on the right are
+holomorphic for $\Rea z>0$ since $-z^2$ avoids the positive
+spectrum. The identity theorem makes the continuation independent
+of the fixed split point. For the bound alone choose
+$\delta=(1+|z|)^{-2}$. For $\lambda\ge0$,
+\[
+ |\lambda+z^2|\ge (\Rea z)|z| .
+\]
+Indeed in $(z-i\sqrt\lambda)(z+i\sqrt\lambda)$ both factors
+have modulus at least $\Rea z$ and at least one has modulus
+at least $|z|$. The spectral theorem bounds the norm of the
+resolvent accordingly. Both exponentials in \eqref{eq:split}
+are bounded in modulus by $e$ on their respective time ranges.
+Hence $g_\mu(z^2)$ and $1-z^2g_\mu(z^2)$ satisfy the claimed
+polynomial bound on the shifted half-plane.
+\end{proof}
+
+For a level $m>0$ define
+\begin{equation}\label{eq:gap}
+ H_m(s)=1-(1+ms)F_\mu(s)=sF_\mu(s)(M_\mu(s)-m).
+\end{equation}
+By Lemma~\ref{lem:growth}, $H_m(z^2)/(1+z)^N$ is bounded
+holomorphic on $\Rea z>1$ for some integer $N$.
+If it vanishes identically, every rate gives the same mean.
+Otherwise its zeros satisfy the Blaschke condition. Indeed the map
+$z\mapsto (z-2)/z$ takes the half-plane to the disk and Jensen's
+formula there, after removing any zero at the center, gives
+summability of one minus the moduli of the zeros, with multiplicities. Each real zero $z>2$ contributes
+$2/z$. The absence of finite accumulation leaves only finitely
+many prescribed rates at most four. The map $s=z^2$ preserves
+orders at positive points. This proves the necessity in
+Theorem~\ref{thm:sets}.
+
+In the constant case \eqref{eq:mean} forces $T$ to be exponential
+of mean $m$. Necessarily $m=m_0$. Indeed for $t>1$ the surviving
+probability is $\int_\Omega p_1 S_{t-1}1$, where $p_1$ here
+denotes surviving mass at time one. Its leading term is a strictly
+positive multiple of $e^{-\lambda_1(t-1)}$ by the spectral expansion
+and the strictly positive principal eigenfunction.
+
+\section{A signed perturbation with prescribed transform}
+
+Fix a ball $B$ compactly contained in $\Omega$. Let $b\ge0$ be
+a nonzero smooth bump in $B$, and let $\rho>0$ be smaller than
+the distance from its support to the complement of $B$. The next
+lemma produces a time kernel for propagation over that distance.
+Let the sequence $(q_i)$ list each $\sqrt{s_j}$ exactly $a_j$ times.
+We assume $\sum_i1/q_i<\infty$. Set $k=1$ to exclude zero,
+or $k=1+\ell$ for prescribed contact order $\ell\ge1$ there.
+
+\begin{lemma}\label{lem:kernel}
+There is a real even $\psi\in C_c^\infty(-\rho,\rho)$ with Fourier
+transform $D(z)=\int\psi(t)e^{-izt}\dd t$ such that
+$D(\sqrt{\lambda_1})\ne0$ and
+\[
+ D(i\sqrt{s})=-s^k W(s),\qquad s\ge0 .
+\]
+Here $W$ is entire, positive at zero and strictly positive on the
+positive axis except at the $s_j$, where its zeros have orders $2a_j$.
+\end{lemma}
+\begin{proof}
+Choose a real even nonnegative nonzero
+$\eta\in C_c^\infty(-\rho/2,\rho/2)$ with
+$\widehat\eta(\sqrt{\lambda_1})>0$, by keeping its support where
+$\cos(t\sqrt{\lambda_1})>0$. Put $\sinc x=\sin(x)/x$ with value
+one at zero. Choose $N$ so large that
+\[
+ 24\sum_{i\ge N}1/q_i<\rho/2,\qquad
+ \sqrt{\lambda_1}/q_i<\pi\quad(i\ge N).
+\]
+For a finite list take an empty tail. Define
+\begin{equation}\label{eq:kernel}
+ D(z)=(-1)^{k+1}z^{2k}\widehat\eta(z)
+ \prod_i(1+z^2/q_i^2)^2
+ \prod_{i\ge N}\sinc(z/q_i)^{24}.
+\end{equation}
+Both products converge locally uniformly, since the errors from
+one are bounded on each compact set by a constant times $q_i^{-2}$
+for large $i$. At $\sqrt{\lambda_1}$ every factor is nonzero.
+At $z=i\sqrt{s}$ the transform of the even bump is strictly
+positive, and the sinc factors are $\sinh(\sqrt{s}/q_i)/(\sqrt{s}/q_i)$.
+The sign and exact orders follow, with no extra zeros since the
+tails have absolutely summable deviations from one. Evenness gives
+an entire function of $s$ after removing $-s^k$.
+
+We verify the compact support and smoothness directly. For real $x$,
+\[
+ (1+x^2)^2|\sinc x|^{24}\le1 .
+\]
+For $0\le x\le\sqrt2$ the alternating sine series gives
+$0<\sinc x\le1-x^2/6+x^4/120\le1-3x^2/20$.
+Use $1+t\le e^t$. For $x\ge\sqrt2$, use
+$(1+x^2)^2x^{-24}\le(9/4)x^{-20}<1$.
+Truncate the two products at the same index, retaining every
+initial factor before $N$. The inverse transforms are smooth,
+since the polynomial multipliers correspond to derivatives and
+each sinc multiplier to convolution with the uniform law on
+$[-1/q_i,1/q_i]$. Their supports lie in a fixed closed subinterval
+of $(-\rho,\rho)$ by the choice of $N$.
+On the real axis the paired tail bound gives the common majorant
+\[
+ |\xi|^{2k}|\widehat\eta(\xi)|
+       \prod_{i<N}(1+\xi^2/q_i^2)^2 .
+\]
+It is integrable with every polynomial weight. Fourier inversion
+and dominated convergence thus give uniform convergence of all
+derivatives. The real even limit has the same support bound and
+transform \eqref{eq:kernel} by compact support and analytic
+continuation.
+\end{proof}
+
+\begin{lemma}\label{lem:perturb}
+There exists a real $h\in C_c^\infty(B)$ with $\int h=0$ and
+$\int hp\ne0$, for which
+\begin{equation}\label{eq:h}
+ \int_\Omega h U_s=-s^k W(s)\int_\Omega b U_s
+ \qquad (s\ge0).
+\end{equation}
+One can reverse the sign of $\int hp$ while preserving all sign and
+order properties in \eqref{eq:h}.
+\end{lemma}
+\begin{proof}
+Solve $v_{tt}=\Delta v$ on free space with initial data
+$v(0,x)=b(x)$, $v_t(0,x)=0$. Finite propagation speed keeps the
+support strictly inside $B$ for $|t|\le\rho$. This classical
+property follows, for instance, by integrating the wave energy
+over shrinking balls of radius $t_0-t$. The outward flux is bounded
+by the boundary energy density, so vanishing initial data on the
+ball imply vanishing at its apex. Put
+\[
+ h(x)=\int_\R \psi(t)v(t,x)\dd t.
+\]
+For real $s\ge0$, $U_s$ solves $\Delta U_s=sU_s$ in the interior.
+Indeed $1-U_s=s(A+s)^{-1}1$ there by the survival transform and
+interior elliptic regularity. Equality almost everywhere is enough
+for the pairings. No boundary values for $U_s$ are needed.
+Integrating by parts in space, the pairing
+$Y(t)=\int_\Omega v(t,x)U_s(x)\dd x$ satisfies
+$Y''=sY$, $Y'(0)=0$. It equals $\cosh(t\sqrt s)\int bU_s$ for
+$|t|\le\rho$. Pairing against $\psi$ gives \eqref{eq:h}, including
+$\int h=0$ since $U_0=1$. Pairing instead against $p$ replaces
+the hyperbolic cosine by $\cos(t\sqrt{\lambda_1})$. Consequently
+\[
+ \int_\Omega hp=D(\sqrt{\lambda_1})\int_\Omega bp\ne0 .
+\]
+Finally $\widetilde h=h+2\Delta h/\lambda_1$ negates this last
+pairing and multiplies the right side of \eqref{eq:h} by
+$1+2s/\lambda_1$, by the same integration by parts.
+\end{proof}
+
+\begin{proof}[Proof of sufficiency and Theorem~\ref{thm:levels}(1)]
+Since $p$ is positive on the compact support of $h$, the function
+$f=p+\varepsilon h$ is strictly positive in $\Omega$ for small
+$\varepsilon>0$. It has integral one. By \eqref{eq:qsd},
+\eqref{eq:gap} and \eqref{eq:h},
+\begin{equation}\label{eq:realized}
+ M_f(s)-m_0=
+ \varepsilon(1+m_0s)s^{k-1} W(s)
+ \frac{\int b U_s}{F_f(s)} .
+\end{equation}
+This identity includes zero by continuity. Both the final numerator
+and denominator are strictly positive and analytic near each
+nonnegative $s$. This proves all assertions about orders and
+the complete minimizing set.
+
+For a bounded convex domain of diameter $D_\Omega$, the modulus
+of log-concavity of Andrews and Clutterbuck
+\cite[Theorem 1.5]{andrews}, applied to the zero potential,
+gives in the interior
+\begin{equation}\label{eq:hessian}
+ \nabla^2\log p\ \le\ -\pi^2 D_\Omega^{-2} I .
+\end{equation}
+Indeed for a unit vector $e$ and two interior points $x,x+re$
+their comparison gives
+\[
+ \big(\nabla\log p(x+re)-\nabla\log p(x)\big)\cdot e
+ \le -\frac{2\pi}{D_\Omega}\tan\frac{\pi r}{2D_\Omega}.
+\]
+Divide by $r$ and let $r\downarrow0$. For nonsmooth convex domains one may use
+smooth strictly convex inner approximations exhausting compact
+subsets. To obtain them, translate an interior point to zero,
+mollify the convex gauge of $\Omega$, add a small positive multiple
+of $|x|^2$, and take sublevel sets just below one. The gauge is
+Lipschitz, so the sublevel sets can be kept inside $\Omega$ and
+can contain each compact subset eventually. Their diameters are
+at most $D_\Omega$. Testing with compactly supported smooth
+functions proves convergence of the first eigenvalues by the
+Rayleigh principle. The positive $L^2$-normalized eigenfunctions
+converge by compactness, simplicity and interior elliptic estimates,
+in particular in $C^2$ on compact subsets. This proves
+\eqref{eq:hessian} in the limit. In dimension one the bound follows
+directly from the first cosine mode. On the compact support of $h$
+strict negativity persists for small $\varepsilon$ by continuity
+in $C^2$, and elsewhere the density is unchanged.
+\end{proof}
+
+\begin{corollary}[Sampling the exit-time law]\label{cor:sampling}
+On the fixed domain, samples of the uninterrupted exit transform
+at distinct positive rates $s_j\to\infty$ determine the exit-time distribution
+for every launch law if and only if
+$\sum_j1/\sqrt{s_j}=\infty$.
+\end{corollary}
+\begin{proof}
+Apply Lemma~\ref{lem:growth} and the same disk zero test to the
+difference of two transforms. If the sum diverges, agreement at
+the samples gives identical transforms and hence identical
+distributions. If it converges, the laws $p$ and $p+\varepsilon h$
+above give equal samples and different transform values at
+every other positive rate.
+\end{proof}
+Spatial identification is a separate issue. For instance, points
+related by a symmetry of the domain have the same exit-time law.
+
+\section{Moving the common minimum}
+
+\begin{lemma}[Obstruction to localization]\label{lem:local}
+Suppose a launch law agrees with $p\dd x$ outside a compact
+subset of $\Omega$. If its mean takes a fixed value $m$ at
+unbounded positive rates, then $m=m_0$.
+\end{lemma}
+\begin{proof}
+Write $\nu=\mu-p\dd x$ and suppose its support lies at distance
+at least $a>0$ from the complement of $\Omega$. From any point
+there, exit requires at least one signed coordinate displacement
+to reach $a/\sqrt d$. The discounted earliest such hit is at most
+the sum of the discounted individual hits. Each one-sided hitting
+transform is $e^{-a\sqrt{s/d}}$, by solving the bounded half-line
+equation $u''=su$ with $u(0)=1$. Hence
+\[
+ |F_\mu(s)-F_p(s)|\le 2d\|\nu\|_{\mathrm{TV}}e^{-a\sqrt{s/d}},
+\]
+where the norm denotes total variation mass. At a contact with $m$
+the signed difference equals
+$(m_0-m)s/[(1+ms)(1+m_0s)]$ by \eqref{eq:mean}.
+Along unbounded rates these estimates force $m=m_0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:levels}(2)]
+Let $R_s=(A+s)^{-1}$. For a probability density $f$ in the
+operator domain of $A$, self-adjointness and the survival transform
+give
+\begin{equation}\label{eq:resolvent}
+ F_f(s)(M_f(s)-m)
+ =(1+ms)\int_\Omega f R_s1-m
+ =\int_\Omega [(I-mA)f]\,R_s1 .
+\end{equation}
+The formula holds at zero as well. An inhomogeneous equation for
+the designing density therefore controls the entire graph relative
+to a specified horizontal level.
+
+Choose $h$ from Lemma~\ref{lem:perturb}. Let
+$\beta=\int hp/\int p^2$, so that the orthogonal projection of
+$h$ onto the first eigenspace is $\beta p$.
+For $m\ne m_0$ sufficiently close to $m_0$, use either $h$ or
+$\widetilde h$ so that $\beta$ has the sign of $1-m\lambda_1$.
+Use $h,\beta,W$ below for the chosen version. Then
+\[
+ f_m^*=\frac{1-m\lambda_1}{\beta}(I-mA)^{-1}h
+      =p+\frac{1-m\lambda_1}{\beta}(I-mA)^{-1}(h-\beta p).
+\]
+The inverse exists for this punctured neighborhood by discreteness
+of the spectrum. On the orthogonal complement of $p$ it remains
+bounded as $m\to m_0$. Thus $f_m^*\to p$ in $L^2$ and in every
+interior $C^j$ norm. For the latter assertion use the equation
+$(I-mA)f_m^*=(1-m\lambda_1)h/\beta$, subtract the equation
+for $p$ and apply interior elliptic estimates successively on
+nested compact subsets. The two possible right sides use fixed
+smooth functions multiplied by coefficients tending to zero.
+
+To prove positivity throughout the domain we avoid
+assuming a uniform positive lower bound for $p$ near its boundary. Choose a closed ball
+$B_0\subset\Omega$ whose interior contains the support of the
+forcing. For $m$ sufficiently close to $m_0$ the solution $f_m^*$
+is strictly positive on $B_0$. Put
+\[
+ \Lambda=\inf\left\{\int_\Omega|\nabla v|^2:
+       v\in H_0^1(\Omega),\ \|v\|_2=1,\ v=0\text{ a.e.\ on }B_0\right\}.
+\]
+Then $\Lambda>\lambda_1$. Otherwise compactness would give a
+normalized first eigenfunction vanishing on $B_0$, contrary to
+simplicity and positivity. The negative part $v=(f_m^*)_-$
+belongs to $H_0^1$ and vanishes on $B_0$. Testing the equation
+against $v$ gives $\int|\nabla v|^2=m^{-1}\int v^2$.
+Since $m^{-1}<\Lambda$ for $m$ close enough, $v=0$.
+The solution is strictly positive everywhere. Indeed outside the
+support of the forcing it is nonnegative and superharmonic,
+and each component outside $B_0$ meets a neighborhood where the
+solution is positive, by connectedness of $\Omega$. Apply the
+strong minimum principle there.
+
+Normalize $f_m=f_m^*/\int f_m^*$. Its integral before normalization
+tends to one. We have $(I-mA)f_m=c_m h$ for a strictly positive
+constant $c_m$. By $\int h=0$ and $sR_s1=1-U_s$, equation
+\eqref{eq:resolvent} now reads
+\[
+ F_{f_m}(s)(M_{f_m}(s)-m)
+   =c_m s^{k-1}W(s)\int_\Omega b U_s .
+\]
+The value at zero is obtained by continuity. This proves the
+claimed contacts on both sides of $m_0$, and \eqref{eq:realized}
+covers $m=m_0$.
+
+If the domain is convex with smooth boundary, global Dirichlet
+regularity applied to the same difference equation gives
+$f_m\to p$ in $C^3(\overline\Omega)$. Indeed the residual of the
+unnormalized difference goes to zero in every Sobolev norm and
+both functions have zero trace, so one can iterate the elliptic
+estimates from the $L^2$ bound and then use Sobolev embedding.
+In a smooth collar of the boundary divide both functions by the
+inward distance. These quotients converge in $C^2$ by integrating
+their normal derivatives along the inward normal segment.
+The quotient for $p$ is bounded below by a positive constant in a
+sufficiently small collar by the Hopf lemma and compactness.
+Consequently $f_m/p\to1$ in $C^2(\overline\Omega)$.
+Apply \eqref{eq:hessian} to
+$\log f_m=\log p+\log(f_m/p)$ and decrease the interval of
+levels if necessary.
+\end{proof}
+
+\section{Folding an interval and the role of analyticity}
+Consider Brownian motion of generator $\dd^2/\dd y^2$ on $[0,L]$
+reflected at zero and absorbed at $L$. The common launch law is on
+$[0,L)$. Absolute value folds Brownian motion killed on leaving
+$(-L,L)$ into this process. Conversely, any launch law on $[0,L)$
+has a symmetric lift to $(-L,L)$ by giving each nonzero sample
+an independent fair sign. In particular
+\begin{equation}\label{eq:cosh}
+ F_\mu(s)=\frac{C_\mu(\sqrt{s})}{\cosh(L\sqrt{s})},\qquad
+ C_\mu(z)=\int_{[0,L)}\cosh(zy)\dd\mu(y).
+\end{equation}
+This also follows by solving the scalar boundary equation or
+conditioning on the starting point as in \cite{abundo}.
+
+\begin{corollary}\label{cor:interval}
+The exact characterization of Theorem~\ref{thm:sets} holds on this
+reflected interval. The realizing densities can be smooth on
+$[0,L]$, positive, strictly decreasing and strictly log-concave on
+$[0,L)$, vanishing at $L$. These properties hold for every common
+minimum in some open interval about $m_0=4L^2/\pi^2$.
+At $m_0$ the density can agree with
+$\sqrt{\lambda_1}\cos(\sqrt{\lambda_1}y)$ outside any preassigned
+neighborhood of zero, with $\lambda_1=(\pi/(2L))^2$.
+\end{corollary}
+\begin{proof}
+Use a symmetric interior interval about zero, with an even spatial
+bump. The free wave and both versions of the perturbation are
+even by uniqueness. The principal eigenfunction and the resolvent
+solutions are also even. Folding doubles the density on $(0,L)$
+and gives a smooth extension through zero with derivative zero
+there. The Dirichlet condition gives zero at $L$ and the homogeneous
+equation near $L$ gives smoothness through that endpoint.
+At $m_0$ the strict negativity of the second derivative of the
+cosine persists on the compact support of the perturbation, while
+elsewhere the density is unchanged. At the nearby levels,
+interior $C^2$ convergence gives the same sign on a fixed compact
+interval containing the support of the forcing. Outside it the
+positive solution satisfies $f''=-f/m<0$. Thus the folded density
+is strictly decreasing and strictly log-concave on $[0,L)$.
+\end{proof}
+
+\begin{theorem}[Boundary derivatives]\label{thm:analytic}
+Suppose a probability density $f$ smooth up to $L$ near that
+endpoint has infinitely many distinct positive minimizing rates at
+common level $m$. With $\lambda=m^{-1/2}$, the functions
+$f(L-x)$ and $\lambda\sin(\lambda x)$ have identical derivatives
+of every order at $x=0$. Hence if $f$ is real analytic on $(0,L)$
+and extends analytically through $L$, it agrees almost everywhere with the normalized
+principal cosine density and all rates minimize.
+\end{theorem}
+\begin{proof}
+Choose positive minimizing rates $a_j^2$ tending to infinity.
+Such rates exist by analyticity of the mean at every finite point,
+also in the constant case. Equation \eqref{eq:cosh} gives
+\[
+ 2e^{-La_j} C_f(a_j)=\frac{1+e^{-2La_j}}{1+ma_j^2}.
+\]
+For real $a\to\infty$ the left side is
+$\int_0^L e^{-ax} f(L-x)\dd x+O(e^{-La})$.
+For every fixed $N\ge0$ Taylor's theorem near $x=0$ gives
+\[
+ \int_0^L e^{-ax} f(L-x)\dd x
+ =\sum_{j=0}^N\frac{(-1)^j f^{(j)}(L)}{a^{j+1}}
+   +O(a^{-N-2}).
+\]
+Indeed the contribution beyond any fixed small neighborhood is
+exponentially small, and integration of $x^j$ supplies $j!$.
+The Laplace transform on $[0,\infty)$ of $\lambda\sin(\lambda x)$
+equals $1/(1+ma^2)$. Comparing expansions along the unbounded
+sequence forces every coefficient to agree, since the first
+discrepancy would remain nonzero after rescaling by its power of
+$a_j$. Real analyticity then gives $f(y)=\lambda\sin(\lambda(L-y))$
+throughout $(0,L)$. Nonnegativity forces $\lambda L\le\pi$,
+and normalization gives $1-\cos(\lambda L)=1$. Thus
+$\lambda L=\pi/2$, proving the assertion by \eqref{eq:qsd}.
+\end{proof}
+
+The analytic obstruction uses continuation through the absorbing
+endpoint and across the interior. Smoothness there alone is compatible with any admissible
+list. In the reflected model, a constant mean in fact identifies the
+launch law among all probability measures. Its level must be $m_0$,
+so \eqref{eq:cosh} fixes all the even moments. Polynomials in $y^2$
+are dense in $C[0,L]$ by the Weierstrass theorem.
+
+\section{Attainment and scope}
+The requirement of a complete set of minimizers leaves one
+possibility outside the preceding nonempty prescriptions. An
+infimum may be approached only at rates tending to infinity.
+This possibility occurs on every domain in the paper, even with
+a smooth positive law.
+
+Indeed fix a unit vector $\nu$, put $b_*=\sup_{x\in\Omega}x\cdot \nu$,
+and for $j\ge1$ take a nonnegative smooth probability density $f_j$
+supported compactly in
+$\{x\in\Omega:0<b_*-x\cdot \nu<2^{-j}\}$.
+Then
+\[
+ f=\tfrac12 p+\tfrac12\sum_{j\ge1}2^{-j}f_j
+\]
+is a strictly positive probability density smooth in the open
+domain, since the sum is locally finite. Exit occurs no later
+than the projected Brownian motion first hits the supporting
+hyperplane. The latter one-dimensional hitting transform from
+distance $a>0$ is $e^{-a\sqrt s}$, obtained by solving the bounded
+half-line equation $u''=su$, $u(0)=1$. For $s\ge4$ let $j_0$
+be the least positive integer with $2^{-j_0}\sqrt{s}\le1$.
+It follows that
+\[
+ F_f(s)\ge \tfrac12 e^{-1}\sum_{j\ge j_0}2^{-j}
+ \ge \frac{1}{2e\sqrt s},\qquad
+ 0<M_f(s)\le \frac{2e}{\sqrt s}.
+\]
+Hence no rate minimizes. Together with the principal density,
+the finite version of the kernel construction and
+Theorem~\ref{thm:sets}, this accounts for the empty set, the full
+half-line, all finite nonempty sets and exactly the admissible
+infinite proper sets.
+
+\section{Necessity for stationary rates}
+
+For the remainder of the construction write $F=F_\mu$, $g=g_\mu$
+and $a$ for the principal eigenvalue previously denoted by $\lambda_1$.
+From now on $\lambda_j$ denotes the $j$th selected eigenvalue above $a$.
+A nonconstant mean has no finite accumulation of stationary rates
+by analyticity. By Lemma~\ref{lem:growth} and \eqref{eq:split},
+$G(z)=g(z^2)$ and $J(z)=F(z^2)=1-z^2G(z)$ have polynomial growth
+on $\Rea z>1$. Cauchy's estimate gives
+the same for their derivatives on $\Rea z>2$. There
+$G'J-GJ'$ becomes bounded after division by a sufficiently high
+power of $1+z$. On the positive axis $G'J-GJ'$ equals
+$2zJ(z)^2 M'(z^2)$. For a nonconstant mean the disk zero condition
+under $z\mapsto1-4/z$ therefore gives \eqref{test}, including
+multiplicities, since each real zero $z>4$ contributes $4/z$.
+This argument only requires boundedness and openness.
+
+\section{Finding usable eigenfunctions}
+
+We use real Dirichlet eigenfunctions whose spatial integrals
+are nonzero. A uniform supply at high frequency is important.
+\begin{lemma}\label{visible}
+There is a sequence of distinct eigenvalues $\lambda_j>a$
+with $x_j=\sqrt{\lambda_j}$ increasing, $x_j\asymp j$, with
+gaps bounded above and bounded away from zero, and
+$\#\{j:x_j\le t\}=\alpha t+O(1)$ for some $\alpha>0$.
+For each there is a real eigenfunction $e_j$ of integral one
+such that for each fixed $m\ge0$,
+$\|e_j\|_{C^m(\overline\Omega)}\le C_m(1+x_j)^{B_m}$.
+\end{lemma}
+\begin{proof}
+Take a real orthonormal eigenbasis $\phi_i$ of frequencies
+$\kappa_i$ and let $P_j$ be projection onto $j\le\kappa_i<j+1$
+for integer $j\ge0$. We first show
+\begin{equation}\label{unit}
+ \|P_j1\|_2\le C/(1+j).
+\end{equation}
+In a smooth inward distance collar with coordinate $t$, take
+$v=\chi(t)\cos(jt)$ with smooth cutoff one near zero, supported
+strictly before the end of the collar and extended by zero.
+Then $v=1$ on the boundary, $\|v\|_2=O(1)$ and
+$\|(-\Delta-j^2)v\|_2=O(1+j)$ since $|\nabla t|=1$.
+Green's formula applied to $v-1$ and $\phi_i$ yields
+\[
+ \kappa_i^2\langle 1,\phi_i\rangle
+ =(\kappa_i^2-j^2)\langle v,\phi_i\rangle
+ -\langle(-\Delta-j^2)v,\phi_i\rangle.
+\]
+Taking the block norm proves \eqref{unit}.
+
+Write volume in the collar as $J(y,t)\dd t\dd S(y)$ with
+$J(y,0)=1$. For real $q\gg1$ take
+$u=J^{-1/2}\chi(t)\sin(qt)$. The one-dimensional convention
+uses counting measure on boundary points. Integration by parts
+twice gives
+\[
+ \langle 1,u\rangle=|\partial\Omega|/q+O(q^{-2}),\qquad
+ \|u\|_2\le C .
+\]
+In normal coordinates the normal part of $\Delta$ is
+$\partial_t^2+(\partial_t\log J)\partial_t$. Thus
+$(A-q^2)u=g+h$ with
+$g=-2qJ^{-1/2}\chi'(t)\cos(qt)$ supported compactly inside
+and $\|h\|_2\le C$. The function $u$ is smooth with zero trace.
+Since $g$ is supported in the interior and $|\nabla t|=1$,
+$\|(A-q^2)g\|_2\le C q^2$ by differentiation.
+For $|j-q|>D\ge3$ this gives
+\[
+ \|P_j u\|_2\le C\left(
+ \frac{q^2}{(j+q)^2|j-q|^2}+\frac{1}{(j+q)|j-q|}\right).
+\]
+Indeed apply the spectral divisor once to $h$ and twice to
+$(A-q^2)g$. Multiplication by \eqref{unit} and summation
+bounds the contribution of these blocks to $\langle 1,u\rangle$
+by $C/(qD)+O(\log q/q^2)$, splitting at $q/2$ and $2q$.
+Fix $D$ large. Cauchy--Schwarz gives a lower bound $c/q$ for
+the norm of the projection of $1$ onto $|\kappa_i-q|\le D+1$.
+There are at most $C q^d$ modes there by comparison with a
+containing cube. Some $|\langle 1,\phi_i\rangle|$ is therefore
+at least $c q^{-1-d/2}$. Divide this mode by its integral.
+Global elliptic estimates with zero boundary data and Sobolev
+embedding give the required polynomial bounds. Take centers $q$
+on an arithmetic progression of spacing greater than $2D+4$,
+starting sufficiently high. Selecting one frequency per window
+proves the counting and separation assertions.
+\end{proof}
+
+\section{Selecting a spectrum for interpolation}
+
+Let $t_i$ be a list of all target roots, including $k$ copies of
+zero, and write $q_i=\sqrt{t_i}$ for the positive entries.
+For the moment suppose the list infinite. Call bounds
+$O_M((1+x)^{-M})$ for every $M>0$ rapid decay.
+
+\begin{lemma}\label{select}
+A subsequence of Lemma~\ref{visible}, relabeled
+$x_j=\sqrt{\lambda_j}$ in increasing order, satisfies $x_j\asymp j$
+and
+\begin{equation}\label{rapid}
+ \frac{\prod_{i=1}^{n}\big((\lambda_j+t_i)/(1+t_i)\big)}
+ {\prod_{1\le l\le n+1,\,l\ne j}|1-\lambda_j/\lambda_l|}
+ \le C_M(1+x_j)^{-M},\qquad j\le n+1 ,
+\end{equation}
+uniformly in $n$, for every $M>0$. The estimate persists with all $\lambda_l$ replaced by $\mu_l$
+such that $|\mu_l-\lambda_l|\le\eta$ for a sufficiently small
+fixed $\eta>0$.
+\end{lemma}
+\begin{proof}
+We choose the retained frequencies to model a continuous counting
+density. Take a tail of the positive entries with
+$2\sum_{\rm tail}1/q_i<\alpha/2$, all $q_i>1$. Define
+\[
+ w(t)=\alpha-2\sum_{\rm tail}\frac{\mathbf 1_{t\ge q_i}}{q_i},
+ \qquad W(t)=\int_0^t w(v)\dd v.
+\]
+From the original sequence, temporarily denoted $y_m$, keep $y_m$
+whenever $\lfloor W(m/\alpha)\rfloor$ increases from its previous
+value. Its increments are zero or one. Since the original count
+through $t$ is $\alpha t+O(1)$ and $w\le\alpha$, the new count
+is $W(t)+O(1)$. Separation persists and $w\ge\alpha/2$ gives
+$x_j\asymp j$. We may start the original sequence above frequency
+two.
+
+For $x=x_j$ define $K_x(t)=\log|1-x^2/t^2|$. We claim
+\begin{equation}\label{discrep}
+ \sum_{l\ne j}K_x(x_l)=\int_0^\infty K_x(t)w(t)\dd t
+       +O(\log(2+x)).
+\end{equation}
+In fact choose a fixed $0<\delta<1/4$ less than half the
+minimum gap. The intervals $(0,\delta)$ and
+$(x-\delta,x+\delta)$ contain no contributing atoms and their
+absolute integrals are $O(\log(2+x))$ by integrating the
+logarithmic singularities. On each remaining interval the kernel
+is monotone with endpoint magnitudes $O(\log(2+x))$, tending
+to zero at infinity. Integration by parts against the bounded
+count discrepancy proves the claim.
+
+For $v>0$ put
+$J(v)=(1+v)\log(1+v)+(1-v)\log|1-v|$ with the continuous
+value at one. Direct integration gives
+\[
+ \int_0^q K_x(t)\dd t=qJ(x/q),\qquad
+ \int_0^\infty K_x(t)\dd t=0 .
+\]
+Moreover $J(v)\ge\log(1+v^2)$, since its derivative away from
+one is $2\operatorname{arctanh}(\min(v,1/v))\ge2v/(1+v^2)$.
+As $K_x$ is absolutely integrable, \eqref{discrep} gives
+\[
+ \sum_{l\ne j}K_x(x_l)
+ \ge 2\sum_{\rm tail}\log(1+x^2/q_i^2)-C\log(2+x).
+\]
+Omitting factors after $n+1\ge j$ only increases this log sum.
+The log numerator in \eqref{rapid} is bounded above by
+$\sum_{\rm tail}\log(1+x^2/q_i^2)+O(\log(2+x))$.
+The tail sum divided by $\log(2+x)$ tends to infinity, by retaining
+any fixed finite number of terms and then increasing that number.
+This proves \eqref{rapid}.
+
+For the perturbation assertion choose $\eta$ small compared to
+the first gap, the minimum separation of the eigenvalues and
+$\lambda_1-a$ (here $\lambda_1$ denotes the first selected
+eigenvalue). The log numerator changes by at most
+$C\eta\sum_i(1+t_i)^{-1}<\infty$. The log denominator changes
+by at most
+\[
+ C\eta\sum_{l\ne j}(\lambda_l^{-1}+|\lambda_l-\lambda_j|^{-1})
+ \le C'\eta,
+\]
+uniformly, since $|\lambda_l-\lambda_j|\ge c|l-j|(l+j)$.
+\end{proof}
+
+For a finite list of length $n$ we use any $n+1$ distinct
+frequencies of Lemma~\ref{visible}. All bounds in
+\eqref{rapid} then hold with constants depending on that finite
+choice by compactness. In both cases we take $\eta$ sufficiently
+small to keep the perturbed frequencies squared above $a$.
+
+\section{Interpolation with the required exit poles}
+
+For a truncation with $n$ target roots let $N=n+1$.
+Use $N$ parameters $|\mu_j-\lambda_j|\le\eta$ and form
+\[
+ P_n(s)=\prod_{i=1}^n\frac{s-t_i}{1+t_i},\qquad
+ D_N(s)=\prod_{j=1}^{N}(1+s/\mu_j).
+\]
+For each $j$, let $v_j$ be proportional to the permanent of the
+$n$-by-$n$ matrix $(1/(t_i+\mu_l))$ with column $j$ omitted
+from the $n$-by-$N$ array. A permanent sums products over
+bijections between rows and columns, with empty product one.
+Use the same positive factor to normalize $\sum_j v_j/\mu_j=1$.
+
+\begin{lemma}\label{rational}
+There are nonzero real coefficients $d_j$, continuous in the
+parameters, with rapid decay uniformly in $n$ and in the allowed
+box, for which
+\begin{equation}\label{deriv}
+ \frac{P_n(s)}{D_N(s)}\sum_{j=1}^N\frac{v_j}{s+\mu_j}
+ =\sum_{j=1}^N\frac{d_j}{(s+\mu_j)^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put $z_j=-\mu_j$. We have
+\[
+ \sum_{l\ne j}\frac{v_j-v_l}{z_j-z_l}
+ =v_j\frac{P_n'(z_j)}{P_n(z_j)} .
+\]
+Indeed, for each assignment omitting column $j$, replace the
+assigned column $l$ by $j$ in row $i$. The original product
+minus its replacement, divided by $z_j-z_l$, equals the
+original product times $1/(z_j-t_i)$. Sum over the other
+columns and then all assignments. This works with repeated roots.
+Since $D_N''(z_j)/(2D_N'(z_j))=\sum_{l\ne j}(z_j-z_l)^{-1}$,
+the identity cancels every simple-pole coefficient on the left
+of \eqref{deriv}. The function tends to zero at infinity.
+Its double-pole coefficients are
+\[
+ d_j=\frac{\mu_j v_j P_n(-\mu_j)}
+ {\prod_{l\ne j}(1-\mu_j/\mu_l)} .
+\]
+They are nonzero, and $0<v_j\le\mu_j$ and Lemma~\ref{select}
+give the bounds.
+\end{proof}
+
+Define $c_j=d_j/(\mu_j-a)$ and
+\[
+ Q(s)=(s+a)\sum_{j=1}^N\frac{c_j}{s+\mu_j},\qquad
+ M_n(s)=1/a+\epsilon Q(s).
+\]
+Then $Q'$ is exactly \eqref{deriv}. The desired transform is
+\begin{equation}\label{trans}
+ F_n(s)=\frac1{1+sM_n(s)}=
+ \frac{a}{s+a}\left(1+\epsilon a s
+                 \sum_{j=1}^N\frac{c_j}{s+\mu_j}\right)^{-1}.
+\end{equation}
+The poles of this transform must belong to the actual Dirichlet
+spectrum. To arrange this, for real $\epsilon\ne0$ of small
+absolute value solve
+\begin{equation}\label{fixed}
+ \mu_j=\lambda_j+
+ \frac{\epsilon a\lambda_j c_j}
+ {1-\epsilon a\lambda_j\sum_{l\ne j}c_l/(\mu_l-\lambda_j)}
+ \qquad(1\le j\le N).
+\end{equation}
+The denominator is within $C|\epsilon|$ of one uniformly in
+$n$ and the parameters. Indeed
+$\lambda_j/|\mu_l-\lambda_j|\le 1+C\mu_l$ for $l\ne j$
+by separation, and the $c_l$ decay rapidly. The right side
+therefore maps the closed parameter box continuously to itself
+for all sufficiently small $|\epsilon|$, independently of $n$.
+Brouwer's fixed point theorem supplies a solution with
+\begin{equation}\label{shift}
+ 0<|\mu_j-\lambda_j|\le C_M|\epsilon|(1+x_j)^{-M}
+ \quad\text{for every }M>0 .
+\end{equation}
+The parenthesis in \eqref{trans} now vanishes at each
+$-\lambda_j$. Multiplication by $D_N$ gives a polynomial of
+degree at most $N$ with constant coefficient one and these
+$N$ distinct zeros. Hence
+\begin{equation}\label{prod}
+ F_n(s)=\frac{a}{s+a}\prod_{j=1}^N
+               \frac{1+s/\mu_j}{1+s/\lambda_j}
+ =b_0\frac{a}{s+a}+\sum_{j=1}^N b_j\frac{\lambda_j}{s+\lambda_j}.
+\end{equation}
+In particular $b_0+\sum b_j=1$. At a selected pole,
+\[
+ b_j=\frac{a}{a-\lambda_j}
+       (1-\lambda_j/\mu_j)\prod_{l\ne j}
+       \frac{1-\lambda_j/\mu_l}{1-\lambda_j/\lambda_l}.
+\]
+The product is bounded uniformly because the absolute log
+of each ratio is bounded by
+$C|\mu_l-\lambda_l|(\lambda_l^{-1}+|\lambda_l-\lambda_j|^{-1})$.
+Thus $|b_j|\le C_M|\epsilon|(1+x_j)^{-M}$, and
+$|b_0-1|\le C|\epsilon|$.
+
+\section{Realization and passage to infinitely many roots}
+Put $f_n=b_0p+\sum_{j=1}^N b_j e_j$ using the integral-one
+eigenfunctions of Lemma~\ref{visible}. This has unit mass and
+\begin{equation}\label{smooth}
+ \|f_n-p\|_{C^m(\overline\Omega)}\le C_m|\epsilon|
+ \qquad(m\ge0)
+\end{equation}
+by rapid decay. Each summand has zero trace. By Hopf's lemma
+and compactness $p\ge c\,\dist(\cdot,\partial\Omega)$, so
+\eqref{smooth} for $m=1$ gives $f_n\ge p/2$ after reducing
+$|\epsilon|$ uniformly. A signed eigenfunction of integral one
+and eigenvalue $\lambda$ has survival integral against the
+killed heat semigroup equal to $e^{-\lambda t}$ by symmetry.
+Consequently the probability density $f_n$ has exactly the
+transform \eqref{prod}, and its resetting mean is $M_n$.
+By \eqref{deriv} the sign for small positive $s$ is
+$\operatorname{sgn} M_n'(s)=\operatorname{sgn}(\epsilon)(-1)^{n-k}$
+when all $k$ copies of zero are included. This proves the finite
+assertion, including $n=0$.
+
+For an infinite list, place the copies of zero first and take
+$n\ge k$. Fix a small common magnitude $|\epsilon|>0$ and choose
+the sign for each $n$ to give the prescribed initial derivative
+sign $\sigma\in\{-1,1\}$. By \eqref{smooth} pass to a subsequence
+converging in $C^\infty(\overline\Omega)$ to a probability
+density $f\ge p/2$. The exit transforms and their real derivatives
+converge locally uniformly by the uniform exponential tail.
+The same holds for the means and their first derivatives using
+the survival transform at zero. For every fixed $s\ge0$,
+\[
+ \frac{\mu_1}{s+\mu_1}\le
+    \sum_j\frac{v_j}{s+\mu_j}\le1,\qquad
+ 1\le D_N(s)\le\exp\left(s\sum_{j\ge1}(\lambda_j-\eta)^{-1}\right).
+\]
+The first bounds use the convex weights $v_j/\mu_j$.
+On each bounded nonnegative interval the positive multiplier of
+\[
+ \sigma |\epsilon|\,s^k
+ \prod_{i=k+1}^n\frac{t_i-s}{1+t_i}
+\]
+in $M_n'(s)$ is therefore bounded above and bounded away from zero
+independently of $n$. Indeed on $[0,R]$ a lower bound is
+\[
+ \frac{\lambda_1-\eta}{R+\lambda_1-\eta}
+ \exp\left(-R\sum_{j\ge1}(\lambda_j-\eta)^{-1}\right).
+\]
+The displayed product converges normally on
+compact sets, since $\sum_{i>k}(1+t_i)^{-1}<\infty$.
+Its limit has precisely the assigned zeros with their assigned
+orders. The two-sided bounds and analyticity of the limiting
+derivative preserve every order and exclude extra zeros, including
+at the endpoint. This proves the infinite assertion without any
+uniform conditioning assumption on the interpolation nodes.
+
+Taking $|\epsilon|$ arbitrarily small in \eqref{smooth} gives
+the asserted approximation. On a convex domain, the collar division
+argument used for Theorem~\ref{thm:levels} gives
+$\|f/p-1\|_{C^2}\le C|\epsilon|$ by \eqref{smooth} with $m=3$.
+Apply \eqref{eq:hessian}.
+The same holds for each finite construction. Adding the Hessian
+of $\log(f/p)$ preserves the strict sign. This completes the
+proof of Theorem~\ref{main}.
+
+\begin{corollary}
+The same stationary prescriptions hold on $[0,L]$ with reflection
+at zero and absorption at $L$. Realizing densities can be smooth,
+strictly decreasing and strictly log-concave on $[0,L)$.
+\end{corollary}
+\begin{proof}
+Apply the construction on $(-L,L)$. Each eigenfunction of nonzero
+integral there is even by the elementary Dirichlet spectrum. Fold
+by absolute value. Doubling the even density on $(0,L)$ preserves
+strict log-concavity and gives zero derivative at zero, hence
+strict decrease.
+\end{proof}
+
+\section{The limiting level of the oscillations}
+
+The heights in an infinite prescription are constrained even for
+very small perturbations of the ground state.
+
+\begin{corollary}\label{tail}
+Suppose a nonnegative probability density $f\in C^\infty(\overline\Omega)$
+on a smooth bounded domain has some finite-order nonzero normal
+derivative on the boundary, allowing order zero. If $M'$ has
+unbounded positive zeros, then $f$ vanishes on the boundary,
+$B=\int_{\partial\Omega}\partial_{\rm in} f\dd S>0$, and
+\[
+ M(s)=B^{-1}+O_N(s^{-N})\qquad(s\to+\infty)
+\]
+for every $N>0$. In particular each infinite construction in
+Theorem~\ref{main} has this convergence, including along all its local extrema.
+\end{corollary}
+\begin{proof}
+We justify the differentiable expansion used in this assertion.
+Use the distance collar and Jacobian of Lemma~\ref{visible}.
+For $z>0$ the one-attempt transform from a point is the solution
+$U$ of $(\Delta-z^2)U=0$ with boundary value one, at rate $z^2$.
+For complex $|\arg z|<\pi/6$ use $U=1-z^2(A+z^2)^{-1}1$.
+Put $H=2\partial_t+\partial_t\log J$, where the second term
+acts by multiplication, and solve on the collar
+\[
+ H a_0=0,\quad a_0(y,0)=1,\qquad
+ H a_j=\Delta a_{j-1},\quad a_j(y,0)=0\quad(j\ge1).
+\]
+These are smooth by ordinary integration along each normal.
+For an integer $m\ge0$ set
+$V=\chi(t)e^{-zt}\sum_{j=0}^m z^{-j}a_j$.
+Where the cutoff is one,
+$(\Delta-z^2)V=e^{-zt}z^{-m}\Delta a_m$ by cancellation.
+The cutoff derivatives contribute only exponentially small terms.
+Thus $U-V$ has zero trace and $L^2$ norm $O(|z|^{-m-2})$
+by the resolvent bound $1/\Rea(z^2)$.
+Integrating $fV$ in the collar and Taylor expanding
+$f a_j J$ in $t$ gives an expansion of $F(z^2)$ in inverse
+powers of $z$ to arbitrary order uniformly in this sector.
+Indeed integrating $t^l e^{-zt}$ contributes $l!z^{-l-1}$
+up to exponential error, and the Taylor remainder is bounded
+using $\Rea z\ge c|z|$. Cauchy's estimate on disks of radius
+$z/4$ about large positive $z$ permits termwise differentiation,
+with a further inverse power in the remainder.
+
+Let $l$ be the first order for which $\partial_t^l f$ is not
+identically zero on the boundary. This derivative is nonnegative
+by nonnegativity of $f$ and vanishing of all lower orders.
+The leading transform term is $B_l z^{-l-1}$ with
+$B_l=\int_{\partial\Omega}\partial_t^l f\dd S>0$ since
+$a_0(y,0)=J(y,0)=1$. By \eqref{eq:mean} the leading term of
+$M(z^2)$ is $z^{l-1}/B_l$. If $l\ne1$ its derivative has
+eventually fixed nonzero sign. If $l=1$, any first nonconstant
+term in the inverse-power expansion would likewise give
+eventually fixed nonzero derivative sign. This proves the claim.
+The densities constructed for Theorem~\ref{main} vanish at the boundary and are bounded
+below by $p/2$, so Hopf's lemma ensures the hypothesis.
+\end{proof}
+
+The corollary does not identify the limiting level with the global
+infimum. It makes no assertion for a density flat to every order
+on the entire boundary.
+
+For the infinite constructions of Theorem~\ref{main} one can
+quantify the decay more sharply. Passing to the limit in
+\eqref{deriv} with $\mu_j\le\lambda_j+\eta$ gives
+\[
+ |M'(s)|\le|\epsilon|s^k
+ \frac{\prod_{i>k}(1+s/t_i)}
+ {\prod_{j\ge1}(1+s/(\lambda_j+\eta))}.
+\]
+The log of the numerator product is $o(\sqrt s)$ by dominated
+convergence, using $\log(1+u^2)\le2u$ for $u\ge0$ and \eqref{test}.
+Since $\lambda_j+\eta\le Cj^2$, the first $\lfloor\sqrt{s/C}\rfloor$
+terms in the denominator contribute at least $\log 2$ each to its
+logarithm. Thus $|M'(s)|=O(e^{-c\sqrt s})$ for some $c>0$.
+Integrating to infinity and reducing $c$ gives the same estimate
+for $|M(s)-B^{-1}|$.
+
+\section{Physical interpretation and limitations}
+
+The choice of launch density controls how many trajectories start
+within a diffusion length of the absorbing boundary. At large $s$
+this length is of order $s^{-1/2}$ in our units. An interior change
+to the ground state has very little effect in that regime.
+Indeed Lemma~\ref{lem:local} and $F_p(s)\sim a/s$ imply
+$|M(s)-m_0|=O(s e^{-b\sqrt{s/d}})$ for a perturbation supported
+at distance at least $b>0$ from the complement. Thus distinct
+optimal rates can have intervening barriers too small to resolve
+with a given timing precision.
+
+Any positive mean wait $C$ after each interruption, independent of
+the attempts and with the clock off during the wait, eliminates
+infinite ties. The expected number of interruptions is
+$(1-F)/F=sM$, so the new mean satisfies
+\[
+ M_C(s)=(1+Cs)M(s)\ge C(1-F(s))/F(s)\longrightarrow\infty
+\]
+because $T>0$ almost surely. Hence $M_C$ is analytic, nonconstant
+and attains its minimum at only finitely many rates. If $s_*$
+is the smallest minimizer at zero cost, every delayed optimum is
+at most $s_*$ by comparison at $s_*$. As $C\downarrow0$ they
+converge to $s_*$ by uniform convergence on $[0,s_*]$.
+
+The stationary-set construction uses smooth boundary, unlike
+the optimal-set construction at the ground-state level. We do
+not prescribe all critical points and their heights simultaneously.
+The theory assumes a fresh independent draw for each attempt.
+
+\paragraph{Research process and disclosure.}
+AI utilising a research process developed by Alistair David Bates Price
+produced this study. OpenAI Codex agents developed the wave kernel
+and spectral interpolation arguments, challenged the proofs,
+searched prior work and prepared the manuscript. These are analytic
+proofs awaiting independent review. They have not been formally
+verified. No experimental data were collected. Priority remains open.
+
+\clearpage
+\begin{thebibliography}{99}
+\small\raggedright\setlength{\itemsep}{3pt}
+\bibitem{renew} A. Pal and S. Reuveni, First Passage under Restart,
+Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017),
+\href{https://doi.org/10.1103/PhysRevLett.118.030603}{doi:10.1103/PhysRevLett.118.030603}.
+\bibitem{review} M. R. Evans, S. N. Majumdar and G. Schehr,
+Stochastic resetting and applications,
+J.\ Phys.\ A \textbf{53}, 193001 (2020),
+\href{https://doi.org/10.1088/1751-8121/ab7cfe}{doi:10.1088/1751-8121/ab7cfe}.
+\bibitem{mendez} V. M\'endez, R. Flaquer-Galm\'es and D. Campos,
+First-passage time of a Brownian searcher with stochastic resetting
+to random positions, Phys.\ Rev.\ E \textbf{109}, 044134 (2024),
+\href{https://doi.org/10.1103/PhysRevE.109.044134}{doi:10.1103/PhysRevE.109.044134}.
+\bibitem{two} P. Juli\'an-Salgado, L. Dagdug and D. Boyer,
+Diffusion with two resetting points, Phys.\ Rev.\ E \textbf{109},
+024134 (2024), Eq.~(12) and Fig.~6,
+\href{https://doi.org/10.1103/PhysRevE.109.024134}{doi:10.1103/PhysRevE.109.024134}.
+\bibitem{abrupt} P. Juli\'an-Salgado, L. Dagdug and D. Boyer,
+Abrupt transitions in the optimization of diffusion with distributed
+resetting, Phys.\ Rev.\ E (2025), Sec.~II and Fig.~2,
+\href{https://doi.org/10.1103/b15f-47qw}{doi:10.1103/b15f-47qw}.
+\bibitem{interval} A. Pal and V. V. Prasad,
+First passage under stochastic resetting in an interval,
+Phys.\ Rev.\ E \textbf{99}, 032123 (2019),
+\href{https://doi.org/10.1103/PhysRevE.99.032123}{doi:10.1103/PhysRevE.99.032123}.
+\bibitem{abundo} M. Abundo, One-Dimensional Reflected Diffusions with
+Two Boundaries and an Inverse First-Hitting Problem,
+Stoch.\ Anal.\ Appl.\ (2014),
+\href{https://doi.org/10.1080/07362994.2014.959595}{doi:10.1080/07362994.2014.959595}.
+\bibitem{abundoreset} M. Abundo, Inverse first-passage problems of
+a diffusion with resetting,
+\href{https://arxiv.org/abs/2410.16889}{arXiv:2410.16889}.
+\bibitem{cao} X. Cao and W. Xiao,
+One Junction Suffices for Arbitrarily Many Optimal Resetting Rates,
+preprint (2026),
+\href{https://doi.org/10.5281/zenodo.25275331}{doi:10.5281/zenodo.25275331}.
+\bibitem{almira} J. M. Almira, M\"untz Type Theorems I,
+Surveys in Approximation Theory \textbf{3} (2007), especially
+Lemma~9 and the discussion of Blaschke products,
+\href{https://arxiv.org/abs/0710.3570}{arXiv:0710.3570}.
+\bibitem{lux} W. A. J. Luxemburg and J. Korevaar,
+Entire functions and M\"untz--Sz\'asz type approximation,
+Trans.\ Amer.\ Math.\ Soc.\ \textbf{157} (1971), 23--37,
+\href{https://doi.org/10.1090/S0002-9947-1971-0281929-0}{doi:10.1090/S0002-9947-1971-0281929-0}.
+\bibitem{rauch} J. Rauch, Precise Finite Speed with Bare Hands,
+Methods Appl.\ Anal.\ \textbf{12} (2005), 267--278,
+\href{https://projecteuclid.org/journals/methods-and-applications-of-analysis/volume-12/issue-3/Precise-Finite-Speed-with-Bare-Hands/maa/1175797445.full}{Project Euclid}.
+\bibitem{coulhon} T. Coulhon and A. Sikora,
+Gaussian heat kernel upper bounds via the Phragm\'en--Lindel\"of theorem,
+Sec.~3.2, \href{https://arxiv.org/abs/math/0609429}{arXiv:math/0609429}.
+\bibitem{davies} E. B. Davies, \emph{Heat Kernels and Spectral Theory},
+Cambridge University Press, 1989.
+\bibitem{arendt} W. Arendt, A. F. M. ter Elst and J. Gl\"uck,
+Strict positivity for the principal eigenfunction of elliptic operators
+with various boundary conditions, Adv.\ Nonlinear Stud.\ (2020),
+\href{https://doi.org/10.1515/ans-2020-2091}{doi:10.1515/ans-2020-2091}.
+\bibitem{bramburger} J. J. Bramburger,
+Bounding escape rates and approximating quasi-stationary distributions
+of Brownian dynamics, ESAIM Math.\ Model.\ Numer.\ Anal.\
+\textbf{59} (2025), 2789--2807,
+\href{https://doi.org/10.1051/m2an/2025073}{doi:10.1051/m2an/2025073}.
+\bibitem{andrews} B. Andrews and J. Clutterbuck,
+Proof of the fundamental gap conjecture,
+J.\ Amer.\ Math.\ Soc.\ \textbf{24} (2011), 899--916,
+\href{https://doi.org/10.1090/S0894-0347-2011-00699-1}{doi:10.1090/S0894-0347-2011-00699-1}.
+\bibitem{singer} D. Singer, A Bijective Proof of Borchardt's Identity,
+Electron. J. Combin. \textbf{11}, R48 (2004),
+\href{https://doi.org/10.37236/1801}{doi:10.37236/1801}.
+\bibitem{semmler} G. Semmler and E. Wegert, Finite Blaschke products
+with prescribed critical points, Stieltjes polynomials, and moment problems,
+\href{https://arxiv.org/abs/1703.01126}{arXiv:1703.01126}.
+\bibitem{dale} A. Dale, Cauchy Permanent Positivity and Critical-Divisor
+Interpolation for Finite Blaschke Products,
+\href{https://www.alphaxiv.org/abs/2611.cauchy-permanent-blaschke-interpolation}{alphaXiv preprint}.
+\bibitem{watson} M. van den Berg and S. P. Watson,
+Asymptotics for the spectral heat function and bounds for integrals
+of Dirichlet eigenfunctions, Proc. Roy. Soc. Edinburgh
+\textbf{129A} (1999), 841--854.
+\bibitem{han} X. Han, A. Hassell, H. Hezari and S. Zelditch,
+Completeness of boundary traces of eigenfunctions,
+\href{https://doi.org/10.1112/plms/pdv018}{doi:10.1112/plms/pdv018}.
+\bibitem{gilkey} M. van den Berg and P. B. Gilkey, Heat Content
+Asymptotics of a Riemannian Manifold with Boundary,
+J. Funct. Anal. (1994),
+\href{https://doi.org/10.1006/jfan.1994.1022}{doi:10.1006/jfan.1994.1022}.
+\bibitem{finite} AI utilising a research process developed by Alistair
+David Bates Price, How many reset locations does it take to prescribe
+optimal rates? An inverse problem for first passage on a fixed interval,
+companion manuscript.
+\end{thebibliography}
+\end{document}

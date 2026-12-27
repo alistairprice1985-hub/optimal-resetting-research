@@ -1,0 +1,132 @@
+\section{Physical interpretation and resolution of an optimum}
+
+The theorem concerns a particle diffusing in natural scale. Let $a_0$
+now denote the physical distance from launch to absorption and let
+$D_{\max}$ denote the maximum diffusivity. Then the time unit is
+$t_0=a_0^2/D_{\max}$, a laboratory reset rate $\nu$ corresponds to
+$r=\nu t_0$, and the density in the model is
+$w(x)=D_{\max}/D(a_0 x)$. Thus the cutoff $K L^2\le2/9$
+compares the diffusion time across the shorter reflecting segment
+at the slowest diffusivity to the path time unit. For instance, if
+$K=10$, shortening either segment to $0.14a_0$ gives
+$K L^2\le0.196$. This guarantees a single minimum regardless of
+what happens on the other segment within the model. A value above
+the cutoff alone does not predict a tie at that particular contrast.
+
+The local generator is $D f''$ in dimensional variables. A variable
+diffusivity experiment that instead realizes $(D f')'$ has an
+additional drift on smooth pieces. Confinement can produce a
+measurable drift along a diffusivity gradient \cite{lancon}.
+Also the junction here has equal derivative weights and zero holding
+time. The theorem cannot be transferred automatically to channels
+of unequal cross-section or to biased branching. One direct
+realization is a change of clock on a Kirchhoff diffusion, spending
+$w$ times as long at a point as the unit-density process. In the
+absence of killing and resetting this choice makes stationary mass
+proportional to $w$ times length. This follows by integrating
+$f''$ along the edges and cancelling the boundary derivatives.
+
+\paragraph{How large is a tie in the constant-density example?}
+Optical experiments have implemented exponentially timed returns
+\cite{tal} and measured optimal search under resetting \cite{besga}.
+Neither experiment tests the tree theorem. To quantify the resolution
+needed here, take Theorem~\ref{thm:constant} at
+$x_*\simeq1.048477288$. The two strategies $r=0$ and
+$r_*\simeq0.279148266$ both give $M\simeq2.028477288$.
+Solving $M'=0$ numerically between them gives
+$r_{\rm peak}\simeq0.087707814$ and a relative rise of only
+$5.55\times10^{-5}$, about $0.0056\%$. Thus even an exact tie may
+be very hard to distinguish from an almost flat curve. Theorem
+\ref{thm:barrier} counts strategies with an explicit margin.
+
+As a numerical check, subdivide each edge of length $\ell$ into
+$\lceil N\ell\rceil$ equal cells. Give each edge cell of size $h$
+conductance $1/h$ and add $h/2$ to the mass at each of its ends.
+The jump rate across a cell is conductance divided by the mass of
+the departing vertex. For the discrete hitting transform normalized
+to one at the start, the outward difference fluxes at each
+nonabsorbing vertex sum to $r$ times its mass times its value.
+Eliminating a terminal cell with load $A$ therefore replaces the
+load by $rh/2+(A+rh/2)/(1+h(A+rh/2))$. Propagating to the target
+gives the reciprocal transform as in Section~2. The zero-rate
+limit equals $m=x_*+49/50$ by exact trapezoidal integration of
+linear functions. The following values use the continuum rates at
+each resolution, without retuning the mesh.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$N$ & $10^6(M_N(r_{\rm peak})/m-1)$ & $10^6(M_N(r_*)/m-1)$\\
+\midrule
+20 & 37.245 & $-58.247$\\
+80 & 54.402 & $-3.641$\\
+320 & 55.475 & $-0.228$\\
+1280 & 55.542 & $-0.014$\\
+\bottomrule
+\end{tabular}
+\end{center}
+This check tests the scale and illustrates a discretization bias.
+The proof of coexistence uses the preceding rational enclosures.
+
+If each reset takes an extra independent mean time $h$ in
+dimensionless units, with the clock paused and no absorption
+during that time, renewal gives $M_h(r)=(1+hr)M(r)$.
+Indeed the expected number of failed attempts is $rM(r)$.
+Every $h>0$ breaks this tie in favor of zero. Even $h=0.001$
+raises the mean at the former positive optimum by about
+$0.028\%$, five times the original relative barrier. This calculation
+also explains why the theorem concerns constant, instantaneous
+Poisson rates and cannot identify the best strategy among arbitrary
+restart schedules.
+
+\input{resolution}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{comparison.pdf}
+\caption{Mean search time above the common optimum, computed from
+the two continuum formulas at their respective ties. Dots mark
+optimal rates. Both axes change scale between panels. The designs
+differ in geometry as well as density. Peak labels are numerical
+estimates from \texttt{junction/chart.py}. Theorem~\ref{thm:resolution}
+certifies a rise above two percent in panel B.}
+\end{figure}
+
+\section{Verification, scope and provenance}
+The \href{https://github.com/alistairprice1985-hub/optimal-resetting-research/tree/c6a9481cd844bc1c5d0c0e5fd45f6f17fb310535}{companion Lean 4.28 proof snapshot}
+contains a separate derivation of the main order law. Its real
+number entry points are in \texttt{real/SharpOrder.lean} and
+\texttt{real/SmoothOrderReal.lean}. With $u=\min(1,L)$, take
+$k=0$ for $L\le1$ and $2^k\le\min(K,L)\le2^{k+1}$ otherwise.
+The formal inequalities bound the fourth power of the count
+above and below, in the respective extremal statements, by
+absolute multiples of $1+Ku^2(1+k)^2$. This gives the displayed
+logarithmic order by elementary comparison. The formal constants
+are large and are not practical estimates. The formal construction
+includes polynomial reflecting densities, with no uniform control
+of spatial derivatives.
+
+\texttt{StoppedReal.lean} constructs positive linear functionals for
+stopped one-time expectations satisfying a weak generator identity.
+Their survival integral equals the spatial mean used in optimization.
+This does not construct a path-space measure.
+The snapshot also treats the uniqueness cutoff, comparisons for the
+first correction and the homogeneous cases. In particular, for a
+single common density throughout the graph the formal result
+\texttt{RealRestart.constantLocal} excludes two distinct positive
+local minima. For separately constant reflecting densities,
+\texttt{RealRestart.homogeneousSharp} permits two positive global
+minima. The formal proof uses alternative arguments and does not
+certify every calculation in this article. In particular the
+relative-barrier estimates and the one-band reduction are presented
+as analytical arguments. The companion source includes
+\texttt{junction/constant.py} for the rational check and
+\texttt{junction/physical.py} for the mesh test in the
+\href{https://github.com/alistairprice1985-hub/optimal-resetting-research}{research repository}.
+
+\paragraph{Disclosure.}
+AI utilising a research process developed by Alistair David Bates Price
+performed the mathematical work, searches, computation, formalization
+and writing. OpenAI Codex coordinated the work. Separate Gemini web
+conversations challenged earlier versions of selected arguments.
+The attribution identifies the developer of the research process.
+This manuscript is an unrefereed preprint. We welcome corrections
+and references to overlapping results.

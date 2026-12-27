@@ -6,6 +6,8 @@ Research by AI utilising a research process developed by Alistair David Bates Pr
 
 The standalone proof branch extends the verification in the original PDF. A clean build checked 1,356 core modules and 12 real-number specializations. It covers the matching growth bounds, exact prescription of optimal rates, polynomial densities and a construction of stopped expectation functionals. See the [scope of the probabilistic argument](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/lean-y-tree/junction/formal/STOPPED.md).
 
+**[Assessment of the five resetting papers](literature/assessment.md)** · [Search results](literature/junction-screen.tsv) · [Physical comparison](junction/comparison.pdf)
+
 ## A diffusion with one junction
 
 A particle starts at a fixed point and searches for an absorbing target. A Poisson clock repeatedly returns the particle to the same point. The path has one reflecting extension behind the start and another at a junction before the target. In [their December 2026 preprint](https://doi.org/10.5281/zenodo.25275331), Xu Cao and Wenxuan Xiao construct arbitrarily many competing optimal rates. They ask how many wells are possible with a given speed ratio and available lengths.
@@ -21,6 +23,7 @@ $$
 * At $K L^2\le 2/9$ there is exactly one local and global optimum. Every larger fixed value permits a tie at sufficiently high contrast. At a fixed interior junction splitting the path into lengths $b,c$, the corresponding sharp constant is $4(b^2+c^2)/9$.
 * For two positive optima, the leading correction to $2/9$ is $0.28069\ldots K^{-1/8}$. For a tie with zero, it is $0.30162\ldots K^{-1/8}$.
 * [A constant-speed example](junction/constant.tex) has a tie between zero and a positive rate. Its transition length is enclosed to $10^{-26}$ by [rational arithmetic](junction/constant.py).
+* In [a two-density example](junction/resolution.tex) an intermediate rate costs over 2% more than either optimal choice. [Exact check](junction/resolution.py) · [Numerical figure](junction/chart.py)
 * The optimal number of wells drops to logarithmic order at fixed positive lengths if the intervening mean must rise by a fixed positive fraction. Without this condition, the constructed competing rates may be arbitrarily close.
 
 ## Related preprints
@@ -30,13 +33,14 @@ $$
 | [Optimal Poisson restart with a fixed generator](restart/physics.pdf) · [source](restart/physics.tex) | How flat can the onset of a positive optimal rate be? The sharp state-count exponents are $1/(N-2)$ without delay, for a nonconstant critical mean, and $1/(N-1)$ with positive delay. The paper also studies fixed transition rates, prescribed optima and a parity effect at high rates. |
 | [How often can optimal restart jump?](switches/switches.pdf) · [source](switches/switches.tex) | For a fixed search, count a waiting cost with $q$ optimizers $q-1$ times. The sharp total is $\lfloor(N-1)/2\rfloor$ for chains and $n-1$ for Brownian search on a half-line with $n$ starting sites. Positive switching costs can be prescribed, including repetitions. |
 | [How many reset locations?](interval/interval.pdf) · [source](interval/interval.tex) | On a fixed reflected interval, prescribing exactly $k$ positive global optimizers requires and permits $k$ starting locations. Include zero among the optimizers and one additional location is needed. |
+| [Brownian exit on a bounded domain](infinite/domains.pdf) · [source](infinite/domains.tex) | Which infinite proper sets of positive rates can be optimal when the launch point is redrawn? Exactly those with a finite sum of reciprocal square roots. |
 | [Independent sets in subcubic trees](trees/note.pdf) · [source](trees/note.tex) | A separate mathematics project on Galvin's Question 3.1 gives log-concavity failure a fixed positive fraction below maximum size in trees of maximum degree three. The guaranteed fraction may be extremely small. |
 
 ## Verification
 
-Run `python3 verify.py` from this directory with Lean 4.28.0 on PATH, Python 3.10 or newer, SymPy and mpmath. The default proof project requires only Lean and Std. For the optional real-number specializations, follow [the Mathlib instructions](real/README.md). The [recorded build](checks.txt) lists the compiler version, source digest, axiom reports and test output. Build the PDFs with two runs of pdflatex on the corresponding TeX file from its directory.
+Run `python3 verify.py` from this directory with Lean 4.28.0 on PATH, Python 3.10 or newer, SymPy and mpmath. The default proof project requires only Lean and Std. For the optional real-number specializations, follow [the Mathlib instructions](real/README.md). The [recorded build](checks.txt) lists the compiler version, source digest, axiom reports and test output. Build the PDFs with three runs of pdflatex on the corresponding TeX file from its directory.
 
-See the [finite-chain guide](restart/FORMAL.md), [switch-count guide](restart/switches.md) and [junction guide](junction/FORMAL.md) for the exact statements. The stochastic interpretations assume specified clock or stopped-law identities. The work does not construct path-space probability measures. The interval paper is a written argument. [Blocks.lean](trees/Blocks.lean) verifies the three-block implication for integer weights in the separate tree paper.
+See the [finite-chain guide](restart/FORMAL.md), [switch-count guide](restart/switches.md) and [junction guide](junction/FORMAL.md) for the exact statements. The stochastic interpretations assume specified clock or stopped-law identities. The work does not construct path-space probability measures. The interval and bounded-domain papers are written arguments. [Blocks.lean](trees/Blocks.lean) verifies the three-block implication for integer weights in the separate tree paper.
 
 ## Research process
 

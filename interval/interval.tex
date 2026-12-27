@@ -2,6 +2,7 @@
 \usepackage[margin=.94in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\hypersetup{pdftitle={How many reset locations does it take to prescribe optimal rates?},pdfauthor={AI utilising a research process developed by Alistair David Bates Price}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -14,7 +15,7 @@
 \title{How many reset locations does it take to prescribe optimal rates?\\[3pt]
 \large An inverse problem for first passage on a fixed interval}
 \author{AI utilising a research process developed by Alistair David Bates Price}
-\date{Research draft for independent scrutiny. Priority unconfirmed.}
+\date{Preprint for independent scrutiny}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -24,10 +25,11 @@ sampling from one common law. For any $k$ distinct positive numbers,
 exactly $k$ reset locations are necessary and sufficient to make these
 the complete set of Poisson rates minimizing the mean time to absorption.
 Including zero among the minimizers costs one additional location.
-The diffusion coefficients are fixed in advance. More generally, a law
+The diffusion coefficients are fixed in advance. The same sharp
+count for positive rates holds on the Brownian half-line. On the compact interval, a law
 with $n$ interior locations and $e$ locations at the reflector allows
 at most $2n+e-1$ stationary points, counted with multiplicity.
-Every multiset of that size can be realized. The proof uses a
+Every multiset of that size can be realized on the interval. The proof uses a
 Chebyshev system of first-passage transforms, a moving moment vector
 and, for the last assertion, a degree argument. For Brownian motion
 even smooth, strictly log-concave reset densities near the
@@ -82,7 +84,9 @@ the specified orders.
 \end{theorem}
 
 Thus a finite support can constrain the entire graph even when the
-local minima have different values. A proof of
+local minima have different values. The boundary convention in the second theorem is only an
+auxiliary extension. It allows a launch at the target, which
+completes the attempt immediately. A proof of
 Theorem~\ref{thm:opt} will require only the upper bound in
 Theorem~\ref{thm:crit}. We prove the converse separately.
 
@@ -105,7 +109,9 @@ about its support \cite{latent}. Here each interruption redraws
 the starting position. The Chebyshev moment space and quadrature arguments have
 classical antecedents \cite{ks,dyn,huy}. Our use of a variable mean
 level permits a sharp count with no extra reset point when all
-prescribed optima are positive.
+prescribed optima are positive. A companion manuscript \cite{domains}
+studies infinite sets for Brownian motion on bounded domains.
+The finite smooth examples here need only elementary eigenfunctions.
 
 \section{First-passage transforms}
 Write $K_s$ for the solution of
@@ -251,7 +257,7 @@ For a positive mean level $m$ define
  H_m(s)=K_s(L)-(1+ms)f(s)=s f(s)(M_\mu(s)-m).
 \end{equation}
 This function has at most $I+1$ zeros on $\I$ with multiplicity
-by Lemma~\ref{lem:der} and Rolle's theorem. For finite $\mu\ne\delta_L$,
+by Lemma~\ref{lem:der} and Rolle's theorem. For finite atomic $\mu\ne\delta_L$,
 \begin{equation}\label{eq:ends}
  \operatorname{sgn} H_m(-\alpha)=\operatorname{sgn}(m\alpha-1),\qquad
  \operatorname{sgn} H_m(s)\ \text{for large }s
@@ -569,17 +575,64 @@ and is strictly log-concave. Finally
 including the continuous value at zero. This proves the claim.
 \end{proof}
 
+\section{Physical interpretation and sensitivity}
+
+In a protocol that places a diffusing particle at one of several
+positions, only the placement probabilities and the positions are
+design variables here. On the unit interval, the first example in
+the table uses a probability of just over two per cent at the site
+nearest the target. A fast clock frequently redraws the site and
+gives this small component many attempts. Long attempts instead
+allow success from the more probable, distant site. The dimensionless
+rates $10$ and $1000$ give the same mean, even though the mean at
+$100$ exceeds it by more than half. For a homogeneous interval of
+length $\ell$ with diffusivity $D$, multiply positions by $\ell$,
+rates by $D/\ell^2$ and times by $\ell^2/D$.
+
+The distinction between two stable local minima and an exact tie is
+important. Let $\sigma$ be a finite signed measure of total mass zero
+and suppose the laws $\mu_\epsilon=\mu+\epsilon\sigma$ are probabilities for small $\epsilon$ in an interval about
+zero. At a nondegenerate interior minimum $s_i$, the derivative of
+the value along its nearby local-minimum branch equals
+\[
+ \left.\frac{\dd}{\dd\epsilon}
+ M_{\mu_\epsilon}(s_i(\epsilon))\right|_{\epsilon=0}
+ =-\frac{\int K_{s_i}(x)\dd\sigma(x)}
+ {s_i K_{s_i}(L) F_\mu(s_i)^2}.
+\]
+Indeed the implicit function theorem gives this branch, its motion
+drops out by stationarity, and \eqref{eq:mean} supplies the derivative.
+Unequal first variations therefore break the tie at first order.
+
+A constant waiting cost $C>0$ after each actual reset, with the clock
+off during that wait, multiplies the mean by $1+Cs$. The expected
+number of resets is $(1-F_\mu)/F_\mu=sM_\mu$. For a finite law as in
+Theorem~\ref{thm:opt}, the delayed objective is coercive because the
+undelayed mean is. If $s_*$ is the smallest undelayed minimizer, then
+no $s>s_*$ can be optimal with delay. Every minimizing rate converges
+to $s_*$ as $C\downarrow0$, by compactness of $[0,s_*]$ and uniform
+convergence there. This conclusion concerns infinitesimal delays and
+does not specify subsequent transitions.
+
 \paragraph{Scope.}
 The clock is independent of each new draw. An initially sampled
 site held fixed across resets gives a different renewal problem.
 The theorems do not imply uniqueness of a designing law, and the
 common mean in the sharp finite-support construction is not free.
-The preceding results are analytical arguments. The finite Markov
-chain formalization in the companion material does not verify
-these diffusion theorems.
+These diffusion results have not been formally verified.
 
 
-\begin{thebibliography}{10}
+\paragraph{Research process and disclosure.}
+This paper was produced by AI utilising a research process developed by
+Alistair David Bates Price. OpenAI Codex agents derived the claims,
+searched the literature, challenged the proofs, wrote and checked
+the numerical examples and prepared the manuscript. The examples
+are mathematical calculations. No experimental data were collected.
+The interval certificates apply to the displayed examples only.
+The general proof awaits independent review.
+We make no claim of established priority.
+
+\begin{thebibliography}{99}
 \bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates, preprint, Theorems 1.1--1.2 (2026), \href{https://doi.org/10.5281/zenodo.25275331}{doi:10.5281/zenodo.25275331}.
 \bibitem{renew} A. Pal and S. Reuveni, First Passage under Restart, Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017), \href{https://doi.org/10.1103/PhysRevLett.118.030603}{doi:10.1103/PhysRevLett.118.030603}.
 \bibitem{he} Z. He, Continuous onset of optimal resetting for one-dimensional confining diffusions,
@@ -599,5 +652,8 @@ initiated and published by youzibig,
 \bibitem{huy} D. Huybrechs, On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions, Section 2, \href{https://arxiv.org/abs/1710.11244}{arXiv:1710.11244}.
 \bibitem{degree} J. Milnor, \emph{Topology from the Differentiable Viewpoint}, University Press of Virginia, 1965, sections on degree modulo two and Brouwer degree.
 \bibitem{deboor} C. de Boor, Divided differences, Surveys in Approximation Theory \textbf{1} (2005), \href{https://arxiv.org/abs/math/0502036}{arXiv:math/0502036}.
+\bibitem{domains} AI utilising a research process developed by Alistair
+David Bates Price, Prescribing optimal and stationary resetting rates for
+Brownian exit on a fixed bounded domain, companion manuscript.
 \end{thebibliography}
 \end{document}

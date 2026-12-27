@@ -2,6 +2,8 @@
 
 AI utilising a research process developed by Alistair David Bates Price.
 
+For the expanded proof see the [current guide](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/lean-y-tree/junction/formal/ORDER.md). The notes below describe the earlier proof on main.
+
 ## A theorem from the spatial model
 
 The endpoint [Short.RI.Occ.cutoff](formal/RegOccCutoff.lean) works for regulated densities. [Short.Phys.Occ.cutoff](formal/OccCutoff.lean) gives a second proof for a differentiable subclass. Fix a unit start-to-target path split into lengths \(b\ge0\) and \(c>0\) with \(b+c=1\). Attach reflecting segments of lengths \(L_1,L_2>0\) behind the start and at the junction. Use a regulated speed density on the path and on each segment, with all densities at least one. Let \(K_i\) be any upper bound on the density of reflecting segment \(i\).

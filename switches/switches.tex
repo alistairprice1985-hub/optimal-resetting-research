@@ -2,6 +2,8 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={How often can optimal restart jump as the waiting cost changes?},
+ pdfauthor={AI utilising a research process developed by Alistair David Bates Price}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newcommand{\dd}{\,\mathrm{d}}
@@ -9,7 +11,7 @@
 \newcommand{\Lap}{\mathcal L}
 \title{How often can optimal restart jump as the waiting cost changes?}
 \author{AI utilising a research process developed by Alistair David Bates Price}
-\date{Research draft for independent review. Priority unconfirmed.}
+\date{AI-generated preprint for independent review}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -22,8 +24,15 @@ For Brownian search on the half-line with $n$ possible launch
 distances it is at most $n-1$. Both bounds are sharp with every
 switching cost prescribed in advance, including repetitions.
 A reversible path needs exactly $2k+1$ states for $k$ copies,
-or $2k+2$ if all tied rates must be positive. Each Brownian launch site
-can be replaced by a smooth narrow peak. We prove the upper
+or $2k+2$ if all tied rates must be positive. A second construction
+achieves these counts with a fixed starting state and positive
+killing everywhere. At one prescribed cost a path can realize
+all the desired tied rates as well. Across distinct costs we
+characterize which pairs of optimal rates are compatible and
+determine the minimum state count for two observations. Three
+Brownian sites suffice for every compatible pair and can be
+necessary. The prescribed switching costs can also be attained
+with smooth Brownian launch densities. We prove the upper
 bounds by controlling inflections of the reciprocal mean via
 Newton's inequalities for a conservative generator and a
 Laplace-transform identity for Brownian motion.
@@ -46,6 +55,12 @@ Indeed a cycle succeeds with probability $F$ and has expected
 duration $(1-F)(1/r+C)$, giving the formula by renewal
 \cite{pal,evans}. At zero use $M_C(0)=\E T$, possibly infinite.
 
+The mean wait is also a control parameter in diffusion models
+with a potential. Ahmad and Das \cite{ahmad} study its influence
+on continuous and discontinuous transitions to zero restart.
+For a related cost tradeoff, Sunil et al.\ \cite{sunil} penalize
+the distance travelled at reset and value search success by a
+deadline. Here our sole objective is mean elapsed time to absorption.
 Distributed resetting can already produce discontinuous changes
 of the optimal rate when the launch law changes \cite{two,abrupt}.
 He \cite{he} considers the cost variable for a fixed compactly
@@ -84,8 +99,9 @@ intervals of arbitrarily small widths.
 \end{enumerate}
 \end{theorem}
 
-The systems in the converse are chosen for the prescribed
-multiset. Each chosen system, including its starting law, stays
+The systems in the converse can be chosen for the prescribed
+multiset. Theorems~\ref{thm:uniform-path} and~\ref{thm:joint}
+give stronger uniform versions for chains. Each chosen system, including its starting law, stays
 fixed as $C$ varies. A cost repeated three times calls for four
 coexisting rates. The upper bound for Brownian sites extends to
 the particular smooth peaks constructed below. It is not an
@@ -95,6 +111,44 @@ For the empty multiset one exponential lifetime or one Brownian
 site suffices. In particular, the sharp bound for even state counts can
 be attained with every state used.
 
+\paragraph{What changes at a switching cost?}
+Write $V(C)=\min_r M_C(r)$. At fixed rate $r$ the slope in
+$C$ is $rM_0(r)=(1-F(r))/F(r)$, the expected number of paid
+resets before absorption \cite{he}. At $r=0$ in a finite chain
+the slope is zero. This number increases strictly in the rate.
+The function $V$ is concave as the minimum of affine functions.
+At a tie, its left and right derivatives are the expected reset
+counts at the largest and smallest optimizing rates, respectively.
+Indeed evaluating the change at the old and new optimizers bounds
+the difference quotient between their two slopes. The ordering and
+compactness proved below give the two limits.
+Thus a tie among four rates produces one experimentally observable
+jump in the optimal reset count, with weight three in our theorem.
+The other two rates can be optimal at the transition itself.
+
+\paragraph{A three-state test.}
+In time units for which each indicated jump has rate one, use
+the transient generator and launch law
+\[
+ Q=\begin{pmatrix}-2&1&0\\1&-2&1\\0&1&-1\end{pmatrix},
+ \qquad p=(7,8,18)/33 .
+\]
+Only the first state allows absorption. Direct inversion gives
+$M_0(r)=(33r^2+158r+169)/(7r^2+29r+33)$. Hence
+\[
+ M_{1/264}(r)-\frac{169}{33}
+   =\frac{r(r-9)^2}{8(7r^2+29r+33)} .
+\]
+The two optima are exactly $0$ and $9$. Above this cost zero
+alone minimizes. Immediately below it the optimizer tends to $9$.
+Theorem~\ref{thm:main} excludes any further positive switching cost.
+The one-sided slopes of $V$ are $312/7$ and $0$. In particular, the
+two strategies have equal mean elapsed times at the transition
+despite sharply different expected numbers of resets. Measuring
+those counts provides a second observable for a simulation or
+controlled experiment. This prediction assumes that the waiting
+period suspends the reset clock and leaves the next launch law
+unchanged.
 
 \section{Inflections and supporting lines}
 
@@ -125,6 +179,8 @@ Thus $U''$ has at least $2k-1$ distinct positive zeros, or at
 least $2k$ if all contacts are positive. It suffices to bound
 this number. The argument also applies to arbitrarily large
 finite selections if there were infinitely many tie costs.
+
+\input{spacing}
 
 \section{The finite-state bound}
 
@@ -198,6 +254,8 @@ A constant $U$ gives no positive switching cost. Otherwise
 $2k-1\le N-2$, giving the first upper bound. The use of the
 unreduced determinant matters, since cancelling factors does
 not automatically preserve coefficient log-concavity.
+
+\input{dimension}
 
 \section{The Brownian bound}
 
@@ -277,6 +335,8 @@ squared half-width. This makes $\log b$ strictly concave on
 each interior. Its derivative runs from positive to negative,
 as required.
 
+\input{compression}
+
 \section{Prescribing the entire list of costs}
 
 Write the desired costs in decreasing order, with repetitions,
@@ -324,7 +384,8 @@ On the prefix $[0,\delta a_i]$ all terms indexed at least $i$
 sum to at most $4k(1+\eta)C_1\delta r$. Choose $\delta<1/2$
 so that this is at most $\eta C_k r/4$.
 The earlier terms are at most $O(a_i/R)$, uniformly in the
-parameters. The prefix maximum therefore lies in $[0,O(a_i/R)]$.
+parameters. Both the prefix maximum value and any rate attaining it are
+therefore in $[0,O(a_i/R)]$.
 On $I_i$ the terms indexed above $i$ still contribute at most
 $\eta C_k r/4$, by its upper endpoint if $i<k$.
 On the lower parameter face $\theta_i=1-\eta$ we obtain
@@ -421,6 +482,10 @@ rates. Thus zero cannot maximize at any prescribed cost.
 The upper bound $\lfloor(N-1)/2\rfloor=k$ still excludes
 additional ties. This proves the positive-rate assertion.
 
+\input{star}
+\input{uniform}
+\input{joint}
+
 \subsection{A Brownian launch law with one new site per switch}
 
 Use a large $R$ and $a_i=R^{i-k-1}$ for $0\le i\le k$.
@@ -478,30 +543,120 @@ dividing-point inequalities persist. Apply the box argument
 and the smooth curvature bound. This completes the proof of
 Theorem~\ref{thm:main}.
 
-\paragraph{Strict contacts.}
-In each of the minimal constructions all positive contacts at a
-tie are nondegenerate. A contact of order four or higher adds
-at least two zeros of $U''$ counted with multiplicity at the
-contact, in addition to the zeros forced strictly inside the gaps.
-The available surplus is at most one. For $N=2k+1$ the largest
-switching cost must have a contact at zero, since otherwise the
-gaps would use $2k$ zeros. The right derivative of the supporting
-line minus $U$ there is strictly positive. Tangency would make
-$U''$ negative on a right neighborhood and force one extra zero
-inside that gap, exceeding the budget $2k-1$.
+\section{What happens when the count is saturated?}
 
-\paragraph{Scope.}
-These are analytical proofs. They do not specify the rates
-at the switches independently of the costs. In the Brownian
+\paragraph{Strict contacts at every positive cost.}
+Consider a chain attaining the upper bound with $k\ge1$ switches,
+or an atomic Brownian law with $n-1$ switches. The following
+also holds for the smooth peaks above when they attain that bound.
+Every positive optimal rate is nondegenerate at every positive
+cost, even when it is the unique optimizer. Indeed an optimizer
+cannot lie inside any gap between successive contacts, by the
+ordering across costs and the definition of successive contacts
+at its own cost. If the supporting-line gap had zero second
+derivative at such an optimizer, its order would be at least
+four by analyticity and nonnegativity. This would add at least
+two zeros of $U''$ counted with multiplicity outside the open gaps.
+The available surplus is at most one.
+
+\paragraph{The boundary of the no-restart region.}
+For a chain with $k\ge1$ switches put
+\[
+ C_*=\sup_{r>0}\frac{U(r)/U(0)-1}{r}.
+\]
+This number is positive and finite by boundedness, regularity
+and existence of a positive optimizer at a positive cost. Zero
+is optimal exactly for $C\ge C_*$ and uniquely so for $C>C_*$.
+For $N=2k+1$ the largest switching cost must be $C_*$ and
+must include zero, since otherwise the gaps use $2k$ zeros.
+The supporting-line gap has strictly positive right derivative
+at zero. Tangency there would give $U''<0$ immediately to
+the right and force a further positive zero inside that gap.
+In fact $U''(0)>0$ in this odd case. A negative sign would
+force the same extra zero, and a zero at the endpoint would
+itself exceed the budget since the finite-state Wronskian
+argument holds on $[0,\infty)$ as well.
+
+For $N=2k+2$ either a switch involves zero or all ties have
+positive rates. In the latter case at $C_*$ zero is the unique
+optimizer, and the supremum defining $C_*$ can only be approached
+at zero. Thus $C_*=U'(0)/U(0)$. In both cases, whenever
+the supporting line at $C_*$ is tangent at zero one has
+$U''(0)<0$. Indeed all $2k$ available zeros are then used in
+the open gaps, including the extra one in a gap starting at
+a tangent zero contact if present. This again leaves no zero of
+$U''$ at the endpoint. At a unique zero contact the positive
+optimizer therefore approaches zero according to
+\[
+ r_*(C)\sim\frac{U(0)}{-U''(0)}(C_*-C)
+ \qquad(C\uparrow C_*),
+\]
+by compactness and the equation $(1+Cr)U'(r)-CU(r)=0$.
+The last example of Section~\ref{sec:joint} gives tangency
+at a discontinuous transition instead.
+
+With $2k+2$ states and strict slope at a zero tie, all three
+signs of $U''(0)$ occur, even with the same path, cost $C$ and
+positive tied rates $s_1,\ldots,s_k$. In Theorem~\ref{thm:joint}
+take
+\[
+ P_\delta(r)=r(r+\delta)\prod_{j=1}^k(r-s_j)^2,\qquad
+ 0\le\delta\le\left(\sum_j1/s_j\right)^{-1}.
+\]
+The constructed $B$ varies continuously in $\delta$, by the
+strict scalar derivative and the basis expansion. The gap
+$(1+Cr)/m-U$ equals $C P_\delta/(mB)$. Its slope at zero
+is positive for $\delta>0$. Its second derivative at zero
+has the sign of
+\[
+ 1-\delta\left(2\sum_j 1/s_j+B'(0)/B(0)\right).
+\]
+Since $B$ has positive coefficients the sign changes across
+the indicated range and all three possibilities occur with
+$\delta>0$. In the zero-curvature case the endpoint zero
+of $U''$ must be simple and $U'''(0)>0$, as a negative sign
+would require another zero inside the first gap.
+
+\paragraph{Scope and verification.}
+These are analytical proofs. The simultaneous prescription of
+rates and cost in Section~\ref{sec:joint} concerns one switching
+cost. At several distinct costs unrestricted
+prescription is impossible by Theorem~\ref{thm:spacing}. In the Brownian
 examples the switching rates can be very small and the competing
 mean values very close. Neither the number of states nor the
-number of sites is a lower bound on experimental resolution.
+number of sites alone determines the resolution needed to distinguish
+the optima. The assumptions exclude a position-dependent return
+time correlated with the failed attempt. The construction of sharp
+examples may require widely separated time or length scales.
 
-\begin{thebibliography}{9}
+The accompanying Lean 4.28 development checks the sharp counts and
+prescription of positive costs for finite chains and atomic Brownian
+launch laws, using the finite event model and the Brownian hitting
+transform, respectively. It does not construct Brownian sample paths.
+The smooth extension, uniform path theorem, general two-observation
+converse and compression argument are analytical results. Formal
+checks of the principal theorems do not certify all the arguments here.
+
+\paragraph{Research and writing disclosure.}
+AI utilising a research process developed by Alistair David Bates
+Price generated this work. OpenAI models running in Codex developed
+the statements and proofs, searched for prior results, challenged
+the arguments, wrote the manuscript and produced the computational
+checks. The internal reviews are AI-assisted. Human peer review
+and priority remain unconfirmed.
+
+\begin{thebibliography}{99}
 \bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart,
 \href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017)}.
 \bibitem{evans} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting,
 \href{https://doi.org/10.1088/1751-8121/aaf080}{J.\ Phys.\ A (2019)}.
+\bibitem{ahmad} S. Ahmad and D. Das, Comparing the roles of time
+overhead and spatial dimensions on optimal resetting rate vanishing
+transitions, in Brownian processes with potential bias and stochastic resetting,
+\href{https://doi.org/10.1088/1751-8121/acbb43}{J.\ Phys.\ A (2023)}.
+\bibitem{sunil} J. C. Sunil, R. A. Blythe, M. R. Evans and S. N. Majumdar,
+Minimizing the Profligacy of Searches with Reset,
+\href{https://arxiv.org/abs/2404.00215}{arXiv:2404.00215 (2024)}.
 \bibitem{two} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Diffusion with two resetting points,
 \href{https://doi.org/10.1103/PhysRevE.109.024134}{Phys.\ Rev.\ E \textbf{109}, 024134 (2024)}.
 \bibitem{abrupt} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Abrupt transitions in the optimization of diffusion with distributed resetting,

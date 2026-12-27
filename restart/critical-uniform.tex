@@ -176,8 +176,7 @@ order, using positivity of the Taylor coefficients of $(1+Hr)B$
 at $-\delta$. For the full-degree conclusion any real factor
 common to $B,D$ can be canceled in real linear and conjugate
 quadratic factors. Each possible reduced denominator has strictly
-positive Taylor coefficients at $-\delta$ for $B$ close to $C$:
-there are finitely many monic divisors of $D$, those dividing
+positive Taylor coefficients at $-\delta$ for $B$ close to $C$. Indeed there are finitely many monic divisors of $D$, those dividing
 nearby $B$ must divide $C$ in the limit, and each corresponding
 quotient of $C$ is strictly stable to the left of $-\alpha$.
 The smaller delayed count after cancellation would contradict
@@ -280,6 +279,19 @@ $x_m$ sufficiently small. This proves $H T_j\le C$ for all odd
 $j\le m$ and hence the stated bound. All constants may be
 chosen for $j\le d$ by the delayed derivative count.
 
+\paragraph{When the extra power is impossible.}
+If the initial mean killing rate $p q=a_0$ stays bounded below by
+a positive constant, the stronger bound $HT_m=O(1)$ holds also
+for even $m$. Indeed $K^{(m)}$ is uniformly bounded for $x$ near
+zero by analytic division in the definition of $K$ and the uniform
+convergence of the series for $G$. Apply the absolute divided
+difference estimate at $j=m$ and use $G(-h)\asymp a_0$.
+In particular a network with strictly positive killing in every
+state cannot achieve the larger even-case scale. Moreover a
+stationary point of even multiplicity is a stationary inflection,
+so the parity statement concerns the full set of stationary
+rates. Interior local minima require odd multiplicity.
+
 \paragraph{Sharpness.}
 For each $m$ use the symmetric unit-rate path on $m+1$ sites,
 with killing at rate one only at site one. It has $S=m+1$ by
@@ -314,7 +326,7 @@ Choose a large fixed $A>0$ and seek
 with $u$ bounded away from zero and the $b_i$ bounded.
 The stationary equations above, divided by $t$ for $j<m$ and
 left unchanged for $j=m$, have the following uniform expansions
-as $t\downarrow0$:
+as $t\downarrow0$.
 \begin{align*}
  0={}&j b_j+
  \frac m t[x_1,\ldots,x_j]x^{m-1}
