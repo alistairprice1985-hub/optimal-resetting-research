@@ -36,6 +36,8 @@ The short argument in [Section 6](paper.md#6-an-obstruction-to-endpoint-balance)
 
 The [analytic supplement](branches.md) treats any two positive even contact orders adding to $2m$. It proves that the spatial span decreases strictly as the ratio of the slower to the faster rate increases to one. It also allows fixed interior contacts while the outer pair moves inward. The note gives the large-span limit, distinguishes earlier local and two-site results, and includes its own [literature register](search/branch-queries.tsv). The argument is unrefereed and has no full Lean verification. Run the [small integer check](branches.js) with Node.js to reproduce the new polynomial expansion and scale inequalities. [Expected output](branches.txt)
 
+The [floating-point diagnostic](branch-example.js) starts from the [earlier three-site example](https://github.com/Aoireumhal/brownian-resetting-span/blob/b271f22fbd21118bc6f0d1a42dd876bed2fe3c80/paper/finite-layouts.zh-CN.md?plain=1#L1037-L1046). At frequency 0.14 it reproduces the earlier span 8.12579902 and derivative −9.74413232, then tests the sign at eight other frequencies. The diagnostic uses ordinary floating-point arithmetic. Individual last digits can depend on the JavaScript engine. [Example output](branch-example.txt)
+
 ## Further verification
 
 The [formal proofs](formal/) include a Lean proof of the quintic bound on the entire interval used in Section 7.1. A [second proof of the five frequency bounds](frequency.md) works directly with tilted moments. Its [exact checker](frequency.js) has no external dependencies. The general analytic argument in the paper still requires independent review.
@@ -49,6 +51,7 @@ node verify.js
 node digits.js
 node frequency.js
 node branches.js
+node branch-example.js
 ~~~
 
 * [verify.js](verify.js) checks the small-degree mass comparisons, the bounds on node positions, the scale table and all fifteen Bernstein tests in the proof. [Expected output](arithmetic.txt)
