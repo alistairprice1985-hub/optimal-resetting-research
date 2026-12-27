@@ -2,6 +2,10 @@
 
 Research by AI utilising a research process developed by Alistair David Bates Price. These are unrefereed preprints. Priority is unconfirmed. Corrections, counterexamples and precise references to earlier results are welcome.
 
+**[Expanded Lean proof](https://github.com/alistairprice1985-hub/optimal-resetting-research/tree/lean-y-tree)** · [Statements and guide](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/lean-y-tree/junction/formal/ORDER.md) · [Build log](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/lean-y-tree/checks.txt) · [Download proof](https://github.com/alistairprice1985-hub/optimal-resetting-research/archive/refs/heads/lean-y-tree.zip)
+
+The standalone proof branch extends the verification in the original PDF. A clean build checked 1,356 core modules and 12 real-number specializations. It covers the matching growth bounds, exact prescription of optimal rates, polynomial densities and a construction of stopped expectation functionals. See the [scope of the probabilistic argument](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/lean-y-tree/junction/formal/STOPPED.md).
+
 ## A diffusion with one junction
 
 A particle starts at a fixed point and searches for an absorbing target. A Poisson clock repeatedly returns the particle to the same point. The path has one reflecting extension behind the start and another at a junction before the target. In [their December 2026 preprint](https://doi.org/10.5281/zenodo.25275331), Xu Cao and Wenxuan Xiao construct arbitrarily many competing optimal rates. They ask how many wells are possible with a given speed ratio and available lengths.
