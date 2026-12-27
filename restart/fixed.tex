@@ -1,0 +1,71 @@
+\subsection{A common optimum value on a fixed irreducible chain}
+The preceding local coordinates also give a choice of level that
+works for \emph{all} finite lists at once.
+\begin{theorem}\label{thm:fixed}
+Fix an irreducible transient generator and write $S=\dim\mathcal K$
+and $d=S-1\ge1$. For any neighborhood of its quasi-stationary
+law there exists a single $\beta>0$ with the following property.
+Any $k$ distinct positive rates and optional endpoint $z\in\{0,1\}$
+with $k+z>0$ and $2k+z\le d$ are the exact global minimizing set
+at value $1/\beta$ for some strictly positive starting law in the
+neighborhood. Each interior minimum is nondegenerate and the
+endpoint, when selected, has positive right derivative.
+The survival transform can always be made to have full degree $S$.
+For $S\ge3$ the same generator and level at criticality permit
+an affine family of laws with
+$r_*(t)\sim(t/d)^{1/(d-1)}$ for every global minimizer.
+\end{theorem}
+\begin{proof}
+Use the unreduced determinant $D$ on $\mathcal K$ and write
+$D=(r+\alpha)C$. All roots of $C$ have real part strictly less
+than $-\alpha$ by irreducibility and positivity of the active
+semigroup at every positive time. Thus $C(-\alpha)>0$ by pairing
+conjugate factors. Choose $\beta$ arbitrarily close to $\alpha$,
+larger for odd $S$ and smaller for even $S$. Then
+$D(-\beta)=(-1)^S\delta$ with $\delta=|D(-\beta)|>0$.
+For the prescribed positive rates $s_i$ put
+\[
+ P(r)=\left(\frac r\beta\right)^z
+ \prod_{i=1}^k\left(\frac{r-s_i}{\beta+s_i}\right)^2
+ \left(1+\frac{2r}{\beta}\right)^{d-2k-z}.
+\]
+This has degree $d$, nonnegative values on the half-line and
+$P(-\beta)=(-1)^d$. Its coefficients are bounded uniformly over
+the choice of knots and over $\beta$ near $\alpha$, since every
+linear factor has uniformly bounded coefficients. Hence
+\[
+ B=\frac{D+\delta P}{r+\beta}
+\]
+is a monic polynomial of degree $d$ converging uniformly in
+coefficient space to $C$ as $\beta\to\alpha$, by synthetic division.
+A single $\beta$ therefore suffices for the fixed right inverse
+of the previous theorem to produce all the laws in the given
+neighborhood. The denominator $A=D-rB=DF$ is strictly positive
+on $[0,\infty)$ by realization. Exactly,
+\begin{equation}\label{eq:fixed}
+ M-1/\beta=\frac{\delta P}{\beta A}.
+\end{equation}
+This proves the prescribed minima and their orders. The possible
+zeros of $P$ are nonnegative or $-\beta/2$, all strictly to the
+right of the zeros of $D$ for our choice of $\beta$.
+Thus $B$ and $D$ have no common root.
+
+For $d\ge2$ replace $P$ by
+\[
+ P_t(r)=\beta^{-d}\big[r^d-t r(1+r/\beta)\big].
+\]
+The value at $-\beta$ is unchanged and the same uniform bound
+holds for $|t|\le1$. We may choose the preceding $\beta$ close
+enough for this additional family as well. The resulting laws
+are affine in $t$. At $t\le0$ only zero minimizes. For $t>0$
+small all minimizers exist and are positive since the gap in
+\eqref{eq:fixed} is negative just to the right of zero and
+nonnegative for $r\ge1$.
+Every minimizer satisfies $r^{d-1}<t(1+r/\beta)$.
+Substitute $r=t^{1/(d-1)}x$ in \eqref{eq:fixed} and divide by
+$t^{d/(d-1)}$. On bounded intervals the resulting function
+converges uniformly to a positive constant times $x^d-x$.
+The preceding bound confines every minimizer to such an
+interval after rescaling, yielding the stated equivalent.
+\end{proof}
+

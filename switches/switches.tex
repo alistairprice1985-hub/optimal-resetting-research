@@ -1,0 +1,519 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Lap}{\mathcal L}
+\title{How often can optimal restart jump as the waiting cost changes?}
+\author{AI utilising a research process developed by Alistair David Bates Price}
+\date{Research draft for independent review. Priority unconfirmed.}
+\begin{document}
+\maketitle
+\begin{abstract}
+A searcher pays a mean wait $C$ at each Poisson restart. Hold
+the entire underlying search fixed and increase $C$. Count a cost
+at which $q$ distinct rates tie for the optimum with weight $q-1$.
+For an absorbing Markov chain with $N$ transient states the total
+over positive costs is at most $\lfloor(N-1)/2\rfloor$.
+For Brownian search on the half-line with $n$ possible launch
+distances it is at most $n-1$. Both bounds are sharp with every
+switching cost prescribed in advance, including repetitions.
+A reversible path needs exactly $2k+1$ states for $k$ copies,
+or $2k+2$ if all tied rates must be positive. Each Brownian launch site
+can be replaced by a smooth narrow peak. We prove the upper
+bounds by controlling inflections of the reciprocal mean via
+Newton's inequalities for a conservative generator and a
+Laplace-transform identity for Brownian motion.
+\end{abstract}
+
+\section{The question}
+
+Let $T$ be the uninterrupted time to absorption. The launch
+law is sampled afresh at the first attempt and after every reset.
+During each attempt an independent exponential clock of rate
+$r$ runs until it rings or absorption occurs. In the former case
+a nonnegative independent wait of mean $C$ precedes the next
+attempt. The clock is off during the wait. There is no initial
+charge. Write $F(r)=\E e^{-rT}$ and
+\[
+ M_C(r)=(1+Cr)\frac{1-F(r)}{rF(r)},\qquad
+ U(r)=\frac1{M_0(r)}=\frac{rF(r)}{1-F(r)} .
+\]
+Indeed a cycle succeeds with probability $F$ and has expected
+duration $(1-F)(1/r+C)$, giving the formula by renewal
+\cite{pal,evans}. At zero use $M_C(0)=\E T$, possibly infinite.
+
+Distributed resetting can already produce discontinuous changes
+of the optimal rate when the launch law changes \cite{two,abrupt}.
+He \cite{he} considers the cost variable for a fixed compactly
+supported Brownian launch law separated from the target. That
+work proves ordering of global optima, finiteness of the set of
+tie costs and eventual uniqueness, and constructs a smooth law
+with one positive switching cost. The supporting-line argument
+and the use of curvature between contacts also appear there.
+We ask for the maximum total number of switches as a function
+of the number of states or of launch sites, and whether the
+costs of those switches can be fixed in advance. This is a
+different prescription from fixing optimal \emph{rates} at
+a single cost as in the tree construction of Cao and Xiao
+\cite{cao}.
+
+\begin{theorem}\label{thm:main}
+For fixed dynamics and launch law let $q(C)$ be the number of
+distinct global minimizers of $M_C$ on $[0,\infty)$. Form a
+multiset by including each $C>0$ exactly $q(C)-1$ times.
+\begin{enumerate}
+\item For a continuous-time Markov chain with $N$ transient
+states and almost sure absorption from each, the multiset has
+size at most $\lfloor(N-1)/2\rfloor$. Any nonempty multiset of
+$k$ positive real numbers occurs exactly on a nearest-neighbor
+path of $2k+1$ transient states with reversible internal
+transitions, killing at one end and a strictly positive starting law.
+If every rate in every tie must be positive, the minimum number
+of transient states is $2k+2$, again attainable on such a path.
+\item For Brownian motion of generator $\partial_{xx}$ on
+$(0,\infty)$ killed at zero, with a launch law on $n$ distinct
+positive sites, the multiset has size at most $n-1$.
+Any nonempty multiset of $k$ positive real numbers occurs
+exactly with $k+1$ sites. The same prescription is possible
+with a smooth density supported on $k+1$ disjoint compact
+intervals of arbitrarily small widths.
+\end{enumerate}
+\end{theorem}
+
+The systems in the converse are chosen for the prescribed
+multiset. Each chosen system, including its starting law, stays
+fixed as $C$ varies. A cost repeated three times calls for four
+coexisting rates. The upper bound for Brownian sites extends to
+the particular smooth peaks constructed below. It is not an
+upper bound based solely on the number of connected components
+of the support of an arbitrary density.
+For the empty multiset one exponential lifetime or one Brownian
+site suffices. In particular, the sharp bound for even state counts can
+be attained with every state used.
+
+
+\section{Inflections and supporting lines}
+
+For positive $C$, minimize the mean by maximizing $U(r)/(1+Cr)$.
+In the chain model $U$ is positive, bounded, and analytic on
+$[0,\infty)$. We verify this below. In the Brownian model $U$
+is positive and analytic on $(0,\infty)$ and tends to zero at
+both ends. In each case the positive maximum is attained in a
+compact set and the maximizing rates are finite in number by
+analyticity. At maximum value $a$ the graph of $U$ lies below
+the line $a(1+Cr)$ and the optimal rates are the contacts.
+For $C_1<C_2$ each optimizer at $C_2$ is at most each optimizer
+at $C_1$, since $(1+C_1 r)/(1+C_2 r)$ decreases strictly.
+A positive rate cannot be shared between two costs, since at an
+interior optimizer $U'/U=C/(1+Cr)$. The objective has uniform
+tail control on compact positive cost intervals. Taking one-sided
+limits of the ordering therefore shows that a tie is a discontinuous
+change between its extreme rates.
+
+Consider any finite selection of costs contributing a total
+of $k>0$ copies. There are $k$ intervals between successive
+contacts at these costs, with disjoint interiors. Inside each
+interval $U''$ is positive somewhere, since a concave graph
+could not lie strictly below its chord. Near each positive
+contact $U''$ is negative on both punctured sides, by the first
+nonzero Taylor term of the gap from the supporting line.
+Thus $U''$ has at least $2k-1$ distinct positive zeros, or at
+least $2k$ if all contacts are positive. It suffices to bound
+this number. The argument also applies to arbitrarily large
+finite selections if there were infinitely many tie costs.
+
+\section{The finite-state bound}
+
+Write $Q$ for the transient generator acting on column functions,
+$p$ for the starting row vector and $\kappa=-Q\mathbf1$ for
+the column of killing rates. Use the unreduced polynomials
+\[
+ D(r)=\det(rI-Q),\qquad B(r)=p\,\operatorname{adj}(rI-Q)\mathbf1,
+ \qquad d=N-1 .
+\]
+The survival integral gives $B/D=(1-F)/r$ by the resolvent
+of $Q$. Thus $B$ is monic of degree $d$, $B(0)>0$ and
+$U=D/B-r$ has numerator degree at most $d$ over $B$.
+This verifies boundedness and regularity. The important
+coefficient property comes from restoring mass immediately
+at each killing:
+\begin{equation}\label{eq:lap}
+ \det(rI-Q-\kappa p)=D(r)(1-F(r))=r B(r).
+\end{equation}
+Here $(rI-Q)^{-1}\kappa$ is the column of absorption transforms.
+The matrix $-Q-\kappa p$ is a singular $M$-matrix as the
+negative of a conservative generator.
+
+\begin{lemma}
+If $U$ is nonconstant, $d\ge1$ and $U''$ has at most $d-1$
+positive zeros, even with multiplicities.
+\end{lemma}
+\begin{proof}
+The roots of $B$ have strictly negative real part. Indeed the
+only possible root of the determinant in \eqref{eq:lap} on
+the imaginary axis is zero by the row disks of the generator,
+and $B(0)>0$. Therefore its coefficients are strictly positive
+by pairing conjugate factors. By Holtz's Newton inequalities
+for $M$-matrices \cite{holtz}, the coefficients of $rB$
+after division by the corresponding binomial coefficients
+are log-concave. Strict log-concavity of the binomial
+coefficients gives strict ordinary log-concavity of the
+coefficients of $B$ at every interior index.
+
+Write $b_i(r)=B^{(i)}(r)/i!$ and take out-of-range coefficients
+to be zero. Strict log-concavity persists at every $r\ge0$.
+Indeed while it holds, for $1\le i<d$,
+\[
+ (b_i^2-b_{i-1}b_{i+1})'
+ =(i+2)(b_i b_{i+1}-b_{i-1}b_{i+2})\ge0 .
+\]
+The positive differences at zero cannot have a first failure.
+
+Consider $1,r,1/B,r/B,\ldots,r^{d-1}/B$. The leading Wronskian
+ending in $r^{i-1}/B$ for $1\le i\le d$ is nonzero. Multiply
+all functions by $B$ and move $1,r,\ldots,r^{i-1}$ to the
+front. The remaining two-by-two determinant is
+\[
+ (i+1)(B^{(i)})^2-i B^{(i-1)}B^{(i+1)}
+ =(i+1)(i!)^2(b_i^2-b_{i-1}b_{i+1})>0 .
+\]
+Expanding instead along the initial columns $1,r$ shows that
+the second derivatives of the $d$ fractions have nonvanishing
+leading Wronskians. A nonzero combination of such a list has
+at most $d-1$ zeros with multiplicities. To see the criterion,
+divide by the first function and differentiate. The shorter
+list has the same property since its leading Wronskians are
+the original ones divided by powers of the first function.
+Induct using Rolle's theorem with multiplicities \cite{ks}.
+Finally $U$ is in the indicated span by polynomial division,
+and $U''$ cannot vanish identically since $U$ is bounded and
+nonconstant.
+\end{proof}
+
+A constant $U$ gives no positive switching cost. Otherwise
+$2k-1\le N-2$, giving the first upper bound. The use of the
+unreduced determinant matters, since cancelling factors does
+not automatically preserve coefficient log-concavity.
+
+\section{The Brownian bound}
+
+Put $s=\sqrt r$, $f(s)=F(s^2)=\int e^{-s x}\dd\mu(x)$ for the
+launch law $\mu$. This is the standard hitting transform from
+the decaying solution of the backward equation. Write
+$h(x)=\mu((x,\infty))$ and $V(x)=\int_0^x(h*h)(u)\dd u$,
+with convolution on the half-line. Then
+\begin{equation}\label{eq:ratio}
+ 4s^3 U''(s^2)
+ =\frac{\dd}{\dd s}\frac{s^3 f'(s)}{(1-f(s))^2}
+ =-\frac{\dd}{\dd s}
+   \frac{\Lap[x\dd\mu](s)}{\Lap[V(x)\dd x](s)} .
+\end{equation}
+The first identity follows by differentiating $s^2 f/(1-f)$
+twice with respect to $r$. The second uses
+$\Lap h=(1-f)/s$. Here $V$ is positive at all positive $x$.
+For a compact law separated from zero, $U$ decays at infinity
+and is asymptotic to $s/\int x\dd\mu$ as $s\downarrow0$.
+
+\paragraph{An ordered-transform argument.}
+Let $B_1,\ldots,B_q$ be Laplace transforms of nonzero positive
+measures in increasing spatial order, with strict ordering for
+almost every choice of one point from each. Assume all transforms
+are finite on $(0,\infty)$. Put $D=\sum B_i$ and
+$S_j=\sum_{i>j}B_i/D$. Then
+\[
+ W(S_1',\ldots,S_j')=W(1,S_1,\ldots,S_j)
+ =\frac{W(B_1,\ldots,B_j,\sum_{i>j} B_i)}{D^{j+1}}\ne0 .
+\]
+The second equality follows by multiplication and column
+differences. The final determinant integrates a Vandermonde
+in the negative spatial variables times a positive exponential.
+All differentiations are valid by local exponential domination.
+Thus a nonzero combination of the $q-1$ tail derivatives has
+at most $q-2$ zeros, including multiplicities.
+
+For $n$ positive atoms split $V\dd x$ into $n+1$ pieces at
+their locations and interlace them with the atoms of $x\dd\mu$.
+The normalized sum of the atomic transforms is the ratio in
+\eqref{eq:ratio} after the increasing change $z\mapsto z/(1+z)$.
+Its derivative is a combination of the $2n$ normalized tail
+derivatives with alternating nonzero coefficients. Hence $U''$
+has at most $2n-1$ zeros. Since every contact is positive we
+obtain $2k\le2n-1$, or $k\le n-1$.
+
+\paragraph{Extension to narrow smooth peaks.}
+For use in the construction suppose $\mu$ has smooth density
+$w$ on $n$ disjoint closed intervals separated from zero, positive
+on their interiors and zero elsewhere. If $b(x)=xw(x)/V(x)$
+increases and then decreases strictly on each interval, with
+one sign change of its derivative there, the same zero count
+holds. In fact let
+\[
+ S_t(s)=\frac{\int_t^\infty e^{-s x}V(x)\dd x}
+              {\int_0^\infty e^{-s x}V(x)\dd x}.
+\]
+The ratio of transforms in \eqref{eq:ratio} is
+$\int b'(t)S_t(s)\dd t$. Split this integral into $2n$ pieces
+of constant derivative sign. The $2n$ functions obtained by
+integrating $\partial_s S_t$ against $|b'(t)|$ on the successive
+pieces have nonvanishing leading Wronskians. Indeed for any
+strictly ordered $t_1,\ldots,t_j$ the Wronskian of those tail
+derivatives has constant nonzero sign by the preceding argument
+with cuts at $t_i$. Integrating that determinant preserves its
+sign. This proves the assertion.
+
+One may use translated copies of a common bump proportional
+to $\exp(-1/(1-u^2))$ on $|u|<1$, zero otherwise, with arbitrary
+positive weights and sufficiently small widths. To check this
+uniformly in the weights, enclose the intervals in $[a,A]$ with
+$a>0$. Then $V\ge a^2/2$ there, $0\le V'\le A$ and $|V''|\le1$
+by differentiating $h*h$ and using $h(0)=1$, $h'=-w$.
+Thus $(\log V)''$ is uniformly bounded. On each peak the
+second derivative of $\log w$ is at most $-2$ divided by the
+squared half-width. This makes $\log b$ strictly concave on
+each interior. Its derivative runs from positive to negative,
+as required.
+
+\section{Prescribing the entire list of costs}
+
+Write the desired costs in decreasing order, with repetitions,
+$C_1\ge\cdots\ge C_k>0$. In each construction partition the
+rate axis into successive closed intervals $I_0,\ldots,I_k$
+overlapping only at their endpoints. Let $W_i(C)$ be the
+maximum of $U(r)/(1+Cr)$ on $I_i$, and let
+$L_i(C)=\max_{0\le j<i} W_j(C)$. For each $i\ge1$ we arrange
+\begin{equation}\label{eq:tie}
+ W_i(C_i)=L_i(C_i)
+\end{equation}
+with the common value strictly above the value at any dividing
+point for this cost. All comparisons below are continuous in
+the design parameters. We use the elementary box version of
+the intermediate value theorem. If each difference in
+\eqref{eq:tie} is negative and positive on the corresponding
+opposite faces of a parameter box, they vanish simultaneously.
+Indeed subtract the vector of differences from the parameter
+and project coordinatewise to the box. A Brouwer fixed point
+is interior by the signs and hence gives a zero.
+
+At a cost larger than $C_i$ the whole interval $I_i$ loses to
+a point of the earlier prefix, by strict ordering of the
+multiplicative change in the objective. Thus for a block
+$C_l=\cdots=C_u$ of equal costs, \eqref{eq:tie} gives contacts
+in all $I_l,\ldots,I_u$ and at least one in the preceding prefix.
+Every later interval loses by comparison at its own cost.
+The prescribed block therefore contributes at least $u-l+1$
+copies. The upper bounds force equality and exclude every
+unprescribed tie.
+
+\subsection{A chain with two additional states per switch}
+
+Fix $0<\eta<1/4$, a large number $R>1$, and $a_i=R^i$.
+Use parameters $\theta_i\in[1-\eta,1+\eta]$ and the profile
+\[
+ w(r)=\sum_{i=1}^k 4\theta_i C_i a_i\left(\frac{r}{r+a_i}\right)^2.
+\]
+The function $4u^2/(1+u)^2$ is at most $u$ and equals it at
+$u=1$. We begin with the comparison of $w(r)-C_i r$ on
+the prefix and on interval $i$, taking the dividing points
+$\delta a_i$ for sufficiently small fixed $\delta>0$.
+
+On the prefix $[0,\delta a_i]$ all terms indexed at least $i$
+sum to at most $4k(1+\eta)C_1\delta r$. Choose $\delta<1/2$
+so that this is at most $\eta C_k r/4$.
+The earlier terms are at most $O(a_i/R)$, uniformly in the
+parameters. The prefix maximum therefore lies in $[0,O(a_i/R)]$.
+On $I_i$ the terms indexed above $i$ still contribute at most
+$\eta C_k r/4$, by its upper endpoint if $i<k$.
+On the lower parameter face $\theta_i=1-\eta$ we obtain
+\[
+ w(r)-C_i r\le O(a_i/R)-3\eta C_i r/4<0\qquad (r\in I_i)
+\]
+for sufficiently large $R$. On the upper face evaluation at
+$a_i$ gives at least $\eta C_i a_i$. Each dividing point
+$\delta a_j$ gives a negative value at every specified cost by
+the same prefix estimate, using $C_k$ for the linear penalty.
+These strict comparisons are uniform once $R$ is fixed large.
+
+We now implement this profile. Use the directed serial chain
+of $2k+1$ states with stage rates
+$1,a_1,a_1,\ldots,a_k,a_k$ followed by absorption.
+Set
+\[
+ B_0(r)=\prod_i(r+a_i)^2,\qquad D(r)=(1+r)B_0(r).
+\]
+Every monic $B$ near $B_0$ of degree $2k$ is realized as the
+survival numerator for a unique strictly positive starting law.
+Indeed the transforms of absorption from successive stages
+are products of $\lambda/(r+\lambda)$ over the remaining stages.
+After multiplication by $D$ they form a triangular basis of
+degrees $0,\ldots,2k$, even with the repeated rates.
+Expand $D-rB$ in this basis. Evaluation at zero normalizes the
+weights. At $B_0$ the law has absorption transform $1/(1+r)$
+and is strictly positive. To see the last statement directly,
+a positive left eigenvector with decay rate one is obtained by
+successively multiplying the preceding weight by
+$\lambda_{j-1}/(\lambda_j-1)$ for stage $j>1$, then normalizing.
+Continuity proves the assertion.
+
+For a small $\epsilon>0$ take
+\[
+ B=B_0-\epsilon\frac{B_0(r)(w(r)-w(-1))}{1+r}.
+\]
+The correction is polynomial of degree at most $2k-1$ and
+uniformly small over the box. For the resulting reciprocal mean,
+uniformly on the half-line,
+\[
+ U(r)=D/B-r=1+\epsilon(w(r)-w(-1))+O(\epsilon^2).
+\]
+This follows by geometric division since $w$ is bounded at
+fixed $R$. For cost $\epsilon C_i$ the exact scaled objective is
+\[
+ \frac{U/(1+\epsilon C_i r)-1}{\epsilon}
+ =\frac{w(r)-w(-1)-C_i r+O(\epsilon)}{1+\epsilon C_i r}.
+\]
+On compact sets it converges uniformly to the profile already
+compared, up to a common additive constant. The unbounded end
+of $I_k$ does not affect the comparisons. For a fixed bound $B_1$
+on the non-linear part the right side is at most
+$(B_1-C_i r)/(1+\epsilon C_i r)$, decreasing in $r$ and
+uniformly below the tested values beyond a sufficiently large
+fixed point when $\epsilon$ is small. This proves persistence
+of all strict signs and continuity of the maxima.
+
+Before solving for the parameters we may add sufficiently
+small positive backward rates on every edge, leaving the
+forward and killing rates unchanged. Compact comparisons
+persist by continuity of the resolvents. The tail estimate
+persists as well, since $U$ is a ratio of polynomials of
+degree at most $2k$ with monic denominator of degree $2k$
+positive on $[0,\infty)$, continuously varying also at infinity.
+Here $\epsilon$ has been fixed. The resulting internal path
+is reversible by successive detailed balance. Solve
+\eqref{eq:tie} at the scaled costs by the box argument.
+Finally multiply every transition and killing rate by $\epsilon$.
+At physical reset rate $\epsilon r$ and cost $C_i$ the new
+mean is $\epsilon^{-1}$ times the former one at rate $r$ and
+cost $\epsilon C_i$. This gives exactly the prescribed costs.
+
+\paragraph{Moving all contacts away from zero.}
+The proof by inflections gives $2k\le N-2$ if every tied rate
+is positive. For the converse insert a stage with rate $a=2$
+immediately after the first stage and take $R>2$. Multiply
+$B_0$ and $D$ by $r+a$ and add $H r/(r+a)$ to $w$, with
+$H/a>C_1$. Use these modified functions in the same formula
+for $B$. The correction remains polynomial by divisibility at
+$-1$, now of degree at most $2k$. The triangular expansion and
+strict positivity at the reference point are unchanged in form.
+The extra term is bounded independently of $R$. All prefix and
+interval estimates therefore hold with a larger constant in
+$O(a_i/R)$, since $a_i/R\ge1$.
+With $R$ fixed, differentiating the exact rational expression
+at zero gives, uniformly on the parameter box,
+\[
+ U'(0)-\epsilon C_i U(0)
+   =\epsilon(H/a-C_i)+O(\epsilon^2)>0 .
+\]
+This sign persists for sufficiently small positive backward
+rates. Thus zero cannot maximize at any prescribed cost.
+The upper bound $\lfloor(N-1)/2\rfloor=k$ still excludes
+additional ties. This proves the positive-rate assertion.
+
+\subsection{A Brownian launch law with one new site per switch}
+
+Use a large $R$ and $a_i=R^{i-k-1}$ for $0\le i\le k$.
+Place the sites at $x_i=1/\sqrt{a_i}$. Let
+\[
+ m_0=\max_{t>0}\frac{t}{e^{\sqrt t}-1},\qquad
+ m_1=\max_{t>0} t e^{-\sqrt t}=4e^{-2}.
+\]
+Fix $0<\eta<1/(2k)$ and take parameters
+$\theta_i\in[1-i\eta,1+i\eta]$ for $1\le i\le k$.
+Use probabilities
+\[
+ p_i=\frac{a_0}{a_i}\frac{m_0}{m_1}\theta_i\quad(i>0),
+ \qquad p_0=1-\sum_{i>0}p_i .
+\]
+They are strictly positive for $R$ large. Divide the rate
+axis at $\sqrt{a_{i-1}a_i}$ for $1\le i\le k$.
+Uniformly on the parameter box and for $0\le C\le C_1$,
+\begin{equation}\label{eq:heights}
+ W_0(C)/a_0\longrightarrow m_0,\qquad
+ W_i(C)/a_0-m_0\theta_i\longrightarrow0\quad(1\le i\le k).
+\end{equation}
+
+To verify this, set $r=a_i t$. At fixed $t$ in a compact subset
+of $(0,\infty)$ the delay factor tends uniformly to one since
+$a_k\to0$. For $i=0$ the transform tends to $e^{-\sqrt t}$.
+For $i>0$, $F(r)$ tends to zero and
+$(a_i/a_0)F(r)$ differs by $o(1)$ from
+$(m_0/m_1)\theta_i e^{-\sqrt t}$. To control the tails uniformly,
+throughout $I_i$ every earlier site contributes to $rF(r)/a_0$
+at most a constant times
+$(r/a_j)e^{-\sqrt{r/a_j}}$ with $r/a_j\ge\sqrt R$, and
+every later one at most a constant times $1/\sqrt R$.
+For $i>0$ the denominator $1-F$ tends uniformly to one on
+$I_i$ since the first site already has $r/a_0\ge\sqrt R$.
+For $i=0$ use $1-F\ge p_0(1-e^{-\sqrt t})$. In particular
+at $t\downarrow0$ the objective divided by $a_0$ is $O(\sqrt t)$
+uniformly. These estimates prove \eqref{eq:heights}, and all
+dividing points give $o(a_0)$.
+
+On the lower face for parameter $i$, its limiting height is
+strictly below even the lowest possible height of the preceding
+interval, and on the upper face it exceeds every possible
+earlier height. Hence all the required signs hold for large $R$.
+The box argument and the Brownian bound prove the assertion.
+
+For the smooth version fix such an $R$ before the box argument,
+and replace the sites by the smooth peaks described after
+\eqref{eq:ratio}, of the same masses. On compact positive rate
+intervals the transforms converge uniformly in the weights
+as the widths vanish. At the two ends use the uniform bound
+$U(r)\le r/(\exp(a\sqrt r)-1)$ with a common positive lower
+bound $a$ on the launch distance. Thus the strict face and
+dividing-point inequalities persist. Apply the box argument
+and the smooth curvature bound. This completes the proof of
+Theorem~\ref{thm:main}.
+
+\paragraph{Strict contacts.}
+In each of the minimal constructions all positive contacts at a
+tie are nondegenerate. A contact of order four or higher adds
+at least two zeros of $U''$ counted with multiplicity at the
+contact, in addition to the zeros forced strictly inside the gaps.
+The available surplus is at most one. For $N=2k+1$ the largest
+switching cost must have a contact at zero, since otherwise the
+gaps would use $2k$ zeros. The right derivative of the supporting
+line minus $U$ there is strictly positive. Tangency would make
+$U''$ negative on a right neighborhood and force one extra zero
+inside that gap, exceeding the budget $2k-1$.
+
+\paragraph{Scope.}
+These are analytical proofs. They do not specify the rates
+at the switches independently of the costs. In the Brownian
+examples the switching rates can be very small and the competing
+mean values very close. Neither the number of states nor the
+number of sites is a lower bound on experimental resolution.
+
+\begin{thebibliography}{9}
+\bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart,
+\href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017)}.
+\bibitem{evans} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting,
+\href{https://doi.org/10.1088/1751-8121/aaf080}{J.\ Phys.\ A (2019)}.
+\bibitem{two} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Diffusion with two resetting points,
+\href{https://doi.org/10.1103/PhysRevE.109.024134}{Phys.\ Rev.\ E \textbf{109}, 024134 (2024)}.
+\bibitem{abrupt} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Abrupt transitions in the optimization of diffusion with distributed resetting,
+\href{https://doi.org/10.1103/b15f-47qw}{Phys.\ Rev.\ E (2025)}.
+\bibitem{he} Z. He, Optimal distributed resetting with a refractory cost,
+\href{https://doi.org/10.5281/zenodo.24805510}{Zenodo preprint (2026)}.
+\bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates,
+\href{https://doi.org/10.5281/zenodo.25275331}{Zenodo preprint (2026)}.
+\bibitem{holtz} O. Holtz, $M$-matrices satisfy Newton's inequalities,
+\href{https://www.ams.org/journals/proc/2005-133-03/S0002-9939-04-07576-8/}{Proc.\ Amer.\ Math.\ Soc.\ \textbf{133} (2005)},
+\href{https://arxiv.org/abs/math/0512610}{arXiv:math/0512610}.
+\bibitem{ks} S. Karlin and W. J. Studden, \emph{Tchebycheff Systems:
+With Applications in Analysis and Statistics}, Interscience, 1966.
+\end{thebibliography}
+\end{document}

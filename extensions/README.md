@@ -2,6 +2,8 @@
 
 Unrefereed derivation by AI utilising a research process developed by Alistair David Bates Price. This extends [the zero-delay note](../restart/physics.md). Priority remains unverified.
 
+The main [paper](../restart/physics.pdf) includes the sharp exponent bounds and fixed-generator results. The [formal development](../restart/FORMAL.md) verifies both exponents with serial witnesses and the state-count results. This supplement treats a different realization involving reversible active dynamics, which remains a written proof.
+
 ## Result
 
 Use the same finite chain and regularity assumptions as in the zero-delay note. After each interrupted attempt, pause for an independent nonnegative time of finite mean $H$ before restarting. The restart clock runs only while active. The number $N$ counts transient states during an attempt, excluding the clock and delay mechanism.

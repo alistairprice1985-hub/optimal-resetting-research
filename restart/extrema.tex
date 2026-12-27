@@ -1,0 +1,186 @@
+\section{Effective dimension, critical points and fixed irreducible chains}
+We continue with instantaneous restart. This section counts local minima
+even when they occur at different levels. The argument uses the reciprocal
+mean because its denominator retains a useful sign property under
+cancellation. For background on critical points of positive rational
+functions see Bardsley and Wood\footnote{W.\ G.\ Bardsley and R.\ M.\ W.\
+Wood, \emph{Critical Points and Sigmoidicity of Positive Rational Functions},
+Amer.\ Math.\ Monthly (1985),
+\href{https://doi.org/10.1080/00029890.1985.11971530}{doi:10.1080/00029890.1985.11971530}.}.
+We include the short rational-function argument.
+
+\paragraph{A derivative count.}
+Suppose $P,C$ have degree at most $d$, and $C$ has degree $d$ with all
+coefficients strictly positive. A nonconstant $P/C$ has at most $d-1$
+zeros of its derivative on $[0,\infty)$, counted with multiplicity.
+For $d=1$ this follows by direct differentiation. For $d\ge2$, $C'>0$
+and the derivative has the same zeros with the same multiplicities as
+\[
+ U=C(P'/C')-P,\qquad U'=C(P'/C')'.
+\]
+If $P'/C'$ is constant, $U$ is a nonzero constant. Otherwise induction
+bounds the zeros of $U'$ by $d-2$, and Rolle's theorem gives the result.
+Indeed a zero of order $j$ contributes $j-1$ derivative zeros there,
+and each gap contributes at least one. The same proof applies on
+$[-\delta,\infty)$ if $C$ and all its derivatives up to order $d$
+are positive at $-\delta$, by translation.
+
+\begin{theorem}
+Write $B/D$ in lowest terms for the Laplace transform of the survival
+function of the uninterrupted absorption time, with $D$ monic of degree
+$s$. Define
+\[
+ \mathcal K=\operatorname{span}\{\mathbf1,Q\mathbf1,Q^2\mathbf1,\ldots\},
+ \qquad S=\dim\mathcal K.
+\]
+If $M$ is nonconstant, $s\ge2$ and $M'$ has at most $s-2$ zeros on
+$[0,\infty)$ counted with multiplicity. If $k$ distinct positive rates
+are local minima and $z$ is one when zero is also a local minimum and
+zero otherwise, then
+\[
+ 2k+1+z\le s\le S\le N.
+\]
+\end{theorem}
+\begin{proof}
+The transform $p(rI-Q)^{-1}\mathbf1$ equals $(1-F(r))/r$. Restricting
+$Q$ to the invariant space $\mathcal K$ gives $s\le S$. The resolvent
+expansion at infinity starts with $1/r$, so $B$ is monic of degree $s-1$.
+All roots of $D$ have strictly negative real part by transience. The
+same holds for $B$. Indeed $|F(r)|<1$ for $\Re r>0$ since $T>0$
+almost surely, and for nonzero purely imaginary $r$ since $T$ has a
+density and $e^{-rT}$ cannot have constant phase. At zero the transform
+is $\mathbb E T>0$. Real linear factors and real quadratic factors
+associated with conjugate pairs therefore give strictly positive
+coefficients of $B$. Now
+\[
+ 1/M=D/B-r=(D-rB)/B
+\]
+has numerator of degree at most $s-1$. For $s=1$ it is constant.
+Otherwise apply the derivative count, observing that $M$ is finite and
+positive and that reciprocation preserves derivative zeros and their
+orders. Every local minimum is strict by analyticity and nonconstancy.
+Between consecutive selected minima there is an interior maximum.
+For $k\ge1$ this gives at least $2k-1+z$ derivative zeros. For $k=0$
+the assertion follows from $s\ge2$.
+\end{proof}
+
+\paragraph{A further bound for real simple modes.}
+If the survival function is $\sum_i w_i e^{-\lambda_i t}$ with distinct
+increasing positive rates, then $M-m$ has the sign and zeros of
+$\sum_i c_i/(r+\lambda_i)$ for $c_i=(1-m\lambda_i)w_i$. Delete zero
+coefficients. If $\ell$ remain, clearing denominators gives a polynomial
+of degree at most $\ell-1$ with signs $(-1)^{i-1}\operatorname{sign}c_i$
+at the corresponding negative poles, indexed from one. Each adjacent
+same-sign coefficient pair forces a negative zero. Thus the nonnegative
+zeros counted with multiplicity number at most the sign variations in
+$(c_i)$, assuming nonconstancy. In particular, at the global minimum
+level $2k+z$ cannot exceed this number when counting global minima.
+For a reversible transient generator and a start proportional to the
+reversibility weights, the spectral coefficients are nonnegative
+squared projections by self-adjointness. In this case no positive rate
+can be a global minimizer unless the objective is constant.
+
+\begin{theorem}
+Fix any irreducible transient generator $Q$ with $S\ge2$. By varying only
+the common starting and reset law, arbitrarily close to the positive
+quasi-stationary law, the following prescriptions are possible.
+\begin{enumerate}
+\item For any nonzero real polynomial $P$ of degree at most $S-1$,
+$1/M-\beta$ can be made to have the sign and all the nonnegative zeros
+of $P$ with their multiplicities for some $\beta>0$. The level may move.
+\item Any multiset of at most $S-2$ points of $[0,\infty)$ can be made
+the exact zero multiset of $M'$ there. Either initial direction of
+monotonicity on the first open interval of positive rates is possible.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Now use $D=\det(rI-Q|_{\mathcal K})$ without scalar cancellation,
+and write $B_p=D p(rI-Q)^{-1}\mathbf1$.
+The map $v\mapsto B_v$ from signed rows onto polynomials of degree
+at most $S-1$ is surjective. Its kernel is the annihilator of
+$\mathcal K$ by expansion at infinity, so its rank is $S$. Its leading
+coefficient at degree $S-1$ is $v\mathbf1$.
+
+By Perron--Frobenius there is a positive probability row $\pi$ with
+$\pi Q=-\alpha\pi$, where $\alpha>0$ and $-\alpha$ is simple.
+In particular $B_\pi=D/(r+\alpha)$, so $-\alpha$ is a simple root
+of $D$. Set $C=B_\pi$. Every nearby monic polynomial of degree $S-1$
+can be realized by a positive law near $\pi$, by choosing a fixed linear
+right inverse for changes of degree at most $S-2$. In fact the map
+\[
+  (B,\beta)\longmapsto D-(r+\beta)B
+\]
+from monic degree-$S-1$ polynomials and a real scalar into polynomials
+of degree at most $S-1$ is a local diffeomorphism at $(C,\alpha)$.
+The derivative sends $(V,b)$ to $-(r+\alpha)V-bC$ and is invertible
+by evaluation at $-\alpha$ and equality of dimensions. This proves
+part one by prescribing a sufficiently small positive multiple of $P$.
+In particular choosing $P$ to be the negative product of squared
+positive-root factors, with an additional factor $r$ if zero is desired,
+realizes the specified global minima whenever $2k+z\le S-1$ and
+$k+z>0$. This extends the fixed-generator conclusion to all such
+irreducible chains at the cost of allowing the optimum value to vary.
+
+For part two let $d=S-1$ and use the polynomial $B$ as the local
+coordinate. Write $G_B=D/B-r$. All derivatives of $C$ through degree
+$d$ are positive at zero by stability. Choose $\delta>0$ so these
+inequalities still hold at $-\delta$ for all $B$ near $C$.
+Complete the specified list to $d-1$ points with multiplicity by adding
+distinct points in $(-\delta,0)$. For each distinct point $x$ with
+multiplicity $j$ impose
+\[
+ G_B^{(i)}(x)=0,\qquad 1\le i\le j .
+\]
+These $d-1$ smooth equations hold at $C$, where $G_C=\alpha$.
+Their linearization in a direction $V$ of degree at most $d-1$
+uses the same derivatives of $L_V=-(r+\alpha)V/C$.
+For $V\ne0$, $L_V$ cannot be constant since $C(-\alpha)\ne0$.
+Thus $L_V'$ has at most $d-1$ zeros on $[-\delta,\infty)$ with
+multiplicity. The linearized kernel has dimension exactly one.
+Indeed it has dimension at least one, and a kernel of dimension two
+or more would allow one additional vanishing derivative at a fresh
+point, contradicting the count.
+
+The implicit function theorem gives a smooth curve through $C$ with
+nonzero tangent $V$ in this kernel. At any one fixed positive point
+in the first open interval, $L_V'$ is nonzero. Thus the two sides
+of the curve give opposite signs of $G_B'$ there. The derivative
+count for $G_B$ on $[-\delta,\infty)$ now excludes every extra zero
+or multiplicity. Passing to $M=1/G_B$ on the nonnegative axis proves
+the assertion. This also covers $d=1$, with no imposed equations.
+\end{proof}
+
+\paragraph{A reversible example at full dimension.}
+Take a nearest-neighbor chain on $N\ge2$ sites with positive rates in
+both directions on each edge and killing only at site one. The active
+rates satisfy detailed balance by recursive choice of the site weights.
+Here $Q\mathbf1$ is a nonzero multiple of the first coordinate vector,
+and $Q^j\mathbf1$ is supported on the first $j$ sites with nonzero
+$j$th coordinate for $1\le j\le N-1$. Thus
+$\mathbf1,Q\mathbf1,\ldots,Q^{N-1}\mathbf1$ are independent and $S=N$.
+This particular fixed path attains the critical-point bound. The law
+is randomized at each attempt, unlike a reset to one fixed site.
+
+\paragraph{Why use the reciprocal?}
+The reduced numerator of $F$ need not have positive coefficients,
+even after restriction to $\mathcal K$. Consider the density proportional
+to $e^{-t}[(1-c e^{-t})^2+1/36]$ with $c=4/3$. Its transform has
+three poles $-1,-2,-3$ with nonzero residues. The linear coefficient
+of the numerator before normalization is $5-8c+3c^2+5/36=-7/36$.
+
+Here is a finite realization verifying that example. On states
+$0,\ldots,n$ for $n=20$, let $T$ be the pure-death generator with
+rate $i$ from $i$ to $i-1$, minus the identity. Set
+\[
+ b_i=1+1/36-2c\, i/n + c^2 i(i-1)/(n(n-1)).
+\]
+All entries are positive because $b_i$ differs from
+$(1-ci/n)^2+1/36$ by at most $c^2/(4(n-1))<1/36$. Starting at $n$,
+the unkilled count has binomial law with parameters $n,e^{-t}$.
+Thus $e_n^{\mathsf T}e^{Tt}b$ equals the unnormalized density above.
+Set $h=(-T)^{-1}b>0$, $J=\operatorname{diag}(h)$ and $Q=J^{-1}TJ$.
+This is a transient subgenerator with killing vector $J^{-1}b$.
+Starting at $n$ gives the stated density divided by $h_n$.
+The space of polynomials in the count of degree at most two is
+$T$-invariant and contains both $b$ and $h$. Conjugating shows
+$S\le3$, and the three scalar poles give equality.

@@ -1,0 +1,52 @@
+\paragraph{A sharp variance inequality.}
+There is a direct way to obtain the needed short-arm estimates
+without passing to a limit of densities. In the coordinate $t=\sqrt K x$
+write $s=\sqrt K L$, $f(t)=w_i(t/\sqrt K)/K$ and
+\[
+ U(t)=\int_t^s f(a)\,{\rm d}a,\qquad
+ l=U(0),\qquad V(t)=\int_0^t U(a)\,{\rm d}a-p .
+\]
+Write $\phi(r)=1-pr+qr^2+O(r^3)$. The Green operator on this
+segment is
+\[
+ (\mathcal G h)(t)=\int_0^s\min(t,a)h(a)f(a)\,{\rm d}a .
+\]
+It is nonnegative and self-adjoint on $L^2(f\,{\rm d}t)$ with
+norm at most $sl\le s^2$, and $\phi$ is the normalized matrix
+element of $(I+r\mathcal G)^{-1}$ at the constant function $1$.
+Indeed the normalized arm solution obeys $u=1-r\mathcal G u$,
+and integrating the differential equation gives
+$\phi=l^{-1}\int_0^s uf$. Thus $\mathcal G1=V+p$,
+$p=l^{-1}\int_0^s f\mathcal G1$ and
+$q=l^{-1}\int_0^s f(\mathcal G1)^2$. In particular
+\begin{equation}\label{eq:armvariance}
+ q-p^2=\frac1l\int_0^s fV^2\,{\rm d}t\ \ge\ \frac{l^4}{45}.
+\end{equation}
+For a proof, set
+\[
+ \Psi(t)=180\int_0^t f(a)V(a)^2\,{\rm d}a
+   -60V(U^3-l^2U)-21U^5+30l^2U^3-5l^4U .
+\]
+The identity
+\[
+ \Psi'=5f(6V+3U^2-l^2)^2+60(1-f)U^2(l^2-U^2)
+\]
+holds almost everywhere. Both terms are nonnegative.
+Now $\Psi(0)=4l^5$ and $\Psi(s)=180\int_0^s fV^2$.
+The constant is sharp even at fixed $s,l$ in the relaxed class
+$0\le f\le1$, by taking $f$ to be the indicator of $[s-l,s]$.
+
+The mass bound $p\le ls-2l^2/3$ gives
+$24p+(4l-3s)^2\le9s^2$. Hence $l\to l_*$ and
+$m\varepsilon^4\to m_*$ in the regime of \eqref{eq:excess}.
+Also $q\le s^4$ and $\liminf q\ge a_*^2+l_*^4/45$.
+The spectral representation gives $\phi(r)\ge(1+pr)^{-1}$
+and, for all $r\ge0$,
+\[
+ 1-pr+qr^2-s^6r^3\le\phi(r)\le1-pr+qr^2.
+\]
+These one-sided estimates suffice for the lower bound. In the
+matching construction $f$ converges in $L^1$ to the terminal
+unit-density interval, after extension by zero, so the displayed
+integrals also give convergence to equality in
+\eqref{eq:armvariance}.

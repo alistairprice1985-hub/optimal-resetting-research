@@ -1,0 +1,129 @@
+\subsection{Linear response on the reflecting segments}
+\label{sec:response}
+
+For smaller barriers we use a perturbation on a logarithmic spatial
+scale. Retain $b=\min(1,L)/2$, $c=1-b$ and the unit path density.
+Write $B=K/2$, $E=B b^2=T_{\rm bar}/8$, $\eta=\sqrt{Er}$ and
+$t=\log\eta$. We shall take $E$ sufficiently large.
+On a reflecting segment of length $\ell$ use coordinate $x$ in
+units of $b$, so $0\le x\le l=\ell/b$ with $l\ge2$,
+measured from its attachment. Let $u$ be a real smooth bounded function
+on $\R$ with $\|u\|_\infty\le\delta\le1/4$. Use
+\[
+ w(bx)=1+\chi(x)\big[B(1+u(\log x))-1\big],
+\]
+where $0\le\chi\le1$ is smooth, zero near zero and one for
+$x\ge E^{-2}$. Thus for $K\ge4$ the density lies in $[1,K]$
+and equals one near the attachment. Define
+\[
+ (Lu)(t)=\int_0^\infty e^{-2y}u(\log y-t)\dd y
+ =e^t\int_0^\infty e^{-2e^t x}u(\log x)\dd x .
+\]
+The last formula extends holomorphically to $|\Im t|<\pi/2$.
+In particular
+$L(e^{i\omega\cdot})(t)
+=2^{-1-i\omega}\Gamma(1+i\omega)e^{-i\omega t}$.
+
+\begin{lemma}\label{lem:response}
+For $1\le\eta\le E$, uniformly on the complex disk
+$|z-\eta|\le\eta/4$, the admittance $h$ satisfies
+\begin{equation}\label{eq:response}
+ \frac{b h(z^2/E)}{z}
+ =\tanh(lz)+(Lu)(\log z)
+  +O\big(\delta^2+\eta E^{-2}+\delta e^{-\eta}\big).
+\end{equation}
+The terms are holomorphic on a neighborhood of the disk.
+The same error bound holds at $z=\eta$ after applying
+$(z\,d/dz)^j$ for $j=1,2$. For real $0<\eta\le1$,
+\[
+ \frac{b h(\eta^2/E)}{\eta}\ge\tanh(2\eta)-C\eta(\delta+E^{-2}).
+\]
+All constants are absolute.
+\end{lemma}
+\begin{proof}
+Put $a(x)=w(bx)/B$, and let $f_a''=z^2 a f_a$ with $f_a(0)=1$,
+$f_a'(l)=0$. For $\Rea z^2>0$ the homogeneous problem with
+zero left value has only the zero solution, by integration against
+its conjugate. The transfer formula then gives holomorphy.
+Write $f_1(x)=\cosh(z(l-x))/\cosh(lz)$ for the reference solution.
+The Wronskian identity reads
+\[
+ b h(z^2/E)-z\tanh(lz)=z^2\int_0^l (a-1)f_a f_1\dd x .
+\]
+For real $\eta>0$ both solutions are between zero and one, giving the
+small-$\eta$ bound first for $l=2$. Extending the segment can only
+increase the real admittance by the minimum energy principle.
+
+For the disk in the statement $\Rea z^2\ge\eta^2/2$,
+$|z|\le5\eta/4$. On functions $v$ with $v(0)=0$ the form
+$\int_0^l(|v'|^2+z^2a|v|^2)\dd x$ has real part at least
+a fixed positive multiple of
+$\|v'\|_2^2+\eta^2\|v\|_2^2$.
+Indeed $a\ge3/4$ outside $[0,E^{-2}]$, and on that layer
+$\int_0^{E^{-2}} |v|^2\dd x\le E^{-4}\|v'\|_2^2/2$.
+Taking $v=f_a-f_1$, integrating its equation against $\bar v$
+and applying Cauchy--Schwarz yields
+\[
+ \|v\|_2\le C\|(a-1)f_1\|_2 .
+\]
+The exponential formula gives $|f_1(x)|\le C e^{-3\eta x/4}$.
+Thus replacing $f_a$ by $f_1$ in the Wronskian identity divided by
+$z$ costs at most $C\eta\|(a-1)f_1\|_2^2
+\le C(\delta^2+\eta E^{-2})$.
+Removing the cutoff from $a-1$ in the linear term costs
+$O(\eta E^{-2})$.
+Finally $f_1=(e^{-zx}+e^{-z(2l-x)})/(1+e^{-2lz})$ gives
+$|f_1(x)^2-e^{-2zx}|\le C e^{-3l\eta/2}$ on $[0,l]$.
+Replacing the square and extending the integral to infinity
+costs $O(\delta e^{-\eta})$. The derivative bounds follow by
+Cauchy's estimates for the holomorphic remainder.
+\end{proof}
+
+\begin{lemma}\label{lem:normalized}
+Use this prescription with $u$ on segment one and $0$ on segment
+two, with the cutoff on both. Put
+$\mathcal M(t)=M(e^{2t}/E)/(Bbc)$.
+Uniformly for sufficiently small $\delta$ and sufficiently large $E$,
+\begin{align}
+ \mathcal M(t)&\ge 1+(Lu)(t)-C(\delta^2+E^{-1})\qquad(t\le\log E),
+ \label{eq:globalresponse}\\
+ \big\|\mathcal M-1-Lu\big\|_{C^2(I)}&\le C_D(E^{-1/6}+\delta^2),
+ \qquad I=[(\log E)/6-D,(\log E)/3+D]
+ \label{eq:bandresponse}
+\end{align}
+for any fixed $D>0$. Also $M(0)/(Bbc)>3/2$, and $\mathcal M$
+increases for $t\ge\log E$.
+\end{lemma}
+\begin{proof}
+Set $H_i=b h_i(r)/\eta$. By \eqref{eq:transfer},
+\[
+ \mathcal M(t)=\frac{P}{Bbc}
+ +\frac{S H_1+V H_2}{c\eta}+\frac{W}{bc}H_1H_2 .
+\]
+All terms are nonnegative and $S\ge1$, $V\ge c$, $W\ge bc$.
+For $0<\eta\le1$, Lemma~\ref{lem:response} gives
+$\mathcal M(t)\ge 2\tanh(2\eta)/\eta-O(\delta+E^{-2})>3/2$.
+This lower estimate extends to zero rate by continuity.
+For $1\le\eta\le E$, writing $\tau=\tanh\eta$, the same lemma gives
+\[
+ \mathcal M(t)\ge\tau^2+2\tau/\eta+(Lu)(t)
+ -C\big(\delta/\eta+\delta^2+E^{-1}\big).
+\]
+Indeed $|Lu|\le\delta/2$ and $1-\tau\le2e^{-2\eta}$.
+Now $1-\tau^2\le\tau/\eta$ by $\sinh(2\eta)\ge2\eta$, so
+$\tau/\eta$ of surplus absorbs $C\delta/\eta$ for small $\delta$.
+This proves \eqref{eq:globalresponse}. For $\eta\ge E$ we have
+$r\ge E>384$, so \eqref{eq:anchor} applies.
+
+For $t\in I$, on $|z-\eta|\le\eta/4$, replace $r$ by $z^2/E$
+and $\eta$ by $z$ in the transfer formula. Here $P,S,V=O(1)$ and
+$W/(bc)=1+O_D(\eta^2/E)$ by the unit-speed series, uniformly in $b$.
+As $|(Lu)(\log z)|\le\delta|z|/(2\Rea z)$,
+\eqref{eq:response} gives
+\[
+ \mathcal M(\log z)-1-(Lu)(\log z)
+ =O_D\big(\eta^{-1}+\eta^2/E+\delta^2+\eta E^{-2}\big).
+\]
+Cauchy's estimates give the same order under $z\,d/dz$ and its
+square at the center, proving \eqref{eq:bandresponse}.
+\end{proof}

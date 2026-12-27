@@ -1,0 +1,70 @@
+\section{A bound in terms of the number of layers}
+\label{sec:layers}
+
+When $w$ is piecewise constant with finitely many layers we can
+dispense with both the speed contrast and the lengths. Split the
+layers at the start and the junction even if $w$ does not jump there.
+Let $m$ count layers along the path from start to target and $n$ count
+all layers on the two remaining reflecting segments together. Only
+layers of positive length are counted.
+
+\begin{theorem}\label{thm:layers}
+Put $d=(2^{m+1}+1)3^n$. The number of zeros of $M'$ on
+$[0,\infty)$, counted with multiplicities, is at most $(d-5)/2$.
+There are at most $\lfloor(d-1)/4\rfloor$ local minima of $M$,
+including the endpoint.
+\end{theorem}
+\begin{proof}
+Use the state $(u,u'/z)$ at $r=z^2$. A layer of length $L$ with
+$w=\nu^2$ transports this state by
+\[
+ \begin{pmatrix}
+ \cosh(\nu Lz)&\nu^{-1}\sinh(\nu Lz)\\
+ \nu\sinh(\nu Lz)&\cosh(\nu Lz)
+ \end{pmatrix}.
+\]
+Write $T_b,T_c$ for the ordered products along the path segments,
+and $(e_i,d_i)$ for the bottom rows of the products on the reflecting
+segments oriented toward their tips. An empty product is the identity.
+Then $d_i>0$ on the real axis by parity and positivity for $z\ge0$.
+The outward derivative at the attachment divided by $z$ is
+$-e_i/d_i$ times the value. Thus by Kirchhoff matching
+$1/F(z^2)=p(z)/q(z)$ for $z>0$, where
+\[
+ p=(1,0)T_c
+ \begin{pmatrix}d_2&0\\e_2&d_2\end{pmatrix}
+ T_b\binom{d_1}{e_1},\qquad q=d_1d_2.
+\]
+Both are even entire functions taking value one at zero. Consequently
+\[
+ J(z)=z(p'q-pq')-2(p-q)q=2z^4 q(z)^2 M'(z^2)
+\]
+on the real axis, with primes on $p,q$ denoting $z$ derivatives.
+This function is nonzero as an entire function since $p/q$ for
+$z>0$ dominates the product of the $m$ path hyperbolic cosines,
+which grows exponentially.
+
+Each exponential in $p$ has frequency a signed sum of the $m+n$
+optical lengths $\nu L$, each appearing once. In $q$ only the $n$
+reflecting lengths occur, each once. Hence products of $p$ and $q$
+or their derivatives have at most $2^m3^n$ frequencies, since a
+reflecting length gets multiplier $-2,0$ or $2$. Their prefactors
+in $J$ have degree at most one. The term $2q^2$ adds at most $3^n$
+frequencies with constant prefactors.
+
+Recall the elementary Rolle bound for a nonzero sum
+$\sum_j A_j(z)e^{a_j z}$ with distinct real $a_j$ and nonzero real
+polynomials $A_j$. It has at most $\sum_j(1+\deg A_j)-1$ real zeros
+with multiplicities. Indeed, divide by $e^{a_1z}$ and differentiate
+$1+\deg A_1$ times. This removes the first term and preserves the
+degrees of all others, leaving a nonzero sum if any remain, as is
+seen from the largest remaining exponent at $+\infty$. Induction
+and Rolle's theorem give the claim, starting with one polynomial.
+
+Thus $J$ has at most $d-1$ real zeros with multiplicities.
+Four orders are consumed at zero, and each order of a zero of $M'$
+on $[0,\infty)$ contributes two additional orders to the count.
+Finally $k$ distinct local minima require at least $k-1$ positive
+stationary minima and $k-1$ intervening maxima by analyticity and
+nonconstancy. This proves both bounds.
+\end{proof}

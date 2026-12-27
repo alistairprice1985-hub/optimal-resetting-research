@@ -1,0 +1,113 @@
+\section{Equal global minima at explicit contrast}
+\label{sec:layerslower}
+
+The following construction uses only energy comparison on nested
+intervals. It gives a concrete contrast threshold, and the speed
+density can match smoothly across the restart point and the junction.
+
+\begin{theorem}\label{thm:layerslower}
+Let $k\ge1$ be an integer and let $K\ge256^{2k}$. Fix
+$b=c=1/2$ and $\ell_1=\ell_2=1$. There is a smooth speed density
+with minimum $1$ and maximum $K$ for which at least $k$ distinct
+positive restart rates globally minimize the mean. The minimum mean
+is $K/32$. With $d_j=256^{-j}$, one minimizer lies strictly inside
+each of the disjoint intervals
+\[
+ \left[\frac{1}{49K d_j^2},\frac{1024}{K d_j^2}\right],
+ \qquad 1\le j\le k .
+\]
+\end{theorem}
+
+\begin{proof}
+Keep speed density one on the entire start-to-target path. Put
+identical profiles on the two reflecting segments, with $x$ measured
+outward from their attachments. On $[0,1/K]$ use a smooth transition
+from $1$ to $K$, constant near both ends. Farther out use
+\[
+ w(x)=K\left(1-\frac{127}{128}\sum_{j=1}^k t_j\chi_j(x)\right),
+ \qquad 0\le t_j\le1 ,
+\]
+where $0\le\chi_j\le1$ is smooth, supported inside
+$[d_j/16,7d_j]$, and equal to one on $[d_j/12,6d_j]$.
+The supports are disjoint and lie above $1/K$ since
+$1/K\le d_k^2<d_k/16$. The speeds agree with the path near both
+attachments.
+
+For $r>0$ write $D=(Kr)^{-1/2}$, and let $h$ denote the common
+reflecting-segment response. With $z=\sqrt r$, the transfer formula
+\eqref{eq:transfer} becomes
+\[
+ \frac{M(r)}{K}=\frac{P(r)}K+\frac32 S(r)D^2h+
+ W(r)(Dh)^2.
+\]
+Here
+\[
+ P=\frac{\cosh z-1}{r},\quad S=\frac{\sinh z}{z},\quad
+ W=\frac{\sinh^2(z/2)}r .
+\]
+In particular $S\ge1$ and $W\ge1/4$.
+Let $I_j=[d_j/32,7d_j]$ in the $D$ coordinate. These intervals
+are disjoint since $7\cdot32<256$.
+
+\paragraph{Lower bound outside the active intervals.}
+Suppose $1/K\le D\le1/2$. Whenever $D$ lies outside all
+$I_j$ with $t_j>0$, the entire interval $[D,2D]$ has density $K$.
+The same conclusion holds at any endpoint of an $I_j$.
+In the minimizing energy for $h$, keep only the derivative energy
+on $[0,D]$ and the full energy on $[D,2D]$.
+If the value at $D$ is $v$, the first costs at least
+$(1-v)^2/D$. The second costs at least $v^2\tanh(1)/D$,
+by solving the constant-coefficient problem with a free right end.
+Minimizing over $v$ gives
+\[
+ Dh\ge\frac{\tanh(1)}{1+\tanh(1)}
+ =\frac{1-e^{-2}}2>\frac25.
+\]
+Consequently $M/K>1/25$. For $D\ge1/2$, monotonicity of
+$h/r$ in $r$ gives $D^2h\ge (1/2)^2 h(4/K)>1/5$,
+which also bounds the mean at zero by continuity.
+For $D<1/K$ one has $r>K$ and $P\ge r/24$, so again
+$M/K>1/32$. These estimates are uniform in the remaining parameters.
+
+\paragraph{Upper bound with a fully lowered layer.}
+At $D=d_j$ and $t_j=1$ try
+$u(x)=(1-x/(6D))_+$ in the energy.
+The derivative term costs $1/(6D)$. Use $w\le K$ up to $D/12$
+and $w=K/128$ on $[D/12,6D]$, with $\int u^2=2D$, to get
+\[
+ Dh\le \frac16+\frac1{12}+\frac2{128}=\frac{17}{64}.
+\]
+Here $r\le1$, so $P\le1$, $S\le4/3$ and $W\le1/3$
+by the hyperbolic series. Thus
+\[
+ \frac{M(r)}K\le\frac1{256^2}+\frac{2}{256}\frac{17}{64}
+ +\frac13\left(\frac{17}{64}\right)^2<\frac1{32}.
+\]
+
+\paragraph{Simultaneous adjustment.}
+Define
+\[
+ f_j(t)=\min_{D\in I_j}\frac{M(1/(KD^2))}{K}-\frac1{32}.
+\]
+The functions are continuous by continuous dependence of the segment
+solutions and compactness of each interval. The lower bound gives
+$f_j>0$ on $t_j=0$, and the upper bound gives $f_j<0$ on $t_j=1$.
+Brouwer's theorem applied to $t\mapsto t+f(t)$ clipped coordinatewise
+to $[0,1]$ gives a fixed point. The strict face inequalities force
+it into the interior, so every $f_j$ vanishes there.
+The bounds outside the intervals and at their endpoints are strict.
+Each interval therefore contains an interior global minimum, and there
+are no global minima outside their union.
+\end{proof}
+
+The theorem guarantees at least one minimizer in each interval. It
+does not prescribe its exact location or exclude additional minimizers
+within that interval.
+
+There is also a piecewise constant version. Omit the transition
+at the attachments and take $\chi_j$ to be the indicator of
+$[d_j/12,6d_j]$. Every estimate still applies, since the supports
+are smaller. This requires only $2k+1$ constant layers per reflecting
+segment, with constant speed on the start-to-target path. Thus the
+maximum number of equal global minima grows at least linearly with
+the number of available layers when the contrast is unrestricted.

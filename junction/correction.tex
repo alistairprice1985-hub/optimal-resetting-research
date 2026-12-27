@@ -1,0 +1,484 @@
+\section{The first correction at finite contrast}\label{sec:correction}
+
+At fixed large $K$ there is a gap above $2/9$ in which uniqueness
+of the global minimum is still guaranteed. The first competing
+strategies are both strictly positive. Requiring one to be zero
+enlarges the gap by a factor tending to $(4/3)^{1/4}$.
+
+Let $\Lambda_+(K)$ be the infimum of $K L^2$ over all admissible
+trees with two distinct positive global minimizers, and
+$\Lambda_0(K)$ the infimum for a global minimum at zero and one
+at a positive rate. Neither definition excludes other minimizers.
+Take the infimum of the empty set to be infinity.
+
+\begin{theorem}\label{thm:first}
+Set $\varepsilon=K^{-1/8}$ and
+\[
+ C_+=\frac{16}{3\sqrt6}\left(\frac{\sqrt2}{5120}\right)^{1/4}
+ =0.28069479\ldots,\qquad C_0=(4/3)^{1/4} C_+
+ =0.30162618\ldots .
+\]
+Then as $K\to\infty$,
+\[
+ \Lambda_+(K)=2/9+C_+\varepsilon+o(\varepsilon),
+ \qquad
+ \Lambda_0(K)=2/9+C_0\varepsilon+o(\varepsilon).
+\]
+The formulae are unchanged if one fixes the longer reflecting
+length at any positive number, requires smooth densities, or
+requires exactly two global minima, nondegenerate at positive
+rates and with positive derivative if zero is selected.
+\end{theorem}
+
+The distinction between the two constants comes from two rate
+scales. An almost critical short segment creates an optimum at
+rate of order $\varepsilon$. The entrance to the other segment
+can create an earlier optimum at rate of order $\varepsilon^2$.
+No such correction is asserted here for the appearance of
+additional stationary points alone.
+
+\paragraph{Fixed paths and a prescribed side.}
+Keep $b,c>0$ fixed and fix any bounded path density at least one.
+Specify the short segment by $i=1$ or $2$, and write
+\[
+ \begin{array}{c|cccc}
+ i & X & Y & j & k\\ \hline
+ 1 & S & V/c & 1 & c\\
+ 2 & V/c & S & c & 1
+ \end{array}
+\]
+Thus $X(0)=Y(0)=1$. Put $a_* = W_0'(0)$,
+$s_*=\sqrt{8a_*/3}$, $l_*=3s_*/4$, and
+\begin{equation}\label{eq:params}
+ \begin{gathered}
+ m_*=j l_*,\qquad d=X'(0)-a_*,\qquad
+ g=\tfrac12 W_0''(0)+l_*^4/45,\\
+ H_+=2\sqrt{d/(kb)}\,(g b m_*)^{1/4},
+ \qquad H_0=(4/3)^{1/4}H_+ .
+ \end{gathered}
+\end{equation}
+Both values of $d$ are positive. Indeed, in local path coordinates
+\[
+ d_1=\frac cb\int_0^b t^2 w_b(t)\dd t+
+     \frac bc\int_0^c (c-t)^2 w_c(t)\dd t,\qquad
+ d_2=\frac1b\int_0^b (b-t)^2 w_b(t)\dd t .
+\]
+For this statement alone, restrict both infima to the specified
+path, split and assignment of the shorter arm. With those choices
+held fixed, the infima satisfy
+\begin{equation}\label{eq:fixedfirst}
+ \Lambda_\bullet(K)=s_*^2+\frac83 H_\bullet\varepsilon+
+                 o(\varepsilon),\qquad \bullet\in\{+,0\}.
+\end{equation}
+One may fix the longer length and smooth the reflecting densities.
+For unit path density the ratio of the $H_+$ for $i=2$ to that
+for $i=1$ is $\sqrt b\,c^{1/4}<1$.
+
+\subsection{Two inequalities for the reciprocal response}
+
+Consider a reflecting segment of arbitrary finite length $D>0$,
+with $1\le w\le K$. Write $Z=1/\rho$ and $I=Z-rZ'$.
+\begin{lemma}\label{lem:dual}
+For every $r\ge0$,
+\[
+ I(r)\ge\frac{\sqrt r}{2\sqrt K},
+ \qquad -Z''(r)\ge\frac{c_1}{K^2 I(r)^3}
+\]
+for an absolute $c_1>0$. In particular $I$ is nondecreasing.
+\end{lemma}
+\begin{proof}
+Use $v=f/\rho$ with $f$ the normalized reflecting solution,
+and put $q(x)=\int_x^D wv$. Then $q(0)=1$, $q(D)=0$,
+$v'=-r q$ in space, and the flux $q'/w=-v$ is continuous.
+Integration by parts gives
+\begin{equation}\label{eq:dual}
+ Z(r)=\min_{u(0)=1,\,u(D)=0}
+ \int_0^D\left(\frac{u'^2}{w}+r u^2\right)\dd x .
+\end{equation}
+Indeed the cross term with any zero-boundary variation at $q$
+vanishes, and the energy of $q$ is $v(0)=Z(r)$.
+The minimum is over absolutely continuous functions of finite
+energy. Differentiating in $r$ gives $Z'=\int q^2$ and
+$I=\int wv^2=\int q'^2/w$. Comparing the remaining segment
+at each point with density $K$ gives $-v'\le\sqrt{Kr}\,v$.
+Thus for positive $r$
+\[
+ r^2/2=\int_0^D r w v(-v')\dd x\le r\sqrt{Kr}\, I.
+\]
+The bound at zero follows by positivity.
+
+For a test function $z$ vanishing at both ends, compare
+$Z(r+\eta)$ with the energy of $q+\eta t z$ at $r+\eta$.
+The coefficient of $\eta^2$ on the trial side is
+$t^2\int(z'^2/w+r z^2)+2t\int qz$. Minimizing in $t$ gives
+\[
+ -Z''/2\ge\frac{(\int qz)^2}{\int (z'^2/w+r z^2)} .
+\]
+In the mass coordinate $u=\int_0^x w$, the derivative energy
+of $q$ is $\int q_u^2\dd u=I$. Thus the total mass is at
+least $1/I$ and $q\ge1/2$ for $0\le u\le1/(4I)$.
+Take $z$ to be the triangular tent of height one on this
+mass interval, zero elsewhere. Its derivative energy is $16 I$
+and $T=\int z\dd x\ge1/(8KI)$. Therefore
+\[
+ -Z''/2\ge\frac{T^2}{4(16 I+rT)}
+ \ \gtrsim\ \frac{1}{K^2 I^3+r K I}
+ \ \gtrsim\ \frac{1}{K^2 I^3} .
+\]
+The first fraction increases in $T$ and the last step uses
+$r\le4K I^2$. The argument uses right derivatives at zero.
+\end{proof}
+
+\subsection{Localizing the contacts}
+
+For the lower bounds take a sequence with $K\to\infty$,
+two global minimizers $r_-<R$ and
+$K L^2\le s_*^2+O(\varepsilon)$. For \eqref{eq:fixedfirst}
+the path is fixed. For the unrestricted problem put $s_*^2=2/9$
+and take the reference quantities $d,g,m_*$ in \eqref{eq:params}
+at the unit-density path $b=c=1/2$. The path entries and lengths
+in the proof refer to the actual tree, and may vary. We can pass
+to subsequences with one choice of $i$. Put
+\[
+ \alpha=W_0'(0),\quad
+ p=-\rho_i'(0)/\rho_i(0),\quad h=p-\alpha,\qquad
+ m=j\rho_i(0),\quad \phi=\rho_i/\rho_i(0),\quad G=W_0\phi .
+\]
+Theorem~\ref{thm:short} gives
+\begin{equation}\label{eq:excess}
+ 0<h\le3K L^2/8-\alpha=O(\varepsilon),\qquad
+ \alpha\ge(b^2+c^2)/6 .
+\end{equation}
+In the unrestricted case $b,c\to1/2$, $\alpha\to1/12$, and
+$X'(0)-\alpha\ge d-o(1)$ by the integral expressions above.
+The case $b=0$ is excluded by uniqueness.
+
+\input{variance}
+In particular $\phi$ is bounded below on $[0,384]$ and has
+uniformly bounded derivatives of every fixed order there.
+
+\paragraph{A comparison function.}
+Write $Z=1/\rho_{3-i}$ on the other segment and set
+\[
+ A=P+mX\phi,\qquad B=Y+bmrG,\qquad M=A+kB/Z .
+\]
+Let $M_*$ be the common minimum. The function $A$ increases,
+as $(1+pr)X'-pX\ge X'(0)-p>0$ for large $K$ and
+$\phi'/\phi\ge-p/(1+pr)$ by the slope argument in
+Theorem~\ref{thm:short}. Thus on $[0,R]$
+\[
+ J=\frac{kB}{M_*-A}\ge Z,\quad F=J-Z,\quad
+ F(r_-)=F(R)=F'(R)=0,\qquad y=\frac{k b m}{M_*-A(0)}>0 .
+\]
+Here $R\le384$ by \eqref{eq:anchor} and \eqref{eq:R}.
+We next show
+\begin{equation}\label{eq:scalelimit}
+ R=O(h),\qquad y=O(h),\qquad R/\varepsilon^2\longrightarrow\infty .
+\end{equation}
+This step is uniform even if the actual path coefficients grow
+with $K$.
+
+Put $y_r=k b m/(M_*-A(r))$. This is nondecreasing up to $R$. On
+$[0,384]$ we have, for uniform positive constants,
+\begin{align*}
+ A'&\gtrsim m,\qquad A''\ge-2u A'\ge-2p A',\qquad
+ B''\ge m(c_2 r-C_2 h),\\
+ 2B'A'+BA''&\ge0,\qquad
+ 2B'A'+BA''\gtrsim m^2\quad(0\le r\le r_0)
+\end{align*}
+for a fixed small $r_0>0$. To see this, put $u=-\phi'/\phi$.
+The inequality for $X$ gives the first bound on $A'$, and
+$(X\phi)''\ge-2u(X\phi)'$ gives the second. We have
+\[
+ (1+pr)W_0'-p W_0\ge -h+c_3 r,\qquad
+ (rG)''\ge r W_0''\phi+2(1-ru)G'
+\]
+by the unit-density lower bounds, convexity and
+$\phi\phi''\ge2(\phi')^2$. Thus $G'\ge-C_3 h$ and
+$G'\ge0$ for $r\ge C_4 h$. This proves the bound on $B''$.
+Where $G'\ge0$, the monotonicity of
+$B/W_0=Y/W_0+bmr\phi$ gives $B'/B\ge u$.
+Near zero, $Y'\ge0$, $Y\le1+rY'$ and
+$(rG)'=G+rG'$ give $B'-pB\gtrsim m$ by choosing $r_0$
+small, since $G$ is bounded below. These estimates give
+the last two assertions.
+
+Consequently
+\begin{align*}
+ J''&=k\left[
+ \frac{B''}{M_*-A}+\frac{2B'A'+BA''}{(M_*-A)^2}
+             +\frac{2B(A')^2}{(M_*-A)^3}\right]\\
+ &\ge y_r(c_4 r-C_5 h)+c_5 y_r^2\mathbf1_{\{r\le r_0\}} .
+\end{align*}
+Somewhere between the contacts $F''\le0$, whence $J''<0$.
+Thus $y\lesssim h$. Also
+$\int_{r_-}^R(r-r_-)F''(r)\dd r=0$ by the contact conditions.
+As $F''\ge J''$, the increasing weight $(r-r_-)y_r$ gives
+$R\lesssim h$ by integrating the linear lower bound
+(the weighted mean of $r$ is at least the midpoint).
+In particular $J''\ge-C_6 h^2$ throughout $[0,R]$ by minimizing
+the quadratic lower bound in $y_r$.
+
+If $R=O(\varepsilon^2)$ along a subsequence, then
+\[
+ I(R)=J(R)-R J'(R)
+ =\frac{y}{bm}-\int_0^R t J''(t)\dd t
+ =O(\varepsilon^5)
+\]
+using also $I(R)\ge0$. By Lemma~\ref{lem:dual}, throughout
+$[0,R]$ we would have $-Z''\gtrsim\varepsilon$, contradicting
+$F''\le0$ somewhere. This proves \eqref{eq:scalelimit}.
+
+\subsection{The two necessary constants}
+
+Pass to a subsequence on which
+\[
+ h/\varepsilon\to H,\qquad R/\varepsilon\to z,\qquad
+ y/\varepsilon\to v .
+\]
+The limits are finite by \eqref{eq:scalelimit}. Write $b_*,k_*$
+for the limits of $b,k$ and $\beta=d/(k_* b_*)$.
+Define
+\[
+ T(r)=\frac{A(r)-A(0)}{kbm},\quad
+ U(r)=\frac{Y(r)-1}{bmr},\qquad
+ \frac{J(r)}r=y_r\left(G(r)+U(r)+\frac1{bmr}\right),\quad
+ y_r=\frac{y}{1-yT(r)} .
+\]
+Here $U$ is nonnegative and nondecreasing by convexity.
+Uniformly on $[0,R]$ we have $T'\ge\beta-o(1)$ by the
+lower bound on $(1+pr)X'-pX$, and $T''\ge-2p T'$.
+Thus for $s=o(R)$, $y T(s)\le C s/R$ and $y T'(0)\le C/R$
+since $yT(R)<1$ and $e^{2pr}T'$ is nondecreasing.
+
+For $0\le s=O(\varepsilon^2)$ we have
+\begin{equation}\label{eq:Gdiff}
+ G(s)-G(R)\le hR-g R^2+o(\varepsilon^2),\qquad
+ G(R)\ge1-O(\varepsilon^2).
+\end{equation}
+To verify this with varying path density, retain in $W_0$ only
+$1+\alpha r$ and a quadratic term with coefficient equal to its
+unit-density counterpart for the actual $b,c$. For a fixed path
+retain its actual quadratic coefficient. Every omitted term
+times $\phi$ is nondecreasing because $r\phi$ is nondecreasing.
+The retained expression times $\phi$ has constant one, slope
+$-h$, quadratic coefficient bounded above and at least
+$g-o(1)$ by \eqref{eq:armvariance} and $p\to a_*$,
+and uniformly bounded third derivative near zero.
+This proves both assertions without bounding the higher path
+coefficients.
+
+Fix $x>0$ and let $s=\varepsilon^2 x$. Eventually $s<R$,
+and $y_s/y\to1$. The reciprocal bound gives
+\begin{align*}
+ \varepsilon^4(s^{-1/2}-R^{-1/2})
+ &\le\int_s^R\frac{I(t)}{t^2}\dd t
+   =\frac{Z(s)}s-\frac{Z(R)}R
+   \le\frac{J(s)}s-\frac{J(R)}R \\
+ &\le y_s\left(G(s)-G(R)+\frac1{bms}
+          -y_s[T(R)-T(s)]G(R)\right).
+\end{align*}
+The last step uses monotonicity of $U$ and
+$y_R-y_s=y_s y_R[T(R)-T(s)]$. Divide by $\varepsilon^3$ to get
+\begin{equation}\label{eq:firstobstacle}
+ \frac1{\sqrt x}\le v\left(\frac1{b_*m_* x}
+                      +(H-\beta v)z-g z^2\right)
+ \qquad (x>0).
+\end{equation}
+Hence $v>0$. Maximizing $1/(v\sqrt x)-1/(b_*m_* x)$ gives
+\[
+ (H-\beta v)z-g z^2\ge\frac{b_*m_*}{4v^2}.
+\]
+In particular $z>0$. Maximizing the left side over $z\ge0$
+and then minimizing in $v$ yields
+\[
+ H\ge \beta v+\frac{\sqrt{g b_*m_*}}{v}\ge H_+ .
+\]
+
+\paragraph{The endpoint costs more.}
+If $r_-=0$, then $Z(0)=J(0)=1/n$ with $n=bm/y$ the mass
+of the other arm. In the mass coordinate on $[0,n]$ the minimizer
+in \eqref{eq:dual} at zero is $q_0(u)=1-u/n$. At $R$ use the
+trial function $q_\tau(u)=(1-u/(\tau n))_+$, $0<\tau<1$.
+It lies below $q_0$, and $\dd x\ge\dd u/K$. Consequently
+\begin{align*}
+ \frac{n(1-\tau)}{3K}-\frac{\tau^{-1}-1}{nR}
+ &\le Z'(0)-\frac{Z(R)-Z(0)}R\\
+ &\le J'(0)-\frac{J(R)-J(0)}R \\
+ &\le y\left(1-G(R)+\frac{yT'(0)}{bm}
+             -yT(R)G(R)\right) .
+\end{align*}
+Here the second step uses $J'(0)\ge Z'(0)$, and the last
+uses $U(0)\le U(R)$. Take $\tau=\sqrt\varepsilon$ and divide
+by $\varepsilon^3$. Since $R/\varepsilon\to z>0$ and
+$n\varepsilon^5\to b_*m_*/v$, the extra derivative term and
+trial penalty tend to zero after scaling. Now \eqref{eq:Gdiff}
+gives
+\[
+ (H-\beta v)z-g z^2\ge\frac{b_*m_*}{3v^2}.
+\]
+The same two optimizations give $H\ge H_0$. Together with
+\eqref{eq:excess}, these are the two lower bounds in
+\eqref{eq:fixedfirst}. In the unrestricted problem the smaller
+reference constant is for $i=2$, with
+$b_*=1/2$, $k_*=1$, $d=1/12$, $m_*=\sqrt2/8$, $g=1/320$.
+Substitution gives the lower bounds of Theorem~\ref{thm:first}.
+
+\subsection{Matching both corrections}
+
+It suffices to construct the examples for fixed paths, including
+the reference path in the unrestricted case. Hence $b_*=b$,
+$k_*=k$. Fix any $H>H_\bullet$ and set
+\[
+ K L^2=s_*^2+\tfrac83 H\varepsilon .
+\]
+Use density $K$ on the last three quarters of the short segment,
+one elsewhere on that segment. Then $p=\alpha+H\varepsilon+
+O(K^{-1})$ by the exact tail formula, $m\varepsilon^4\to m_*$
+and $G(r)=1-hr+(g+o(1))r^2+O(r^3)$ uniformly near zero.
+Fix the other length $D>0$. On this segment put density $K$ in
+a band starting at $y=v\varepsilon$ and of width $t$, and one
+elsewhere. Here $y$ is a chosen gap length, independent of any
+unknown minimum. The parameters $v$ we use lie in a compact
+subinterval of $(0,\infty)$.
+Use the normalized objective
+\begin{equation}\label{eq:firstscaled}
+ E(r)=\frac{y(M(r)-A(0))}{kbm}-1
+ = yT(r)+\left(G(r)+\frac{Y(r)}{bmr}\right)H_{\rm in}(r)-1,\qquad
+ H_{\rm in}=y r\rho_{3-i}(r).
+\end{equation}
+At zero we use the continuous value. Here
+$T(r)=(A(r)-A(0))/(kbm)$ as above. On the fixed path
+$T'(0)\to\beta$, and its first two derivatives are uniformly
+bounded on compact intervals.
+
+\paragraph{The two profiles.}
+We use either $t=D-y$ or $t/\varepsilon^3\to T_0=bm_*/v$
+uniformly in the parameters being varied. In both cases, on
+compact subsets of the positive half-line, uniformly in the
+parameters and with two derivatives in the displayed variable,
+\begin{equation}\label{eq:firsthigh}
+ \varepsilon^{-2}E(\varepsilon z)
+    \longrightarrow Q_v(z)=(\beta v-H)z+g z^2 .
+\end{equation}
+For the full band $t=D-y$ we also have, in the same sense,
+\begin{equation}\label{eq:firstlow}
+ \varepsilon^{-2}E(\varepsilon^2 x)
+    \longrightarrow L_v(x)=\frac1{bm_* x}
+                       -\frac{1}{v\sqrt x}.
+\end{equation}
+For details write $\kappa=\varepsilon^{-4}\sqrt r$,
+$\xi=\tanh(\kappa t)$ and
+$\eta=\varepsilon^4\tanh((D-y-t)\sqrt r)$.
+The gap and band formulae from Theorem~\ref{thm:threshold}
+give
+\[
+ H_{\rm in}=
+ \frac{1+\varepsilon^4 U_B \tanh(y\sqrt r)}
+ {\varepsilon^4 U_B/(y\sqrt r)+\tanh(y\sqrt r)/(y\sqrt r)},
+ \qquad U_B=\frac{1+\eta\xi}{\xi+\eta}.
+\]
+On the first scale $U_B\to1$ and the corrections in the
+denominator are $O(\varepsilon^{5/2})$ and $O(\varepsilon^3)$.
+On the second scale for the full band, $U_B\to1$ and the
+two corrections are $\varepsilon^2 U_B/(v\sqrt x)$ and
+$O(\varepsilon^4)$.
+These estimates persist through two differentiations since the
+rescaled arguments of the hyperbolic tangent either converge
+smoothly or tend to infinity with exponentially small errors
+after differentiation. Substitution into \eqref{eq:firstscaled}
+gives both profiles.
+
+Here are bounds to exclude intervening and remote rates. Decreasing
+both light pieces to density zero can only decrease admittance by
+the energy formula. The resulting gap and band give
+\[
+ H_{\rm in}\ge
+ \left(1+\frac{\varepsilon^4\coth(\kappa t)}{y\sqrt r}\right)^{-1}
+ \ge\left(1+\frac{\varepsilon^4}{y\sqrt r}
+           +\frac{\varepsilon^8}{ytr}\right)^{-1}.
+\]
+Also $T\ge0$ and $G\ge W_0/(1+pr)\ge1-hr+c_6r^2$
+on $[0,384]$ for a fixed $c_6>0$. Thus if
+$\varepsilon^2\ll r\ll\varepsilon$, in the sense that
+$r/\varepsilon^2\to\infty$ and $r/\varepsilon\to0$,
+then $E(r)\ge-o(\varepsilon^2)$. If $r/\varepsilon\to\infty$
+with $r\le384$, then $E(r)>0$ eventually.
+Larger minimizing rates are excluded by \eqref{eq:anchor}.
+
+\paragraph{Two positive optima.}
+Take $t=D-y$. For $r=o(\varepsilon^2)$ with $r>0$ the last
+lower bound on $H_{\rm in}$ gives $E(r)>0$ eventually. Indeed
+$1/(bmr)$ dominates both corrections in that bound and $hr$.
+At zero $E(0)= y\rho_{3-i}(0)/(bm)-1$ tends to infinity.
+On the low scale $L_v$ has unique nondegenerate minimum
+$-bm_*/(4v^2)$ at $x=(2v/(bm_*))^2$.
+For $0<v<H/\beta$, the high profile has unique nondegenerate
+minimum $-D_v$ with
+\[
+ D_v=(H-\beta v)^2/(4g).
+\]
+As $H>H_+$, one can choose a closed interval of such $v$
+on which $D_v-bm_*/(4v^2)$ has opposite signs at the two
+ends. Indeed the maximum of $v(H-\beta v)$ is $H^2/(4\beta)$.
+
+Choose compact positive intervals in $x$ and $z$ containing the
+respective minimizers in their interiors throughout this parameter
+interval. For small $\varepsilon$ the two rate intervals are disjoint.
+Each restricted minimum is unique and nondegenerate, by uniform
+convergence with two derivatives near the limiting minima and a
+uniform strict gap on the remaining compact sets. The preceding
+bounds exclude all other global minimizers. Equivalently a sequence
+of such competitors would have to converge on one of the two
+scales to its unique minimizing point. The two restricted minimum
+values depend continuously on $v$ and switch order. At a tie
+exactly two positive rates minimize.
+
+\paragraph{Coexistence with zero.}
+When $H>H_0$, fix $v\in(0,H/\beta)$ so
+$D_v>bm_*/(3v^2)$. Let $w$ range in a small closed interval
+around $D_v$, strictly above $bm_*/(3v^2)$. Choose the band width
+by prescribing the total mass
+\[
+ n=D+(K-1)t=(1-\varepsilon^2 w)\,bm/y .
+\]
+Then $t/\varepsilon^3\to T_0=bm_*/v$ and
+$E(0)=-\varepsilon^2 w$. To compare directly to zero throughout
+the region below the high scale, put
+$q=-\rho_{3-i}'(0)/n$. Its ratio to $n$ is the mean of
+the minimum of two independent draws from the normalized
+density. Thus $q=n(y+t/3)+O(1)$ since the unit background
+has probability $D/n$. It follows that
+\[
+ \frac q{bm}=1-\varepsilon^2\left(w-\frac{bm_*}{3v^2}\right)
+                +o(\varepsilon^2).
+\]
+Fix $\delta>0$ so small that
+$\delta H<\min_w(w-bm_*/(3v^2))$ and
+$\delta<(H-\beta v)/(2g)$. Then $q/(bm)<1-h\delta\varepsilon$
+for all sufficiently large $K$, uniformly in $w$. Hence for
+$0<r\le\delta\varepsilon$, Jensen's inequality gives
+\[
+ \frac{B\rho_{3-i}}n
+ \ge\frac{1+bmr(1-hr)}{1+q r}>1 .
+\]
+Since $A$ is increasing, this gives $M(r)>M(0)$, with
+$M'(0)\ge kn(bm-q)>0$ by the same bound at first order.
+By \eqref{eq:firsthigh} and the exclusion of large rates above,
+the remaining possible competitor is the unique minimum on a
+compact interval of the high scale, of value
+$-\varepsilon^2(D_v+o(1))$ in the $E$ coordinate.
+Varying $w$ gives the required tie.
+
+At fixed sufficiently large $K$ the strict comparisons and
+local derivative tests persist on smoothing the reflecting
+densities as in Theorem~\ref{thm:threshold}. For a band touching
+the reflecting end, first extend the density constantly beyond
+that end. One may also taper to one in an arbitrarily small
+neighborhood of the end. The two parameter-end comparisons
+persist, so the tie can again be imposed exactly.
+First take the upper limit as $K\to\infty$ for each fixed
+supercritical $H$, then decrease $H$ to the respective critical
+value. The argument requires no uniformity as $H$ approaches
+that value. This proves
+\eqref{eq:fixedfirst} and Theorem~\ref{thm:first}.

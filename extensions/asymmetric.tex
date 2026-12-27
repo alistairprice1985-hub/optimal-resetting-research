@@ -1,0 +1,305 @@
+\section{Unequal reflecting lengths}\label{sec:asymlength}
+\begin{theorem}\label{thm:asymlength}
+Put $L_-=\min(\ell_1,\ell_2)$. The number of positive stationary
+rates with multiplicity is at most $C\Phi(K,L_-)$ for all lengths.
+\end{theorem}
+
+\begin{lemma}[A count using one segment]\label{lem:asymcount}
+
+Fix \emph{either} reflecting segment $i$. Let $m$ count its Dirichlet--Neumann
+eigenvalues through $100\tau^2$ and put $Z=\sqrt R$, $T=Z/\tau$ for
+$0<\tau\le Z/10$. Counting positive real zeros with multiplicity,
+\begin{equation}\label{eq:asymcount}
+ \#\{r>0:M'(r)=0\}\le C(T+m).                                
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use unscaled spectral units as in Section~\ref{sec:gap}. Lemma~\ref{lem:disk} already counts
+$O(T)$ roots above $\tau^2$. Write $f(z)=M(\tau^2 z)/M(R)$.
+The same small-arc Jensen argument as in Lemma~\ref{lem:fewpoles} gives a point $w$
+with
+\[
+ \Rea w\ge0,\qquad 1/4\le |w|\le1,\qquad |f'(w)|\ge e^{-CT}.
+\]
+In fact $w=z_*^2/\tau^2$ for the arc point $z_*$ and
+$f'(w)=T^{-2}H(z_*)$.
+
+Use $r=\tau^2z$, denoting the other arm by $j$, and express
+\[
+ f=A+B\rho_j(r),\qquad
+ M(R)(A,B)=
+ \begin{cases}
+ (P+S\rho_1,V+rW\rho_1), & i=1,\\
+ (P+V\rho_2,S+rW\rho_2), & i=2 .
+ \end{cases}
+\]
+Set $Q(z)=\prod_{\mu\le100\tau^2}(\mu/\tau^2+z)/(\mu/\tau^2+1)$,
+using only segment $i$.  Write $A_0=QA,\ B_0=QB$.
+These are holomorphic through $|z|\le32$. Throughout that disk,
+\begin{equation}\label{eq:asymmid}
+ |A_0(z)|\le T^2 e^{C(m+1)},\qquad
+ |B_0(z)|\le e^{C(m+1)} B(1),\qquad
+ B(1)\rho_j(\tau^2)\le T^2.                             
+\end{equation}
+Indeed $|Q|\le32^m$ and $|Q\rho_i|\le C32^m\rho_i(\tau^2)$ by
+the same cancellation as in Section~\ref{sec:gap}. Every path coefficient has a fixed
+factor growth bound from $\tau^2$ to $32\tau^2$, since the positive
+Taylor coefficients imply $a(32t)/a(t)$ is nondecreasing in $t$
+for nonzero coefficients $a$. Indeed $t a'(t)/a(t)$ is increasing as
+the mean index with nonnegative derivative in $\log t$. Apply fixed-factor
+growth at $R$ (a vanishing $W$ can be omitted).
+Both $A(1)$ and $B(1)\rho_j(\tau^2)$ are nonnegative and their
+sum is $M(\tau^2)/M(R)\le T^2$. This follows from the Stieltjes
+comparison $\rho(\tau^2)\le T^2\rho(R)$, with one compensating
+$T^{-2}$ from $rW\rho_1\rho_2$. We use this polynomial loss below.
+The second bound in \eqref{eq:asymmid} compares directly against $B(1)>0$.
+
+Jensen centered at $1$ (outer radius $28$, inner $18$) now shows
+that $B_0$ has $O(m+1)$ real zeros on $[-16,0]$, counted with
+orders. Let $P_0$ be the product of $(z+b)/(1+b)$ over its zeros
+$-b$ there with those orders. They are strictly negative since
+$B_0(0)>0$ by $Q(0)>0$ and the strictly positive constant
+coefficient of $V$ or $S$. The quotient $B_0/P_0$ is real and
+nonzero on this segment, so $P_0 B_0$ has constant weak sign.
+Put $P_*=QP_0$ and $d=\deg P_*=O(m+1)$. Its roots are negative,
+and $P_*(1)=1$.
+
+\paragraph{Cancelling residues.}
+
+Borchardt's identity connects determinants of squared Cauchy
+entries to Cauchy permanents \cite{singer}. Related positivity
+questions occur in critical-point interpolation for finite
+Blaschke products \cite{dale}. We give the particular omitted-column
+identity and its complex estimate directly.
+
+For $k>d$ selected zeros $x_i\in(0,1]$ of $f'$ (including
+multiplicities), let $D(z)=\prod_{i=1}^k(z-x_i)$. We may assume
+$k>d$ since otherwise \eqref{eq:asymcount} already holds. Define
+\[
+ K_0(z)=\frac{P_*(z)}{D(z)}\sum_{i=1}^k \frac{\omega_i}{z-x_i},
+ \qquad \omega_i>0,\quad \sum_i\omega_i=1.
+\]
+Use $k-1$ labeled rows, one per root $-b$ of $P_*$ with weight
+$g_b(x)=1/(x+b)$, and $k-1-d$ additional constant rows of weight one.
+The unnormalized $\omega_i$ is the permanent of the matrix of row values
+on all columns $x_j$ except $i$. Equivalently sum the products over
+bijections from the rows to those columns, assigning weight one to an
+empty product. For distinct $x_i$ these choices give
+\[
+ \sum_{j\ne i}\frac{\omega_i-\omega_j}{x_i-x_j}
+   =\omega_i P_*'(x_i)/P_*(x_i).
+\]
+Indeed compare each bijection omitting $i$ with that obtained by replacing
+column $j$ by column $i$ and leaving its row unchanged. After dividing
+by $x_i-x_j$ the difference is the original product times $1/(x_i+b)$
+for a root row, or zero for a constant row. Sum over $j$ and all
+bijections. Expanding at $x_i$ now shows the simple-pole coefficient
+of $K_0$ vanishes. For repeated nodes this persists by continuity of
+contour integrals around each cluster, since the normalizing permanent
+is strictly positive. The pole order for a node of multiplicity $a$
+is at most $a+1$. Thus $fK_0$ has zero residue there as well, by
+the multiplicity of the zero of $f'$.
+
+For a second function add the column $w$ and one constant row,
+using the same normalization as before. Thus
+\[
+ K_1(z)=\frac{P_*(z)}{D(z)(z-w)}
+ \left(\frac{1}{z-w}+\sum_i\frac{\gamma_i}{z-x_i}\right).
+\]
+Expanding along the new row shows that the weight of the omitted $w$
+column is exactly one. Also $|\gamma_i|\le 6 k\omega_i$. In fact
+the term assigning the new row to $w$ is $\omega_i$. In each other
+term replace the column assigned to the new row by $w$ in the old
+minor omitting $i$. Each product grows in modulus by a factor at
+most six since $(b+x_j)/|b+w|\le6$. The same residue calculation
+is algebraic even for complex $w$. The point $w$ cannot be a chosen
+node since $f'(w)\ne0$. Therefore $fK_1$ has zero residues at the
+nodes and residue $f'(w)P_*(w)/D(w)$ at $w$.
+
+\paragraph{Sign on the cut and control of the remote contour.}
+
+All poles of segment $i$ within $|z|\le16$ have been cleared
+in both products $fK_l$. Segment $j$ contributes a Stieltjes
+mixture
+\[
+ \rho_j(\tau^2 z)=\sum_\nu a_\nu/(z+\nu),\qquad
+ a_\nu>0,\quad \sum_\nu a_\nu/(1+\nu)=\rho_j(\tau^2)
+\]
+with finitely many spectral points in any bounded range. The statement
+also covers an absent segment by the empty sum. At $z=-\nu$ the residue
+of $fK_0$ is
+\[
+ a_\nu B_0(-\nu)P_0(-\nu)D(-\nu)^{-1}
+              \sum_i\frac{\omega_i}{-\nu-x_i}.
+\]
+These have one weak sign for $0<\nu\le16$, even at coincident
+spectral points. For $K_1$
+the corresponding absolute residues are at most $Ck$ times these absolute
+residues. This follows from $|\nu+w|^{-1}\le6/(\nu+1)$ and
+$\sum_i\omega_i/(\nu+x_i)\ge1/(\nu+1)$. If the common factor vanishes
+both residues vanish.
+
+On $8\le|z|\le16$ we have $|D(z)|\ge7^k$, $|P_0(z)|\le16^d$,
+and $|z-w|\ge7$. The estimates \eqref{eq:asymmid} give
+\[
+ \int_{8\le|z|\le16} (|fK_0|+|fK_1|)\,dA(z)
+       \le C k T^2 e^{C(m+1)} 7^{-k}.
+\]
+Indeed $\int_{8\le|z|\le16}|z+\nu|^{-1}dA\le C/(1+\nu)$ by local
+integrability for $\nu\le32$ and pointwise comparison for larger $\nu$.
+There is a circle in this annulus free of poles on which the two
+absolute integrals together satisfy the same bound. Apply residues
+first to $fK_0$ to control the sum of the absolute cut residues by
+this bound. Then apply residues to $fK_1$, giving
+\[
+ \left|f'(w)\frac{P_*(w)}{D(w)}\right|
+ \le C k^2 T^2 e^{C(m+1)}7^{-k}.
+\]
+Since $|P_*(w)|\ge 6^{-d}$, $|D(w)|\le2^k$ and
+$|f'(w)|\ge e^{-CT}$, taking logarithms yields $k\le C(T+m)$.
+This proves \eqref{eq:asymcount}. In fact this proof does not need a gap on either
+segment. Only the application of the separate counting estimate for
+$m$ needs one.
+
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:asymlength}]
+For $0<L_-\le1$, the variational principle compares the eigenvalues
+of the shorter segment from below with those for the constant
+density $K$, namely $\pi^2(j-\frac12)^2/(K L_-^2)$, $j\ge1$.
+Thus $m\le1+10\tau \sqrt K L_-/\pi$. Put
+$u=Z\sqrt K L_-$ and take $\tau=Z/(10\max(1,\sqrt u))$.
+Lemma~\ref{lem:asymcount} gives at most
+$C(1+\sqrt u)\le C'(1+K^{1/4}\sqrt{L_-})$ stationary rates,
+as $Z$ is absolutely bounded. This is the required order since
+$L_-/2\le\log(1+L_-)\le L_-$.
+The upper bound extends to an omitted shorter segment by taking
+$m=0$ and $\tau=Z/10$.
+
+Suppose now that $L_-\ge1$ and first consider a gap on the shorter
+segment.
+
+If the first eigenvalue of the shorter segment is at least $s/K$
+for a fixed absolute $s>0$, the dyadic partition from Section~\ref{sec:gap} gives
+$m\le C_s\tau\sqrt K(1+\log(1+L_-))$ and
+$L_-\le C_s\sqrt K$. In \eqref{eq:asymcount} take
+$\tau=\frac1{10}\sqrt{Z/(\sqrt K(1+\log(1+L_-)))}$,
+which is at most $Z/10$ since $Z\sqrt K\ge1$.
+This gives the claimed upper bound. In particular this settles
+the case $L_-=O(1)$ without assumptions
+on the other segment, by the basic Dirichlet energy estimate.
+
+\paragraph{A slow mode on the shorter segment.}
+
+Use scaled time and notation of Section~\ref{sec:length}, and let
+$s=\eta/32$, $\eta=1/32000$. Assume the shorter segment has
+$\mu_i\le s$ in these units. Let $X\le\min(L_-,\pi\sqrt{K/s})$
+be the point on that specific segment supplied by the killed
+eigenfunction construction. The starting-point hitting probability
+before absorption is $1/(1+X)$ for segment one and $c/(c+X)$ for
+segment two. Thus the proof of the first anchor in Section~\ref{sec:length},
+at $s$ instead of $\eta$, gives
+\[
+ \sup_{|t-s|\le s/4}|m'(t)|\ge c_0(1+X)^{-C}
+\]
+if $i=1$, or if $i=2$ and $c\ge c_{\rm a}(1+X)^{-3}$ for any fixed
+absolute $c_{\rm a}>0$. In the latter case the hitting probability is
+at least $c_{\rm a}(1+X)^{-4}$. To see the exponent suffices, replace
+$1/(1+X)$ in that proof by this lower probability and take
+$j=\lceil C(1+\log(1+X))\rceil$.
+
+It remains to handle $i=2$, $c<c_{\rm a}(1+X)^{-3}$, \emph{without}
+a first-arm gap. Then
+\[
+ \sup_{|t-s|\le s/4}|J(t)|/B_*\ge c_0(1+X)^{-C}
+ \qquad B_*=J_0(s)+c,
+\]
+using $J=\mathcal J(m), J_0=\mathcal J(P+Sp_1)$,
+$\mathcal J(f)=S f''+2S'f'$ as in Section~\ref{sec:length}.
+The polynomial bound in the right half-plane region in Lemma~\ref{lem:square}
+is unchanged because its proof there uses no spectral gap.
+Suppose $|J(s)|<B_*/2$, since otherwise we are done. As in
+Lemma~\ref{lem:sidepole} this implies $B_*\le Cc$ and $J_0(s)\le Cc$.
+
+Write $p_1=p_f+p_l$, separating the spectral points
+$\mu>\eta$ (fast) and $\mu\le\eta$ (slow).
+The nonnegative square in equation \eqref{eq:square} in Section~\ref{sec:length} gives
+$p_l(s)\le C c$. Indeed for $q=1/\mu\ge1/\eta$,
+\[
+ |S'(s)-S(s)q/(1+sq)|\ge1/(\eta+s)-1\ge1,
+\]
+so the square integral dominates twice $p_l(s)$.
+In particular $p_l(t)=\sum_{\mu\le\eta}a_\mu/(t+\mu)$ with
+$a_\mu>0$ and $\sum a_\mu\le(\eta+s)p_l(s)=O(c)$.
+For the fast part,
+\[
+ J_f=\mathcal J(P+S p_f),\qquad U_f=V/c+t(W/c)p_f
+\]
+obey $J_f(s)\le J_0(s)$ by the same square decomposition, and
+$|J_f|\le Cc$, $|U_f-1|\le1/2$ on $|t|\le\eta/2$ by the
+small-disk argument of Lemma~\ref{lem:square} and Lemma~\ref{lem:sidepole} applied only
+to the fast mixture. The truncation is legitimate because that
+argument uses only positivity, support in $q\le1/\eta$, and
+$p_f(\eta)\le1/\sqrt\eta$. In particular $S/U_f$ is bounded
+analytic there, positive on the real subinterval since $|S-1|\le\eta$.
+
+Put
+\[
+ Y=(S/c)p_l+U p_2,\qquad U=U_f+t(W/c)p_l,\qquad
+ E=\sup_{|t-s|\le s/4}|J(t)|/c .
+\]
+Then $m=P+S p_f+cY$, and $\mathcal J(Y)=(J-J_f)/c$.
+Both $Y(s),Y'(s)$ are bounded by absolute constants since
+$p_l(s)=O(c)$ and $|p_l'(s)|\le p_l(s)/s$.
+Integrate $(S^2Y')'=S(J-J_f)/c$ twice starting from $s$, replacing
+$J$ by zero in the integral. This yields a bounded analytic function
+$Y_*$ on $|t-s|\le8s$ with $|Y-Y_*|\le CE$ on $|t-s|\le s/4$.
+Division by $U_f$ gives there
+\[
+ \left|p_2+\frac{S p_l}{cU_f}-\frac{Y_*}{U_f}\right|
+ \le C(E+c).
+\]
+The extra error is bounded by $C c$ because $|p_l|\le C c$ and
+$|p_2|\le C$ on this small disk.
+
+To keep the signs of the additional slow terms, set $H=S/U_f$,
+and decompose
+\[
+ H(t)p_l(t)/c=
+ \sum_{\mu\le\eta/3}\frac{a_\mu H(-\mu)}{c(t+\mu)}+A(t).
+\]
+Here $A$ is bounded analytic on $|t-s|\le8s$, since there
+$|t|\le9\eta/32<\eta/3$. For $\mu\le\eta/3$ use
+$(H(t)-H(-\mu))/(t+\mu)$ bounded by Cauchy's derivative estimate
+on $|t|\le\eta/3$. The remaining denominators $\mu+t$ stay
+bounded away from zero. In both cases use $\sum a_\mu=O(c)$.
+All displayed residues are positive, so the absolute Taylor
+coefficients at $s$ of $p_2$ plus the displayed pole sum are
+at least those of $p_2$ alone. Applying Cauchy to the analytic
+approximant $Y_*/U_f-A$ and using the same eigenfunction lower
+bound as Lemma~\ref{lem:sidepole} gives for some absolute $C_1,C_2\ge1$
+\[
+ X^{-1}(2s)^{-j-1}\le C_1(8s)^{-j}+C_2(E+c)(4/s)^j .
+\]
+For the least $j$ with $4^j\ge1+4s C_1 X$, the first term
+on the right is at most half the left. Thus
+$E+c\ge C_3(1+X)^{-5/2}$ with absolute $C_3>0$.
+Fix $0<c_{\rm a}<\min(1,C_3/2)$. Then the assumed upper bound on $c$ gives
+$E\ge(C_3/2)(1+X)^{-5/2}$. Since $B_*\le Cc$ this proves the
+required normalized anchor.
+
+In either case, the final Blaschke, Rolle and Cauchy--Schwarz
+argument in Section~\ref{sec:length} applies with
+$D=1+\log(1+\min(L_-,\sqrt K))$ throughout. Indeed it only needs
+the anchor $c_0 e^{-CD}$ and the polynomial upper estimate in the
+stated region. The $O(\log(2K))$ remaining low zeros from Lemma~\ref{lem:long}
+are absorbed as before.
+
+For $L_-\ge1$, $1+\log(1+\min(L_-,\sqrt K))$ is comparable
+to $\log(1+\min(L_-,K))$, with absolute constants.
+This proves the upper estimate in Theorem~\ref{thm:main}.
+The quantity $1+N(K,L_-)$ from Theorem~\ref{thm:invsquare}
+is comparable to $\Phi(K,L_-)$, in both length regimes.
+This establishes the matching lower bound and completes the proof
+of Theorem~\ref{thm:main}.
+\end{proof}

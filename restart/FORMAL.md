@@ -1,20 +1,36 @@
 # What Lean verifies
 
-The restart development uses Lean 4.28.0 and its standard library. The main statements are [FirstStep.globalBound](Global.lean) and [Upper.serialSharp](Main.lean). Each is checked for every finite order, not just the numerical test cases. The proofs work over linearly ordered fields. For existence of an optimum the field must have the least-upper-bound property on the unit interval. This is a property of the real numbers.
+The [paper](physics.pdf) studies continuous-time Markov chains with an independent reset clock and a fresh draw from the starting law on every reset. Lean 4.28.0 and Std verify the **sharp exponents and explicit finite-state examples for arbitrary state count**, including an event-based definition of elapsed time. They also verify the state-count bounds on stationary rates and local minima and the minimal sizes for prescribed global minima in both models.
+
+| Result | Upper bound | Attainment |
+|---|---|---|
+| Instantaneous onset | [Restart.instantaneous](Onset.lean) | [Restart.sharpInstant](OnsetSharp.lean) |
+| Onset with positive mean delay | [Restart.delayed](Onset.lean) | [Restart.sharpPaid](OnsetSharp.lean) |
+| Instantaneous critical points and local minima | [FiniteChain.critical](ChainDerivative.lean) and [localMinima](ChainExtrema.lean) | [SerialGraph.prescribedLocal](SerialGraphLocal.lean) for minima |
+| Positive delay | [delayedCritical and delayedLocalMinima](DelayExtrema.lean) | [PaidKnots.exact](PaidKnotsSharp.lean) for minima |
+| Prescribed global minima with optional zero | [FiniteChain.minimumSize](FiniteChain.lean) and [PaidKnots.count](PaidKnotsSharp.lean) | [serial laws](SerialGraphKnots.lean) and [delayed laws](paid-knots.md) |
+
+For \(k\) distinct positive minima and an endpoint indicator \(z\), the sharp state counts are \(2k+z+1\) for a nonconstant immediate objective and \(2k+z\) for a positive delay. The law varies across lists of rates, and in the delayed construction the mean charge may also vary. The generator is fixed in advance for a given size.
+
+For one explicit fully connected generator in each size, [Fixed.all](FixedStationary.lean) realizes arbitrary stationary lists up to the sharp instantaneous bound, prescribed immediate optima at a common level, and delayed optima for all sufficiently small positive overheads. Only the strictly positive starting law has to change. See the [precise quantifiers and limits](Fixed-scope.md) and [construction](Fixed-construction.md).
+
+## What defines the expectation
+
+[Elapsed.lean](Elapsed.lean) specifies the objective by a limit of costs for at most \(n\) events. The inputs are the generator, starting law, mean delay and rate. The definition uses survival functions, the two competing clocks' probability integrals and finite draws. It does not mention a determinant, a renewal formula or an assumed solution of linear equations. [Restart.elapsed_iff](Elapsed.lean) gives existence, uniqueness and the rational value of that limit. The proofs [fromClocks](EventPaidModel.lean) and [graphIff](TransientGraph.lean) supply the waiting-time and transience steps. See [the event and serial model](serial-bridge.md).
+
+The algebra is over a linearly ordered field. Limits and existence of extrema use the least upper bound property on the unit interval, named Upper.CompleteUnit. The assumed property applies to the real numbers.
 
 ## Reproduction
 
-From the archive root run `python verify.py` with Lean 4.28.0 on PATH, Python 3.10 or newer and SymPy (tested on 1.14.0). The runner copies only Lean source into a new temporary directory, compiles dependencies in order, and prints the axiom reports. To select a particular binary use an absolute path in the LEAN environment variable. No mathlib or network access is needed. [Recorded output](../checks.txt) includes the compiler version. The two main declarations depend only on propext, Classical.choice and Quot.sound.
+From the archive root run `python verify.py` with Lean 4.28.0 on PATH, Python 3.10 or newer and SymPy (tested on 1.14.0). The runner copies only Lean source into a new temporary directory, compiles dependencies in order, and prints the axiom reports. To select a particular binary use an absolute path in the LEAN environment variable. No mathlib or network access is needed. [Recorded output](../checks.txt) includes the compiler version. The axiom reports for the endpoints above contain only propext, Classical.choice and Quot.sound.
 
 ## Upper bound
 
-For N distinct transient states, put H = −Q and let p denote the starting distribution. For the first-step system
+Use a list of \(N\) distinct transient states, \(H=-Q\) and a normalized law \(p\). Admissibility asks for nonpositive off-diagonal entries of \(H\), nonnegative row sums, nonnegative starting probabilities and an escape edge or positive killing in each nonempty subset. The entries have bounded first difference quotients in the control \(t\), a condition satisfied locally by continuously differentiable data. The immediate case also assumes a positive rate at which the mean at the critical parameter differs from that at zero. The positive-delay case uses a positive mean delay at criticality. No differentiability of the minimizing branch is assumed.
 
-    (rI + H)x = (1 + r M)1,     M = p x,
+[Permutations](Permutations.lean), [Elimination](Elimination.lean) and [FiniteChain](FiniteChain.lean) construct the determinant and prove nonsingularity and the unique first-step mean. See the [lower-level interface](first-step-scope.md).
 
-the theorem takes solutions near (0,0), a positive rate witnessing nonconstancy at t=0, and nonzero determinants at the origin and the witness. The input includes a signed permutation list with the usual exchange symmetry. The matrix entries and starting probabilities have bounded first difference quotients in t. This permits continuously differentiable input after local rescaling. See the [assumptions](first-step-scope.md).
-
-The output is a uniform inequality. There are δ,K > 0 such that whenever 0 ≤ t < δ and 0 < r < δ, a local minimum forces N ≥ 3 and r^(N−2) ≤ Kt. No branch of optimizers or differentiability of such a branch is assumed.
+The output is a uniform inequality. There are δ,K > 0 such that whenever 0 ≤ t < δ and 0 < r < δ, a local minimum forces N ≥ 3 and r^(N−2) ≤ Kt. With a positive delay the conclusions become N ≥ 2 and r^(N−1) ≤ Kt.
 
 * [Degree](Degree.lean) bounds degrees in the finite signed sums. [FirstStep](FirstStep.lean) uses cancellation under column swaps to derive the quotient. [Chain](Chain.lean) justifies local comparison of ratios.
 * [Upper](Upper.lean) proves stationarity by direct polynomial expansion. [Contact](Contact.lean) and [Factor](Factor.lean) isolate the first nonzero term and the bounded perturbation. [Bounds](Bounds.lean) proves the uniform inequality. [Global](Global.lean) allows any nonsingular witness of nonconstancy at a positive rate.
@@ -36,4 +52,4 @@ Over the reals this is the power form of r ∼ (t/(n+1))^(1/n). The theorem uses
 
 ## Boundary
 
-This is a proof in the finite first-step formulation. The stochastic interpretation of the equations from exponential holding times, the fact that finite transience supplies finite expected times and nonsingular resolvents, and the construction of the ordinary signed permutation enumeration are outside Lean. No probability space or sample paths are constructed. The paper states these links. The broader interpolation theorem, alternate realizations, delay theorem and counterexample are separate paper arguments. No claim of priority follows from formal verification.
+The formal model works with clock laws, probabilities of independent events, finite sums and limits of their expectations. There is no construction of a continuous-time probability space or sample paths. The delay law in this interpretation has finite support, including all deterministic delays. The analytical argument uses only its finite mean. The refinements to reduced survival degree, the inverse problem on an arbitrary irreducible generator, alternate deterministic-start examples and the claims about continuum diffusion are separate paper results. Formal checking cannot establish historical priority.

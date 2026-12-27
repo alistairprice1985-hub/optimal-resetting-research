@@ -1,0 +1,99 @@
+\subsection{Positive overhead on any irreducible chain}
+The degree count and the inverse problem both admit a delayed
+version. The overhead $H$ here is the mean time paid per restart.
+
+\begin{theorem}\label{thm:paidfixed}
+For $H>0$ and reduced survival degree $s$ the derivative of
+$M_H$ has at most $s-1$ nonnegative zeros counted with multiplicities.
+Any $k$ positive local minima with optional local minimum at zero
+indicated by $z$ satisfy $2k+z\le s$.
+
+Conversely fix any irreducible transient generator with $S\ge2$.
+For any multiset of at most $S-1$ nonnegative rates, and for
+every sufficiently small positive $H$ depending on that list,
+there is a strictly positive starting law making this the exact
+zero multiset of $M_H'$. For any $k$ prescribed distinct positive
+rates and optional endpoint with $k+z>0$, $2k+z\le S$, a possibly
+different law realizes exactly those global minima. Both laws
+can be taken arbitrarily near the quasi-stationary law as $H\to0$.
+There also exists a fixed law and critical $H>0$ for which
+decreasing only the overhead to $H-t$ gives the sharp onset
+exponent $1/(S-1)$.
+\end{theorem}
+\begin{proof}
+The reciprocal is $(D-rB)/[(1+Hr)B]$ in reduced survival
+coordinates. The new denominator has degree $s$ and strictly
+positive coefficients. The numerator has degree at most $s-1$.
+Apply the derivative count and the argument between minima,
+using that $M_H$ is nonconstant by the degree difference.
+
+For the converse use the unreduced $D=(r+\alpha)C$ of the fixed
+chain on $\mathcal K$. To prescribe derivative zeros, pad the
+list to $S-1$ with distinct points in $(-\delta_0,0)$ for some
+small $\delta_0>0$. For $B$ near $C$ monic of degree $S-1$ and
+$H>0$ small, $(1+Hr)B$ has strictly positive Taylor coefficients
+at $-\delta_0$ through its full degree, since both factors do.
+Impose the corresponding derivative conditions on
+\[
+ G_{B,H}=\frac{D-rB}{(1+Hr)B}.
+\]
+They hold at $(C,0)$. The differential in $B$ uses
+$L_V=-(r+\alpha)V/C$ as before. For $V\ne0$ of degree at most
+$S-2$, $L_V'$ has at most $S-2$ zeros with multiplicity on
+$[-\delta_0,\infty)$. Therefore the $S-1$ conditions have
+invertible differential. The implicit function theorem supplies
+$B(H)$, realized by a nearby law. The derivative bound after
+translation excludes any further zero or higher multiplicity.
+
+For the global list use the monic polynomial
+\[
+ P(r)=r^z\prod_i(r-s_i)^2 (1+r)^{S-2k-z}.
+\]
+Seek a positive number $m$ near $1/\alpha$ such that
+\[
+ mD(-1/(m+H))+H P(-1/(m+H))=0.
+\]
+At $H=0,m=1/\alpha$ the left side vanishes and its derivative
+in $m$ is $\alpha D'(-\alpha)\ne0$. Solve for $m$ and set
+\[
+ B=\frac{mD+HP}{1+(m+H)r}.
+\]
+It is monic of degree $S-1$ and converges coefficientwise to $C$,
+hence is realized by a nearby positive law. The exact identity
+$M_H-m=HP/(D-rB)$ proves the stated global prescription.
+
+Finally take $P=r^S$ in the same construction. Freeze the law
+at one sufficiently small $H>0$. Now
+\[
+ M_{H-t}-m=\frac{Hr^S-trB}{D-rB}.
+\]
+The preceding delay-only rescaling gives
+$r_*(t)\sim[B(0)t/(SH)]^{1/(S-1)}$ at every global optimum.
+\end{proof}
+
+\paragraph{An explicit serial witness for the formal proof.}
+The alternative construction checked in Lean has one rate-$a$
+stage followed by $N-1$ rate-two stages. Set $e=16^{-N}$,
+$h=e/(1+e)$ and $a=1-(-1)^N e$. The polynomials are
+\[
+ D=(r+a)(2+r)^{N-1},\quad G=(1+hr)D-hr^{N+1},\quad
+ W=(1-h)D+hr^N .
+\]
+Here $F=G/[(1+r)D]$, where divisibility of $G$ by $1+r$
+follows from the choice of $a$. To see that positive weights
+suffice, put $z=2/(2+r)$, $g=2-z+(a-1)z$, and $F_0=z/(2-z)$.
+Then
+\[
+ F-F_0=\frac{hr}{1+r}\left(1-\frac{2(1-z)^N}{g}\right).
+\]
+The sum of absolute coefficients of this difference in powers of
+$z$ is at most $4h(1+2^{N+1}/(1-e))$, which is less than
+$2^{-(N-1)}$ for $N\ge2$. The constant term vanishes. As in the
+instantaneous construction this proves positivity of all $N$
+weights. For the delay $h-t$,
+\[
+ G(r)\big(M_{h-t}(r)-(1-h)\big)=h r^N(1+r)-trW(r).
+\]
+Thus the leading constant after rescaling time by $t^{1/(N-1)}$
+is $[(1-h)a2^{N-1}/(Nh)]^{1/(N-1)}$.
+

@@ -1,0 +1,39 @@
+# Prior-art audit for critical points and effective dimension
+
+Search date 26 December 2026 UTC. This supplement concerns the instantaneous Poisson restart model with a fresh draw from a common starting law. The [main prior-art audit](prior-art.md) describes the closest result about coexistence. Here the questions are whether local minima at *different* levels are also bounded by dimension, whether the bound survives cancellations, and whether critical rates can be prescribed by changing only the initial law of a fixed generator.
+
+## Distinguishing the claims
+
+- [Cao and Xiao, Corollary 4.1](https://doi.org/10.5281/zenodo.25275331) count coexisting global optima at a common level by polynomial degree. Their finite-chain construction tunes rates while holding a starting site fixed. A common-level root count does not automatically count critical points at different levels. Their interval theorem addresses a deterministic start and reset location. The reversible path example here uses repeated independent draws from a distribution.
+- [Bardsley and Wood (1985)](https://doi.org/10.1080/00029890.1985.11971530) explicitly studied critical points of positive rational functions. [JSTOR](https://doi.org/10.2307/2322191) lists the same paper under a second DOI. I could verify the bibliographic record but did not retrieve its complete theorem statements. The derivative-count argument is a short application of Rolle's theorem, and priority for the abstract rational-function bound is not claimed. The manuscript uses a denominator with positive coefficients and allows the numerator to have either sign. Even at equal degrees with signed numerator, adding a constant can make its coefficients positive without changing derivatives.
+- [Fackrell, He, Taylor and Zhang (2010)](https://www.engineering.uwaterloo.ca/~q7he/Z_PDF_PS_Published/2010_PHD_JAP_Mark_Peter_Hanqin_Qiming.pdf) study the algebraic degree of phase-type distributions. [Commault and Chemla (1996)](https://doi.org/10.1017/s0021900200099782) relate degrees of the rational transform to an invariant of Markov representations. [Commault and Mocanu (2003)](https://doi.org/10.1080/0020717031000114986) review links to realization theory. Scalar algebraic degree, removal of invisible modes, and the rank argument from the resolvent expansion are standard ideas. The proposed refinement uses the **survival** numerator as denominator of the reciprocal mean. It stays stable under scalar pole cancellation. The three-pole example shows why the reduced hitting-transform numerator need not itself have nonnegative coefficients.
+- [O’Cinneide (1990)](https://doi.org/10.1080/15326349908807134) characterizes phase-type laws with rational transforms. In particular the example density in the notes fits the positive-density and dominant-pole criterion. Our explicit finite realization additionally verifies the dimension of its generator restricted to the span of iterates of the ones vector.
+- [Lindqvist (2023)](https://doi.org/10.1002/asmb.2771) treats phase-type models involving restarting and instantaneous transitions. [Avrachenkov, Piunovskiy and Zhang](https://arxiv.org/abs/1503.08548) treat Markov hitting times with restart and network centrality, including the discrete-time setting. In the indexed material I found no prescription of a multiset of critical points of the restart objective by varying only the common starting law near a quasi-stationary distribution.
+
+## Adversarial checks
+
+The upper count refers to a **nonconstant** objective. Critical points mean zeros of the ordinary derivative, including its analytic continuation at zero. An endpoint minimum can occur with nonzero derivative. The endpoint charge in the combinatorial count comes from the extra maximum between that endpoint and the first interior minimum.
+
+For a fixed generator the dimension S is the rank of the family of resolvent numerators as the signed starting row varies. A particular law can have smaller scalar degree s. At the quasi-stationary law s=1. The implicit-function argument therefore uses the common unreduced denominator on the invariant space and perturbs the starting law before reducing the scalar transform. It controls the entire list of zeros, including multiplicity, by padding with points just to the left of zero where the reciprocal expression is regular. This defines no stochastic process at a negative rate.
+
+The elementary order bound for common-level global minima has a separate Lean proof in [Minimal.lean](Minimal.lean). The Rolle argument, derivative and local-minimum bounds in terms of the full state count are now verified in Lean. See the [guide](FORMAL.md). The reduced spectral refinement and the implicit-function interpolation in [extrema.tex](extrema.tex) remain written proofs.
+
+## Representative Exa searches
+
+- number of critical points rational function denominator positive coefficients derivative Chebyshev system d-1 monotonicity theorem ratios polynomials
+- "positive rational functions" "critical points" degree upper bound n−1 positive coefficients derivative critical points theorem
+- Bardsley Wood critical points positive rational functions n−1 theorem derivative bound positive real zeros
+- upper bound derivative zeros rational function positive denominators ECT Chebyshev rational functions n-1 zeros Rolle theorem rational Bernstein monotonicity
+- "local minima" "optimal resetting rates" arbitrary many Markov chain number critical points hitting times stochastic resetting
+- quasi-stationary starting distribution prescribed extrema stochastic resetting hitting time prescribed minima Markov chain phase-type restarting
+- state space Krylov controllability pole placement stochastic resetting quasi stationary distributions Markov prescribed hitting time rational functions minima
+- poles zeros phase-type distributions survival transform numerator zeros right half plane nonminimum phase positive realizations order Markov distribution
+
+The search did not locate an exact prior statement of the combined critical-point and fixed-generator conclusions. Several adjacent papers were screened only through abstracts, excerpts or bibliographic records. Indexing lag, other terminology in approximation theory or positive realization theory, and unindexed work leave priority uncertain.
+
+## Related recent deposits
+
+The [additional searches](../literature/search.md) included extended descriptions from DataCite. [Zixuan He](https://doi.org/10.5281/zenodo.25179004) gives a single-point uniqueness test and continuous onset for several confining diffusion models. [The antipodal two-site paper](https://doi.org/10.5281/zenodo.24666006) classifies a special two-location problem. [The refractory-cost paper](https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf) establishes ordering and finiteness of switching costs under compact support away from a Brownian target and gives a smooth example with a single positive tie cost. [Support layers and rate reversals](https://doi.org/10.5281/zenodo.24701297) studies left-exit probabilities in a discrete walk. [Belan-bound refinements](https://doi.org/10.5281/zenodo.24699008) concern universal inequalities at optimal restart. These results limit broad claims about discovery of transitions or derivative tests.
+
+[OpenAI Codex, initiated and published by youzibig](https://doi.org/10.5281/zenodo.25151441), [release description](https://github.com/youzibig/optimal-resetting/tree/v1.0.1), optimizes a distribution of renewal cutoff times while retaining a latent state. Infinite support of an optimal clock law for a prior-averaged search is a different assertion from an infinite set of optimizing Poisson rates for a single mean with a freshly redrawn launch point. We compared the release description and attribution.
+

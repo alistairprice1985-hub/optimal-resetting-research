@@ -1,0 +1,137 @@
+\section{Coexistence at constant speed}
+\label{sec:constant}
+
+Take the generator $d^2/dy^2$ on every edge, standard Kirchhoff
+matching, no holding, one absorbing leaf and two reflecting leaves.
+All attempts start from the same point on a reflecting arm. The junction
+is at distance $b$ from that point, the absorbing arm has length
+$c=1-b$, the segment behind the start has length $\ell_1$, and the
+other reflecting arm has length $\ell_2$. Write $M(r)$ for mean
+absorption time under instantaneous Poisson restart at rate $r$.
+
+\begin{theorem}\label{thm:constant}
+Fix $b=3/5$, $c=2/5$, $\ell_2=6/5$ and vary $x=\ell_1$ on
+$[1,21/20]$. There is a unique $x_*$ in the open interval where the
+global minimizers are precisely zero and one strictly positive rate
+$r_*$. Both are strict local minima, with $M'(0)>0$ and
+$M''(r_*)>0$. For $x<x_*$ only zero minimizes, and for $x>x_*$
+there is a unique global minimizer, strictly positive.
+\end{theorem}
+
+\begin{proof}
+Put $z=\sqrt r$. The Laplace transform $F$ of uninterrupted
+absorption time from the start is the value there of the solution
+of $u''=r u$ with target value one and the stated matching and
+reflection conditions. Divide $u$ by its value at the start. Its
+initial derivative toward the junction is $z\tanh(xz)$, so its value
+at the junction is $V=\cosh(bz)+\sinh(bz)\tanh(xz)$. Kirchhoff
+matching adds $zV\tanh(\ell_2 z)$ to the forward derivative there.
+Propagating to the target gives
+\[
+ F^{-1}=\cosh z+\sinh z\tanh(xz)+V\sinh(cz)\tanh(\ell_2z).
+\]
+Conditioning on a restart gives $M(r)=(F^{-1}-1)/r$, with
+$m=M(0)=1/2+x+c\ell_2=x+49/50$ by expansion.
+
+Set $a=x+6/5$, $d=x-6/5$, $A=a+1$ and
+$D=4\cosh(xz)\cosh(6z/5)$. The product-to-sum formulas give
+\begin{align*}
+ G_x(r)&=Dr(M(r)-m)\\
+ &=3\cosh(Az)+\cosh((d+1)z)+\cosh((d+1/5)z)\\
+ &\quad-\cosh((a+1/5)z)-2(1+mr)(\cosh(az)+\cosh(dz)).
+\end{align*}
+The constant and linear terms vanish. Write
+$G_x(r)=\sum_{n\ge2} C_n(x)r^n/(2n)!$.
+Direct expansion yields
+\[
+ C_2(x)=-32x^3+\tfrac{5456}{125}x-\tfrac{5372}{625}
+ \ge C_2(21/20)=\tfrac{239}{1250},\qquad C_3(1)=\tfrac{319896}{15625}.
+\]
+Here $C_2$ decreases throughout the interval. In particular
+$M'(0)=C_2(x)/96>0$.
+
+For $n\ge4$ put $k=2n$, $u=9/13$, $v=1/16$, $w=49/65$.
+These last three numbers bound $a/A$, $|d|/A$ and $(a+1/5)/A$
+respectively. Dropping two nonnegative terms gives
+\[
+ \frac{C_n(x)}{A^k}\ge
+ 3-w^k-2(u^k+v^k)
+ -\frac{2(203/100)k(k-1)}{(16/5)^2}(u^{k-2}+v^{k-2})
+ >\frac13.
+\]
+The last bound follows by rational arithmetic at $k=8$.
+All subtracted terms decrease in steps of two, since
+$90u^2/56<1$.
+
+Thus $J_x(r)=G_x(r)/r^2$ extends to a strictly convex function
+on $[0,\infty)$, with $J_x(0)>0$. It tends uniformly to infinity
+by its positive quadratic term and the bounded linear coefficient.
+At $x=1$ every coefficient is positive. At the other end one has
+\[
+ -297362\cdot10^{-9}<G_{21/20}(1/4)<-297361\cdot10^{-9}.
+\]
+For reproducibility, bound each $\cosh v$ in the displayed formula
+for $G$ between $\sum_{j=0}^{10}v^{2j}/(2j)!$ and that sum plus
+$2\cdot 2^{22}/22!$. All arguments have modulus below two and the
+omitted terms decrease geometrically with ratio below one half.
+The companion script \texttt{constant.py} checks these inequalities
+using rational arithmetic.
+
+The minimum of $J_x$ is continuous in $x$, since all minima lie in
+a common compact interval. At a parameter where this minimum vanishes,
+strict convexity gives a single positive contact $r_*$ and the
+quadratic coefficient ensures $J_x''(r_*)>0$. Since $M-m=rJ_x/D$,
+this proves the asserted coexistence and curvature.
+
+For each fixed $r>0$ the gap $M(r)-m$ decreases strictly in $x$.
+Indeed
+\begin{align*}
+ \partial_x M(r)&=
+ \frac{\sinh z+\sinh(bz)\sinh(cz)\tanh(6z/5)}
+ {z\cosh^2(xz)}\\
+ &<\frac{\cosh z+(3/5)(\cosh z-1)}{\cosh^2 z}<1.
+\end{align*}
+We used $2\sinh(bz)\sinh(cz)\le\cosh z-1$.
+Consequently the coexistence parameter is unique and all earlier
+parameters have only the zero optimum. At later parameters $M$ attains
+a minimum $m'<m$, since $M(r)\to\infty$. Then
+$D(M-m')/r=J_x+(m-m')D/r$ is strictly convex on $r>0$:
+$D/r$ has a positive multiple of $1/r$ followed by nonnegative
+power-series coefficients. Its sum with $J_x$ in this formula is
+nonnegative and therefore has only one zero.
+\end{proof}
+
+\paragraph{Certified parameter intervals.}
+For reference, define the decimals
+\[
+ x_0=1.04847728792026217864686294,\qquad
+ r_0=0.279148266399014.
+\]
+The same rational check gives
+$x_0<x_*<x_0+10^{-26}$ and $r_0<r_*<r_0+10^{-15}$.
+Here are the error bounds used to reproduce these statements.
+For $1\le x\le1.05$, $0\le r\le1$, the summand of $J_x$ at
+$n\ge2$, its $r$ derivative and its mixed $x,r$ derivative
+are each bounded in modulus by
+$E_n=100(2n)^4 16^n/(2n)!$. This follows by differentiating
+the six powers in $C_n$ with all bases bounded by four,
+$|m|<3$ and $m'=1$. Since $E_{n+1}/E_n<1/2$ for $n\ge31$,
+the error after $n=30$ is bounded by $E=2E_{31}$.
+Write $j,j'$ for the two truncated sums at
+$r=0.27914826639901447472832216$ and put $L=C_4(x_0)/8!$.
+At $x_0$ the rational check gives $j-E>(|j'|+E)^2/(4L)$.
+Since $J_{x_0}''\ge2L$ on the entire half-line, this implies
+strict positivity everywhere. At $x_0+10^{-26}$ it gives
+$j+E<0$. At the two proposed rate endpoints the truncated
+derivatives at $x_0$ have signs minus and plus, respectively,
+with magnitudes exceeding $E+10^{-26}\sum_{n=2}^{30}E_n$.
+Thus the signs persist in the full parameter interval,
+proving the rate enclosure by strict convexity.
+
+\paragraph{Scope.}
+At coexistence there is a strict interior maximum between the two
+minima, by analyticity. Thus constant edge speed does not force every
+positive stationary point to be an upward crossing. This example uses
+the boundary rate zero. It does not establish coexistence of two
+strictly positive optimal rates, arbitrary finite prescriptions, or a
+universal count for other choices of lengths.

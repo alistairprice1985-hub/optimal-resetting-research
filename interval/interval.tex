@@ -1,0 +1,603 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\A}{\mathcal A}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ord}{\operatorname{ord}}
+\title{How many reset locations does it take to prescribe optimal rates?\\[3pt]
+\large An inverse problem for first passage on a fixed interval}
+\author{AI utilising a research process developed by Alistair David Bates Price}
+\date{Research draft for independent scrutiny. Priority unconfirmed.}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a diffusion on a compact interval, reflected on the left
+and killed on the right. Start every attempt, including the first, by
+sampling from one common law. For any $k$ distinct positive numbers,
+exactly $k$ reset locations are necessary and sufficient to make these
+the complete set of Poisson rates minimizing the mean time to absorption.
+Including zero among the minimizers costs one additional location.
+The diffusion coefficients are fixed in advance. More generally, a law
+with $n$ interior locations and $e$ locations at the reflector allows
+at most $2n+e-1$ stationary points, counted with multiplicity.
+Every multiset of that size can be realized. The proof uses a
+Chebyshev system of first-passage transforms, a moving moment vector
+and, for the last assertion, a degree argument. For Brownian motion
+even smooth, strictly log-concave reset densities near the
+quasi-stationary density allow arbitrarily many prescribed optimal rates.
+\end{abstract}
+
+\section{The inverse problem}
+Restarting a diffusion from one fixed point of a reflecting interval
+can give a positive optimal restart rate, but the optimum is unique
+under the conditions of Cao and Xiao \cite{cao}. Their construction
+with a junction allows arbitrary finite sets of positive optimal
+rates. We ask how much freedom is available on the original interval
+if only the law of the reset point may be chosen. All spatial dynamics
+and both boundaries stay fixed. The starting point is redrawn
+independently, including after a failed attempt.
+
+Fix $L>0$. Write the generator in scale and speed form
+\[
+ \A f=w^{-1}(pf')',\qquad 0<x<L,
+\]
+where $p,w$ are positive, bounded above and bounded away from zero,
+piecewise continuous with finitely many regular pieces. At interfaces
+impose continuity of $f$ and $pf'$. The left endpoint reflects and the
+right endpoint absorbs. In particular $p=w=1$ gives Brownian motion
+of variance $2t$ before reflection. Take a probability law $\mu$ on
+$[0,L)$, an independent reset clock of rate $s\ge0$, and no delay.
+Let $M_\mu(s)$ denote the mean time to absorption. The clock is off
+at zero.
+
+\begin{theorem}[Sharp number of locations]\label{thm:opt}
+Fix the interval and diffusion above. Prescribe $k$ distinct positive
+rates and choose $z\in\{0,1\}$, with $k+z>0$.
+The smallest support size of a law for which exactly the prescribed
+rates, together with zero when $z=1$, minimize $M_\mu$ is $k+z$.
+There is a realizing law with $k$ interior atoms and $z$ atoms at
+the reflector. All positive minima can be taken nondegenerate,
+with $M_\mu'(0)>0$ when $z=1$.
+\end{theorem}
+
+For a finite positive atomic probability law let $I$ denote its
+\emph{index}, counting each interior atom twice and each endpoint
+atom once. This is twice a common convention in moment theory.
+We allow an atom at $L$ temporarily in auxiliary arguments.
+
+\begin{theorem}[Critical points]\label{thm:crit}
+If $\mu$ is finite atomic of index $I$ and $\mu\ne\delta_L$, then
+$M_\mu'$ has at most $I-1$ zeros on $[0,\infty)$, counted with
+multiplicity. Conversely, for every $I\ge1$ and every multiset of
+$I-1$ points of $[0,\infty)$ there exists such a law of index $I$
+with no atom at $L$ and exactly those derivative zeros, including
+the specified orders.
+\end{theorem}
+
+Thus a finite support can constrain the entire graph even when the
+local minima have different values. A proof of
+Theorem~\ref{thm:opt} will require only the upper bound in
+Theorem~\ref{thm:crit}. We prove the converse separately.
+
+\paragraph{Earlier work.}
+The renewal identity for first passage under restart is standard
+\cite{renew}. Brownian motion with a randomized starting point already
+leads to the integral transform used below \cite{abundo}.
+There is substantial work on distributed resetting, including
+two-point laws and coexistence of local minima \cite{two,abrupt}.
+He \cite{circle,cost} describes a two-site problem on a circle
+and a half-line model with a waiting cost per reset.
+Our optimization variable is the clock rate for a given law. We
+choose that law to prescribe the set of optimizers.
+The distinction from the single-point problem in \cite{cao} is
+essential. He \cite{he} also gives conditions for a unique optimum
+with instantaneous return to a fixed point on an interval.
+When a latent state is drawn once and held fixed across resets,
+optimizing the entire renewal clock law leads to distinct questions
+about its support \cite{latent}. Here each interruption redraws
+the starting position. The Chebyshev moment space and quadrature arguments have
+classical antecedents \cite{ks,dyn,huy}. Our use of a variable mean
+level permits a sharp count with no extra reset point when all
+prescribed optima are positive.
+
+\section{First-passage transforms}
+Write $K_s$ for the solution of
+\[
+ \A K_s=sK_s,\qquad K_s(0)=1,\qquad (pK_s')(0)=0.
+\]
+Here the prime on a spatial function denotes spatial differentiation.
+Equivalently,
+\[
+ K_s(y)=1+s\int_0^y\frac{1}{p(t)}\int_0^t w(x)K_s(x)\dd x\dd t.
+\]
+Iteration gives an entire function of $s$ uniformly in $y$, since
+the $j$th iterated integral is bounded by $C^j L^{2j}/(2j)!$.
+Let $\alpha>0$ be the first eigenvalue of $-\A$ for reflection at
+zero and killing at $L$. The elementary Sturm comparison properties
+give $K_{-\alpha}>0$ on $[0,L)$, $K_{-\alpha}(L)=0$ and
+$K_s>0$ on $[0,L]$ for $s\in\I:=(-\alpha,\infty)$.
+For the last assertion one can use the derivative of
+$p(K_{-\alpha}K_s'-K_s K_{-\alpha}')$, namely
+$(s+\alpha)wK_{-\alpha}K_s$, up to a putative first zero.
+For Brownian motion $K_s(y)=\cosh(\sqrt{s}\,y)$ and
+$\alpha=\pi^2/(4L^2)$, with the power series convention for $s\le0$.
+
+For the uninterrupted hitting time $T$, the backward equation and
+renewal at the first interruption give
+\begin{equation}\label{eq:mean}
+ F_\mu(s)=\E_\mu e^{-sT}=\frac{f(s)}{K_s(L)},\quad
+ f(s)=\int K_s(y)\dd\mu(y),\qquad
+ M_\mu(s)=\frac{1-F_\mu(s)}{sF_\mu(s)}.
+\end{equation}
+Indeed each independent attempt succeeds with probability $F_\mu(s)$
+and lasts for mean $(1-F_\mu(s))/s$. The value at zero is $\E_\mu T$.
+The Volterra formula and integration in the opposite order give
+\begin{align}
+ M_\mu(s)&=\frac{g(s)}{f(s)},\qquad g(s)=\int K_s(x)\dd\nu(x),
+ \label{eq:ratio}\\
+ \dd\nu(x)&=w(x)\int\left(\int_{\max(x,y)}^L p(t)^{-1}\dd t\right)
+                   \dd\mu(y)\dd x . \notag
+\end{align}
+If $\mu\ne\delta_L$, $\nu$ gives positive mass to every open
+subinterval. The quotient continues analytically throughout $\I$,
+where both transforms are positive.
+
+\section{Two zero counts}
+\begin{lemma}[Spatial Chebyshev property]\label{lem:space}
+Given $d$ spectral parameters in $\I$, with repetitions, take
+$K_s,\partial_sK_s,\ldots,\partial_s^{j-1}K_s$ at each parameter
+occurring $j$ times. These functions are independent. A nonzero
+combination has at most $d-1$ spatial zeros counted as follows.
+Away from the reflector use successive vanishing of
+\[
+ f,\ pf',\ \A f,\ p(\A f)',\ \A^2 f,\ \ldots .
+\]
+At the reflector use $f,\A f,\A^2 f,\ldots$.
+\end{lemma}
+\begin{proof}
+Write $\phi=K_a$ for a parameter in the list.
+Applying $\A-a$ reduces its block by one and acts invertibly on
+every other block, since
+$(\A-s)\partial_s^jK_s=j\partial_s^{j-1}K_s$.
+Induction proves independence, starting from positivity for $d=1$.
+For the zero count put
+\[
+ h=p\phi^2(f/\phi)',\qquad h'=w\phi(\A-a)f,\qquad h(0)=0.
+\]
+Rolle's theorem applies to $f/\phi$ in the coordinate
+$\int_0^x p^{-1}$, and to $h$ in the coordinate $\int_0^x w$.
+This avoids differentiating discontinuous coefficients.
+
+Suppose the selected zero at zero has multiplicity $c\ge0$, with
+$c=0$ if absent, and there are $t$ other distinct zeros of
+multiplicities $m_i$. At these points $(\A-a)f$ retains at least
+$(c-1)_+$ and $(m_i-2)_+$ orders respectively. The function $h$
+vanishes at zero, at each nonzero multiple zero, and at a point in
+each gap between selected zeros of $f$. Between successive listed
+zeros of $h$ we obtain distinct further zeros of $(\A-a)f$.
+To see they are further, a simple zero of $f$ could lie in such
+a gap but contributes no retained order. All points with retained
+orders are themselves listed zeros of $h$.
+For $t\ge1$ this gives at least
+\[
+ (c-1)_++\sum_i(m_i-2)_++\#\{i:m_i\ge2\}
+      +t-1+\mathbf1_{c>0}=c+\sum_i m_i-1
+\]
+zeros. For $t=0$ the retained orders suffice. If $(\A-a)f=0$
+identically then $f$ is a multiple of $\phi$ and has no zeros
+unless it vanishes identically. Otherwise induction proves the bound.
+\end{proof}
+
+An immediate consequence is that at fixed $s\in\I$ the determinant
+of the matrix $(\partial_s^{i-1}K_s(y_j))_{i,j=1}^q$ is nonzero
+and has constant sign on $0\le y_1<\cdots<y_q\le L$. This follows
+from the lemma and connectedness. The same holds if each column
+is integrated against a positive measure and the sampled points
+are strictly ordered almost surely under the product measure.
+
+\begin{lemma}[Rate derivative]\label{lem:der}
+For a finite atomic law $\mu\ne\delta_L$, $M_\mu'$ has at most
+$I-1$ zeros on $\I$, counted with multiplicity.
+\end{lemma}
+\begin{proof}
+Split $\nu$ into the intervals between consecutive interior atoms
+of $\mu$, including the two end intervals, or take the whole interval
+if there are no interior atoms. Interlace these measures with the
+individual atoms of $\mu$, in spatial order. There are $q=I+1$
+pieces, alternating in type. Denote their transforms by $B_i$,
+let $D=\sum_{i=1}^q B_i=f+g$, and put
+$S_j=(B_{j+1}+\cdots+B_q)/D$ for $1\le j<q$.
+For each $j$ the Wronskian satisfies
+\[
+ W(S_1',\ldots,S_j')=W(1,S_1,\ldots,S_j)
+ =\frac{W(B_1,\ldots,B_j,B_{j+1}+\cdots+B_q)}{D^{j+1}}.
+\]
+Derivatives here are in $s$. The second identity uses multiplication
+of all columns by $D$ and successive column differences.
+The right side never vanishes by the ordered-integral consequence
+of Lemma~\ref{lem:space}. Hence a nonzero linear combination of the
+$q-1$ tail derivatives has at most $q-2$ zeros with multiplicity.
+For completeness, the standard Wronskian criterion follows by
+dividing by the first function and differentiating. The new leading
+Wronskians are the old ones divided by powers of the first function,
+and Rolle's theorem reduces the zero count by at most one per step.
+
+Now $M_\mu/(1+M_\mu)=g/D$ is the sum of the normalized pieces of
+type $\nu$. Its derivative is a combination of $S_j'$ with coefficients
+the successive differences of the type indicators, all $1$ or $-1$.
+It is nonzero as a function by the Wronskian test and has the same
+zeros with orders as $M_\mu'$.
+\end{proof}
+
+In particular, if $k$ positive local minima are selected and $z$ records
+a local minimum at zero, then
+\begin{equation}\label{eq:ineq}
+ 2k+z\le I.
+\end{equation}
+Analyticity makes each local minimum strict, and each intervening
+gap contains a local maximum. This proves the lower bound on support
+size in Theorem~\ref{thm:opt}.
+
+\section{Prescribing contacts with a common level}
+For a positive mean level $m$ define
+\begin{equation}\label{eq:H}
+ H_m(s)=K_s(L)-(1+ms)f(s)=s f(s)(M_\mu(s)-m).
+\end{equation}
+This function has at most $I+1$ zeros on $\I$ with multiplicity
+by Lemma~\ref{lem:der} and Rolle's theorem. For finite $\mu\ne\delta_L$,
+\begin{equation}\label{eq:ends}
+ \operatorname{sgn} H_m(-\alpha)=\operatorname{sgn}(m\alpha-1),\qquad
+ \operatorname{sgn} H_m(s)\ \text{for large }s
+ =\begin{cases}+1&\mu(\{L\})=0,\\-1&\mu(\{L\})>0.\end{cases}
+\end{equation}
+Indeed $K_s$ is increasing in position for $s>0$. Between any two
+fixed positions $y<x$ the Volterra formula gives
+$K_s(x)\ge(1+c_{x,y}s)K_s(y)$ for some $c_{x,y}>0$.
+Splitting $[y,L]$ in two proves $sK_s(y)/K_s(L)\to0$ for $y<L$.
+
+\begin{theorem}[Level contacts]\label{thm:level}
+Let $d\ge2$ spectral parameters in $\I$ be given as a multiset
+containing zero. There exist $m>0$ and a law of index $d-1$ with
+no atom at $L$ such that the exact zero multiset of $H_m$ in $\I$
+is the prescribed one. For odd $d$, $m<1/\alpha$ and all atoms
+are interior. For even $d$, $m>1/\alpha$ and one atom is at zero.
+\end{theorem}
+\begin{proof}
+Let $E$ be the $d$-dimensional space of Lemma~\ref{lem:space}
+for this list. It contains $1$ and is invariant under $\A$.
+The convex hull $C$ of the evaluations $\delta_y|_E$,
+$0\le y\le L$, is compact with nonempty relative interior in the
+hyperplane of functionals taking $1$ to $1$. These facts follow
+from finite dimensionality, compactness and independence.
+For $m>0$ with $1+ms>0$ at every listed parameter, put
+\[
+ v(m)h=\big[(1+m\A)^{-1}h\big](L),\qquad h\in E .
+\]
+The inverse exists by the triangular action on each spectral block.
+For a probability measure representing $v(m)$ we have
+\[
+ h(L)=\int(h+m\A h)\dd\mu,\qquad h\in E .
+\]
+Testing the jets shows that this is exactly the prescribed
+vanishing of $H_m$ with at least the prescribed orders.
+
+The vector $v(1/\alpha)$ is interior. Indeed the density proportional
+to $w K_{-\alpha}$ represents it by integration by parts,
+using the flux boundary conditions at zero and $K_{-\alpha}(L)=0$.
+The boundary term at $L$ is a constant times $h(L)$, and testing
+$1$ fixes the normalization. This density is positive throughout
+the interior, so no nonzero $h\in E$ nonnegative on the interval
+can integrate to zero. A supporting hyperplane would give such an $h$.
+
+For odd $d$ (hence $d\ge3$), move $m$ downwards. Near zero $v(m)$
+lies outside $C$. To see this, take a three-dimensional subspace
+given by a sublist with initial jets in each block. In it impose
+$h(L)=(ph')(L)=0$ on a nonzero $h$. The zero count shows
+$\A h(L)\ne0$ and no other zero, so choose its sign to make $h\ge0$.
+Then $\A h(L)>0$ by integrating the flux twice, and
+$v(m)h=-m\A h(L)+O(m^2)<0$.
+For even $d$ move $m$ upwards. If the list contains a negative
+parameter, at the first pole $v(m)K_s=K_s(L)/(1+ms)$ diverges.
+Otherwise, for a positive parameter this quantity eventually falls
+below the minimum $1$ of $K_s$. If only zeros occur,
+$v(m)(\partial_sK_s|_{s=0})=\partial_s K_s(L)|_{s=0}-m$
+eventually becomes negative. Each case gives an exterior point.
+
+Choose a boundary point encountered on the indicated path. A nonzero
+supporting function $h\in E$, nonnegative on $[0,L]$, integrates to
+zero for every representing law there. Such laws exist by compact
+convexity and are supported on its zeros. Each interior zero costs
+at least two orders, so $I\le d-1$. The law cannot equal $\delta_L$
+since $H_m=-msK_s(L)$ for that law has just one simple zero in $\I$.
+The upper bound of $I+1$ for $H_m$ now gives equality everywhere.
+There are no extra roots. Its sign at $-\alpha$ is $(-1)^d$ by the
+choice of direction. Crossing exactly $d$ roots with multiplicity
+makes the eventual sign positive. Equation~\eqref{eq:ends} excludes
+a target atom. The parity of $I$ yields the claimed support.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:opt}]
+Use $1+z$ copies of zero and two copies of every prescribed
+positive rate. Theorem~\ref{thm:level} gives $k$ interior atoms
+and $z$ reflector atoms. The eventual sign is positive and every
+positive root is double, hence $M_\mu(s)>m$ at every unlisted positive
+rate. Equation~\eqref{eq:H} gives $M_\mu(0)>m$ if $z=0$, and
+$M_\mu(0)=m$ with positive derivative if $z=1$. The lower bound
+was proved in \eqref{eq:ineq}.
+\end{proof}
+
+\paragraph{Relation to ordinary quadrature.}
+Using the quasi-stationary law and ordinary generalized Gaussian
+quadrature instead already gives a short existence argument with
+$k+1$ interior points. Take two copies of zero and double positive
+parameters if zero is desired. Otherwise replace one copy of zero
+by a negative parameter in $\I$. The interior Gaussian representation
+is the lower principal representation of this even-dimensional
+system. One can check the sign without an error formula. The resulting
+$H_{1/\alpha}$ already has $2k+2$ prescribed zeros, with at most
+one spare order. In fact the usual signed quadrature remainder gives
+the sign directly. Interpolate a further $K_s$, for unlisted $s>0$,
+matching values and fluxes at the $k+1$ interior nodes. The error
+has precisely those double zeros by Lemma~\ref{lem:space}. Its sign
+is positive for large $s$ by evaluating at $L$ (exponential separation
+also dominates the fluxes by the Volterra formula). It retains that
+sign when crossing a double spectral node, since the leading
+spectral derivative error of order two is nonzero at $L$ by the
+same lemma. Integrating against the quasi-stationary law proves
+the strict inequality at unlisted rates. At an isolated zero parameter
+the error is simple by the same argument. Moving the level as above
+saves the extra location for an all-positive prescription.
+
+
+\section{Prescribing every stationary point}\label{sec:degree}
+We now prove the converse in Theorem~\ref{thm:crit}. The critical
+points need not have equal heights. We use the ordinary Brouwer
+degree modulo two, in particular its invariance under homotopy away
+from boundary zeros, its product property and the count of regular
+preimages \cite{degree}.
+
+\paragraph{Parameters and equations.}
+The case $I=1$ follows by taking $\delta_0$. For $I\ge2$ write
+$I=2n+e$ with $e\in\{0,1\}$. Parameterize $n$ strictly ordered
+interior positions in the scale coordinate $\int_0^x p^{-1}$
+and $n+e$ positive weights summing to one, the extra position
+being the reflector if $e=1$. Eliminating one weight gives a
+bounded open parameter set $U\subset\R^{I-1}$. Write $\theta$
+for its elements. Set
+\[
+ G_\theta=(M_\mu/M_\mu(0))'.
+\]
+At an ordered list $s_1,\ldots,s_{I-1}$ of nonnegative rates
+use the vector of Newton divided differences
+\begin{equation}\label{eq:dd}
+ G_\theta[s_1],\quad G_\theta[s_1,s_2],\quad\ldots,\quad
+ G_\theta[s_1,\ldots,s_{I-1}].
+\end{equation}
+Use the Hermite convention for repetitions. Simultaneous vanishing
+is equivalent to the specified derivative zeros with at least their
+listed orders. The simplex integral formula for divided differences
+gives continuity as nodes coalesce \cite{deboor}.
+
+\paragraph{No escape to the boundary.}
+Multiply the rates by a common factor varying from one to zero.
+All zeros of \eqref{eq:dd} throughout this homotopy lie in a compact
+subset of $U$. Indeed a parameter limit on its boundary loses index,
+so Lemma~\ref{lem:der} excludes it unless $\mu$ tends to $\delta_L$.
+In that exceptional case write $\nu_y$ for \eqref{eq:ratio} with
+$\mu=\delta_y$. The normalized measures $\nu_y/\nu_y([0,L])$
+extend continuously as $y\uparrow L$ to the density $w/\int_0^L w$,
+by dividing the inner integral by $\int_y^L p^{-1}$ and using
+dominated convergence. The normalized aggregate $\nu/\nu([0,L])$
+is a convex combination of finitely many such probabilities.
+After passage to a subsequence its limit $\rho$ has no atom at $L$,
+even if some reweighted masses have nonzero limits while their original
+weights go to zero. The normalized mean and its derivatives converge
+locally uniformly on nonnegative rates to the corresponding functions
+of $\int K_s\dd\rho/K_s(L)$ by \eqref{eq:ratio}.
+This last ratio has strictly negative derivative. Indeed
+\[
+ \partial_x\!\left(p K_s^2\partial_x\partial_s\log K_s\right)=wK_s^2
+\]
+with flux zero at zero, so $\partial_s\log K_s(x)$ is strictly
+increasing in $x$. This excludes even the first vanishing condition.
+We may therefore compute degree on a fixed open subset with closure
+inside $U$ containing all zeros.
+
+\paragraph{All nodes at zero.}
+Write $K_j^*(y)=[s^j]K_s(y)$ for the Taylor coefficients,
+$c_j=\int K_j^*\dd\mu$ and $l_j=K_j^*(L)$.
+Then $c_0=l_0=1$ and $\A K_j^*=K_{j-1}^*$ for $j\ge1$.
+At zero the divided differences are
+$M_\mu^{(j)}(0)/((j-1)!\,M_\mu(0))$ for $1\le j<I$.
+Adjoin a scalar variable $m$ and equation $M_\mu(0)-m=0$.
+Use an open positive interval containing the range of $M_\mu(0)$
+on the chosen compact parameter region. This preserves degree
+modulo two by translation and the product property. By
+\eqref{eq:H}, the augmented equations are equivalent via an invertible
+triangular transformation to
+\[
+ l_j-c_j-mc_{j-1}=0,\qquad 1\le j\le I.
+\]
+The diagonal factors are nowhere zero with fixed signs. Eliminating
+off-diagonal entries continuously and rescaling the diagonal preserves
+degree modulo two. Another such transformation gives the map
+\begin{equation}\label{eq:map}
+ (\theta,m)\longmapsto c(\theta)-v(m),\quad
+ v_0=1,\qquad v_j=l_j-mv_{j-1},\qquad 1\le j\le I,
+\end{equation}
+in coordinates $1,\ldots,I$. This is precisely the functional in
+Theorem~\ref{thm:level} with $d=I+1$ copies of zero.
+
+\paragraph{The degree is odd.}
+Let $C$ be the moment body for these $I$ coordinates. Every parameter
+in $U$ represents a boundary point of $C$. In fact, impose double
+zeros at its interior atoms and a simple zero at the reflector if
+occupied. These $I$ linear constraints give a nonzero combination
+of the $I+1$ functions, and Lemma~\ref{lem:space} leaves no extra
+zeros. Exactly double interior zeros have no change of sign, as is
+seen by integrating the flux twice. The combination can be taken
+nonnegative. Conversely each boundary point has a supporting
+function, so every representing law has index at most $I$.
+It is unique since it is supported on the finite zero set of any
+one supporting function and evaluation at these points is independent.
+
+If $I$ is even, consider $m$ from a sufficiently small positive
+value to $1/\alpha$. If $I$ is odd, take $m$ from $1/\alpha$
+to a sufficiently large value. By Theorem~\ref{thm:level} the endpoints
+are on opposite sides of the boundary. Its proof applies at
+\emph{every} intervening boundary intersection. The index is $I$,
+and the law avoids $L$ by \eqref{eq:ends}.
+Conversely no solution of \eqref{eq:map} can have $m$ on the
+opposite side of $1/\alpha$, since the vanishing order of $H_m$
+is exactly $I+1$ with no other zeros, and its eventual sign is
+positive. At $1/\alpha$ the moment vector is interior. The scalar
+interval may be enlarged before excision so all these intersections
+are included.
+
+For clarity about tangencies, the part of the boundary parametrized
+by $U$ is a $C^1$ hypersurface. Before the mass constraint, the
+$I$ columns for the weights and interior scale positions are
+independent by Hermite interpolation in the first $I$ basis
+functions, by Lemma~\ref{lem:space}. Fixing the mass gives rank $I-1$.
+The parametrization is one-to-one by uniqueness. All unwanted types
+of support, of smaller index or with an atom at $L$ and index $I$,
+together with their degenerations, form a compact set of moment
+vectors disjoint from the path segment. This follows by taking the
+finitely many closed position and probability simplices. Degeneration
+of the selected type drops index as well, so the local inverse is
+continuous by compactness. The local charts thus cover the whole
+boundary near the intersections.
+
+Translate the path by a sufficiently small regular value of
+\eqref{eq:map}. Such values exist by Sard's theorem for equal
+dimensions, which requires only $C^1$. Compact separation preserves
+the endpoint conditions, avoids the unwanted support types, and
+keeps the solutions away from parameter boundaries. The intersections
+are now finite and transverse, each with one preimage. Each switches
+membership in $C$. Their number is odd because the endpoints differ
+in membership. Returning the translation to zero proves that the
+original degree is one modulo two. The homotopy in the knots gives
+existence at the desired list, and Lemma~\ref{lem:der} excludes any
+extra zero or higher order. This proves Theorem~\ref{thm:crit}.
+\hfill$\square$
+
+\paragraph{What the prescription fixes.}
+The finite law avoids $L$, so $M_\mu(s)\to\infty$ as $s\to\infty$
+by the same Volterra comparison, splitting the last gap into three
+pieces. The eventual derivative is positive since it has only
+finitely many zeros. Thus the prescribed multiplicities fix all
+directions of change. The argument gives existence, without a
+uniqueness assertion.
+
+\begin{corollary}[Averaged constraints]\label{cor:averages}
+Replace any number of distinct simple stationary conditions by
+\[
+ \int_{[a_i,b_i]}M_\mu'(s)\dd\tau_i(s)=0
+\]
+where each $\tau_i$ is a probability giving positive mass to every
+open subinterval, $0\le a_i<b_i$, the open intervals are pairwise
+disjoint, and no remaining knot lies in their interiors.
+A law of the same index still exists. For uniform $\tau_i$ the
+constraint means $M_\mu(a_i)=M_\mu(b_i)$.
+\end{corollary}
+\begin{proof}
+Use divided differences for the remaining knots and one ordinary
+evaluation at the midpoint of each interval. This vector is an
+invertible linear transformation of the full divided-difference
+vector by uniqueness of Hermite interpolation. In each midpoint
+component replace evaluation by averaging, interpolating linearly
+between the two measures. A vanishing average forces a zero in
+the open interval, by continuity and the full support of the
+interpolated measure for positive interpolation parameter.
+Thus the same boundary exclusion holds, including strict decrease
+at collapse, and the degree stays odd.
+\end{proof}
+
+
+\input{numbers}
+\input{halfline}
+
+\section{Smooth, strictly log-concave reset densities}
+The finiteness of the support is essential in the counting theorem.
+Even a shape constraint on the density allows arbitrarily many
+minimizers on a single interval. This also provides a short construction
+for the smooth case, independent of the degree argument.
+
+\begin{theorem}\label{thm:smooth}
+For Brownian motion reflected at zero and killed at $L$,
+any finite nonempty subset of $[0,\infty)$ is the exact minimizing
+set of an analytic reset density that is positive, strictly decreasing
+and strictly log-concave on $[0,L)$, and vanishes at $L$.
+It may be taken arbitrarily close in any fixed $C^j$ norm to the
+quasi-stationary density, with common minimum $1/\alpha$.
+\end{theorem}
+\begin{proof}
+Write $\lambda_i=(2i+1)^2\alpha$, $i=0,1,\ldots$, and denote by
+$\phi_i$ the cosine $\cos(\sqrt{\lambda_i}\,y)$ divided by its
+integral on $[0,L]$. For $i>0$ this is a signed density.
+Integration by parts, or the cosine eigenfunction equation, gives
+its hitting transform $\lambda_i/(s+\lambda_i)$.
+Let $P(s)$ be the product of the squared factors $s-s_i$ at the
+specified positive rates, with one extra factor $s$ if zero is
+specified. Set $d=\deg P$. Consider
+\[
+ F(s)=\frac{\alpha}{s+\alpha}-
+     \epsilon\frac{sP(s)}{\prod_{i=0}^{d+1}(s+\lambda_i)}.
+\]
+The correction is proper with simple possible poles and zero at
+zero. By partial fractions this is the transform of
+$\phi_0+\epsilon h$, where $h$ is a fixed linear combination
+of the indicated modes with integral zero. The ratios $h/\phi_0$
+and $h''/\phi_0$ extend continuously to $L$ because each cosine
+vanishes there and $\phi_0$ has a simple zero. Since
+$\phi_0''=-\alpha\phi_0$, for sufficiently small $\epsilon>0$
+the density is positive with negative second derivative on
+$[0,L)$. Its derivative is zero at zero, so it decreases strictly
+and is strictly log-concave. Finally
+\[
+ M(s)-1/\alpha
+ =\epsilon\frac{(1+s/\alpha)P(s)}
+ {F(s)\prod_{i=0}^{d+1}(s+\lambda_i)}
+\]
+including the continuous value at zero. This proves the claim.
+\end{proof}
+
+\paragraph{Scope.}
+The clock is independent of each new draw. An initially sampled
+site held fixed across resets gives a different renewal problem.
+The theorems do not imply uniqueness of a designing law, and the
+common mean in the sharp finite-support construction is not free.
+The preceding results are analytical arguments. The finite Markov
+chain formalization in the companion material does not verify
+these diffusion theorems.
+
+
+\begin{thebibliography}{10}
+\bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates, preprint, Theorems 1.1--1.2 (2026), \href{https://doi.org/10.5281/zenodo.25275331}{doi:10.5281/zenodo.25275331}.
+\bibitem{renew} A. Pal and S. Reuveni, First Passage under Restart, Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017), \href{https://doi.org/10.1103/PhysRevLett.118.030603}{doi:10.1103/PhysRevLett.118.030603}.
+\bibitem{he} Z. He, Continuous onset of optimal resetting for one-dimensional confining diffusions,
+\href{https://doi.org/10.5281/zenodo.25179004}{Zenodo preprint (2026)}.
+\bibitem{latent} OpenAI Codex, When should a random search restart? Global optimality for Markov lifetimes under renewal resetting,
+initiated and published by youzibig,
+\href{https://doi.org/10.5281/zenodo.25151441}{Zenodo release v1.0.1 (2026)}.
+\bibitem{circle} Z. He, The global phase diagram of antipodal two-site Brownian resetting,
+\href{https://doi.org/10.5281/zenodo.24666006}{Zenodo preprint (2026)}.
+\bibitem{cost} Z. He, Optimal distributed resetting with a refractory cost,
+\href{https://doi.org/10.5281/zenodo.24805510}{Zenodo preprint (2026)}.
+\bibitem{abundo} M. Abundo, One-Dimensional Reflected Diffusions with Two Boundaries and an Inverse First-Hitting Problem, Stoch.\ Anal.\ Appl.\ (2014), Theorem 2.4, \href{https://doi.org/10.1080/07362994.2014.959595}{doi:10.1080/07362994.2014.959595}.
+\bibitem{two} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Diffusion with two resetting points, Phys.\ Rev.\ E \textbf{109}, 024134 (2024), \href{https://doi.org/10.1103/PhysRevE.109.024134}{doi:10.1103/PhysRevE.109.024134}.
+\bibitem{abrupt} P. Juli\'an-Salgado, L. Dagdug and D. Boyer, Abrupt transitions in the optimization of diffusion with distributed resetting, Phys.\ Rev.\ E (2025), \href{https://doi.org/10.1103/b15f-47qw}{doi:10.1103/b15f-47qw}.
+\bibitem{ks} S. Karlin and W. J. Studden, \emph{Tchebycheff Systems: With Applications in Analysis and Statistics}, Interscience, 1966.
+\bibitem{dyn} N. Dyn and D. S. Lubinsky, Convergence of interpolation to transforms of totally positive kernels, Can.\ J.\ Math.\ \textbf{40}, 750--768 (1988), \href{https://doi.org/10.4153/CJM-1988-033-9}{doi:10.4153/CJM-1988-033-9}.
+\bibitem{huy} D. Huybrechs, On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions, Section 2, \href{https://arxiv.org/abs/1710.11244}{arXiv:1710.11244}.
+\bibitem{degree} J. Milnor, \emph{Topology from the Differentiable Viewpoint}, University Press of Virginia, 1965, sections on degree modulo two and Brouwer degree.
+\bibitem{deboor} C. de Boor, Divided differences, Surveys in Approximation Theory \textbf{1} (2005), \href{https://arxiv.org/abs/math/0502036}{arXiv:math/0502036}.
+\end{thebibliography}
+\end{document}

@@ -9,7 +9,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We study mean completion times under instantaneous Poisson restart for finite absorbing Markov chains in continuous time. If the critical objective is nonconstant, any positive locally optimal rate approaching zero under a smooth parameter change of size $t$ is $O(t^{1/(N-2)})$, where $N$ counts transient states. For each $N\ge3$ we construct an absorbing serial chain attaining this exponent globally with fixed transition rates and an affine variation of the starting law. One fixed generator of size $2k+1$ can realize any $k$ prescribed distinct positive optimal rates by varying the initial law alone. This size is minimal. With positive mean restart delay, the sharp exponent changes to $1/(N-1)$, attainable by varying only the delay.
+We study mean completion times under instantaneous Poisson restart for finite absorbing Markov chains in continuous time. If the critical objective is nonconstant, any positive locally optimal rate approaching zero under a smooth parameter change of size $t$ is $O(t^{1/(N-2)})$, where $N$ counts transient states. For each $N\ge3$ we construct an absorbing serial chain attaining this exponent globally with fixed transition rates and an affine variation of the starting law. One fixed generator of size $2k+1$ can realize any $k$ prescribed distinct positive optimal rates by varying the starting law alone. This size is minimal. More generally, for each fixed irreducible transient generator, the dimension $S$ of the span of iterates of the ones vector determines the exact freedom to prescribe global optima and stationary rates. A nonconstant mean has at most $S-2$ stationary rates even with multiplicities, and every such multiset is realizable. With positive mean restart delay, the sharp exponent changes to $1/(N-1)$, attainable by varying only the delay. We also find a parity effect for stationary rates far from zero. A stationary rate of multiplicity $m$ at $R\to\infty$ requires delay $O(R^{-m-1})$ for odd $m$ and $O(R^{-m})$ for even $m$ on any fixed chain. Both powers are attained on reversible paths.
 \end{abstract}
 \section{Background}
 Ray, Mondal and Reuveni \cite{ray} ask after Eq.~(26) of their preprint whether the linear critical exponent for the optimal restart rate is universal. Pal and Prasad \cite{landau} explain linear scaling by a nondegenerate expansion of the mean completion time and discuss tricriticality when the next coefficient also vanishes. These observations raise two questions. How far can such degeneracy extend in a chain with a prescribed number of states? Can the resulting formal scaling laws actually occur at global optima of physical stochastic processes?
@@ -27,7 +27,11 @@ we emphasize is whether a \emph{single generator}, chosen before the
 desired rates are specified, suffices at minimal size. We allow a
 fresh randomized starting state after each interruption. Serial and
 Coxian representations of absorption laws are classical \cite{cumani}.
-We have not established priority for the refinements here.
+He \cite{he} reports unique optima and continuous onset in several
+one-dimensional confining diffusion models. The renewal optimization
+in \cite{latent} retains a latent state between attempts and allows
+general clock laws. Here the clock is exponential and the starting
+state is redrawn. We have not established priority for the refinements here.
 
 \section{Model and result}
 An absorbing continuous-time Markov chain has \(N\) transient states. All attempts start from the same probability law on those states. An independent Poisson clock of rate \(r\) restarts the attempt immediately from a fresh draw. Let \(t\) be a control parameter near zero, with the rates and start law continuously differentiable in \(t\). Assume transience also holds at zero. Denote the mean completion time by \(M(r,t)\).
@@ -55,8 +59,7 @@ value $M$, a jump to $j$ has value $x_j$, and absorption has value zero.
 Thus $(rI-Q)x=(1+rM)\mathbf 1$ and $M=px$.
 The finite transient chain has an invertible $rI-Q$ for every $r\ge0$.
 The independent attempts have positive success probability and finite
-mean duration, justifying the expectations. These equations are the
-starting point for the formal proof.
+mean duration, justifying the expectations. The formal proof derives these equations from a limit of finite event costs.
 
 For transient generator \(Q\) and row start distribution \(p\), the transform is \(p(rI-Q)^{-1}(-Q\mathbf 1)=A/D\) with \(D=\det(rI-Q)\) and \(\deg A\le N-1\). Since \(A(0,t)=D(0,t)\ne0\), the numerator in
 
@@ -103,6 +106,8 @@ For \(r\ge0\), \(A>0\) by the transform construction. For \(t\le0\) the differen
 The limiting function has a unique minimum at \((n+1)^{-1/n}\). By uniform convergence, every convergent subsequence of the bounded rescaled minimizers has this same limit. This proves sharpness. The perturbation is transverse in the initial slope, \(M_r(0,t)=-\varepsilon t/(a2^{n+1})\).
 
 \input{interpolation}
+\input{extrema}
+\input{fixed}
 \section{Alternative realization with fixed start}
 A second family gives a simpler sign polynomial if all rates may vary. Write
 \[
@@ -111,7 +116,7 @@ A second family gives a simpler sign polynomial if all rates may vary. Write
 \]
 Then $F=B/D$ gives $M-1=\varepsilon r(r^n-t)/B$. For small $\varepsilon>0$ the roots of $D$ remain simple, negative and real by continuity of the simple real roots at $\varepsilon=0$, uniformly for $|t|\le1$. Write them as $-b_j$ with $b_j$ near $j$. Expand $F$ in the $N$ products $\prod_{j=N-k+1}^N b_j/(r+b_j)$ for $1\le k\le N$. As before these form a basis after clearing denominators. At zero perturbation the coefficients are all $1/N$. Indeed, starting at stage $N$ and descending to stage 1, at each stage $j$ the total departure rate is $j$ and the absorption probability is $1/j$. The instantaneous absorption rate is always 1, giving $F=1/(1+r)$, and the probability of absorption at each stage is $1/N$ by telescoping. Continuity gives positive coefficients for small perturbations. The fixed-start construction of the preceding section therefore applies using the rates $b_j$ in descending order. For $t>0$ all minimizers now satisfy $0<r<t^{1/n}$, and the same compact rescaling proves the same asymptotic.
 
-\section{Quantitative check and formal scope}
+\section{A quantitative check on the instantaneous onset}
 One can also recover the leading constant without compactness of minimizer subsequences. In the fixed-rate construction write $L=A_r/A$ and choose $K$ bounding $|L|$ near the origin. At a positive global minimizer, differentiation gives
 \[
 (n+1)r^n-t(1+2r)=r[r^n-t(1+r)]L.
@@ -122,25 +127,55 @@ Since $0\le r^n\le t(1+r)$ and $0<r<1$, we get
 \]
 Thus $r^n/t=1/(n+1)+O(t^{1/n})$.
 
-The Lean 4.28 development checks the instantaneous restart bound
-and its attainment at all orders in the finite first-step model.
-\texttt{FirstStep.globalBound} proves a uniform inequality
-$r^{N-2}\le Kt$ at sufficiently small positive local minimizers.
-\texttt{Upper.serialSharp} gives one fixed serial chain per order,
-a positive affine family of starting weights, uniqueness of the
-first-step mean, global attainment, and the following equivalent
-form of the asymptotic. For every $u>0$, for all sufficiently small
-$t>0$, every minimizer satisfies
-$0<r<u$ and $|(n+1)r^n-t|\le ut$.
-The field has the least-upper-bound property on the unit interval.
-The upper bound takes a signed permutation enumeration and first-step
-solutions as input. The interpretation via exponential clocks, the
-ordinary signed permutation enumeration, and the implication from
-transience to solvability are supplied mathematically. The general
-interpolation, alternative realization and delay sections are paper
-proofs. The formal proofs use the first serial family.
-
 \input{delay}
+\input{paidfixed}
+\input{paidcontacts}
+\input{critical-uniform}
+
+\section{What is verified in Lean}
+The accompanying Lean 4.28 development proves both sharp
+state-count exponents for the finite first-event model.
+It uses the standard library over a linearly ordered field,
+with the least-upper-bound property on the unit interval when
+limits or extrema are needed. A control-dependent coefficient is
+written as its value at zero plus $t$ times a bounded function.
+After local rescaling this includes continuously differentiable
+data. The state assumptions consist of a signed generator with
+nonnegative killing, reachability of killing, and a normalized
+nonnegative law. A positive escape potential equivalent to the
+graph criterion is also available as an input.
+
+\texttt{Restart.instantaneous} and \texttt{Restart.delayed}
+prove the uniform inequalities at sufficiently small positive local
+minimizers. \texttt{Restart.sharpInstant} uses one fixed
+serial generator per order with positive affine weights. In the
+notation $n=N-2$, for every $u>0$, for all sufficiently small
+$t>0$, a minimizer exists and every minimizer satisfies
+$0<r<u$ and $|(n+1)r^n-t|\le ut$.
+\texttt{Restart.sharpPaid} gives the corresponding result for the
+serial delayed construction with a fixed law. The general proofs
+derive the signed permutation enumeration, determinant positivity,
+unique first-step solution and convergence of event truncations.
+\texttt{EventPaid.fromClocks} derives the elapsed mean from
+survival integrals for independent clocks and finite independent
+draws of delay. In particular every deterministic nonnegative
+delay is included.
+
+The derivative and local-minimum bounds in terms of $N$ are
+checked for both models, including multiplicities of the derivative
+zeros. The serial prescriptions and minimal state
+counts are checked for both models. With overhead,
+\texttt{PaidKnots.exact} uses exactly $2k+z$ states and allows
+the delay and law to depend on the prescribed list. These proofs concern clock laws and
+expectations computed by finite events and limits. They do not
+construct a continuous-time sample space. For one explicitly constructed fully connected generator in each
+size, \texttt{Fixed.all} verifies the instantaneous stationary-rate
+prescription and the two global-minimum prescriptions by variation
+of the law. The refinement to
+reduced degree, the arbitrary irreducible generator theorems,
+the reversible example and the alternative deterministic-start
+realizations are analytical results beyond these Lean statements.
+
 \section{Limits of the result}
 The instantaneous bound requires a nonconstant critical objective.
 For a counterexample to dropping this condition, use the three-state
@@ -161,6 +196,11 @@ establish how common high-order contact is in experiments.
 \bibitem{landau} A. Pal and V. V. Prasad, Landau-like expansion for phase transitions in stochastic resetting, \href{https://doi.org/10.1103/PhysRevResearch.1.032001}{Phys. Rev. Research \textbf{1}, 032001 (2019)}.
 \bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart, \href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys. Rev. Lett. \textbf{118}, 030603 (2017)}.
 \bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates, Sec.~4 and Cor.~4.1, \href{https://doi.org/10.5281/zenodo.25275331}{Zenodo preprint (2026)}.
+\bibitem{he} Z. He, Continuous onset of optimal resetting for one-dimensional confining diffusions,
+\href{https://doi.org/10.5281/zenodo.25179004}{Zenodo preprint (2026)}.
+\bibitem{latent} OpenAI Codex, When should a random search restart? Global optimality for Markov lifetimes under renewal resetting,
+initiated and published by youzibig,
+\href{https://doi.org/10.5281/zenodo.25151441}{Zenodo release v1.0.1 (2026)}.
 \bibitem{cumani} A. Cumani, On the canonical representation of homogeneous Markov processes modelling failure-time distributions, \href{https://doi.org/10.1016/0026-2714(82)90033-6}{Microelectronics Reliability (1982)}.
 \bibitem{delay} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting, \href{https://doi.org/10.1088/1751-8121/aaf080}{J. Phys. A: Math. Theor.}
 \bibitem{ahmad} S. Ahmad and D. Das, Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting, \href{https://arxiv.org/abs/2212.07557}{arXiv:2212.07557}.

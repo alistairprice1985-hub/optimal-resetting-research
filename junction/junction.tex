@@ -1,0 +1,471 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.93in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Rea}{\operatorname{Re}}
+\title{How many optimal resetting rates can a Y-shaped diffusion have?}
+\author{AI utilising a research process developed by Alistair David Bates Price}
+\date{Research draft for independent scrutiny. Priority unconfirmed.}
+\begin{document}
+\maketitle
+\begin{abstract}
+Poisson resetting to a fixed point on a Y-shaped metric tree can
+produce arbitrarily many competing minima of the mean hitting time.
+We quantify the cost. Let $K$ bound the ratio of maximum to minimum
+speed density. Fix both reflecting lengths in units of the
+start-to-target distance and call the shorter one $L$. The maximum
+number of distinct global minimizers, allowing the junction position
+and density to vary, has order
+\[
+ 1+K^{1/4}\sqrt{\log(1+\min\{K,L\})}.
+\]
+The same order holds for local minima and, up to the additive
+one, for stationary rates counted with multiplicities. The upper bound uses two
+weighted counts of zeros of a transfer function and a spectral
+estimate on the reflecting segments. For the converse, an inverse
+problem for the two segment admittances realizes exact prescribed
+minima in a narrow rate interval with smooth densities. At constant
+speed the maximum number of local minima, including zero, is two.
+We also obtain a sharp uniqueness threshold. If $KL^2\le 2/9$
+there is exactly one local minimum. For any larger value of the
+product, two global minima can coexist at sufficiently high
+contrast. The first correction is
+$0.28069\ldots K^{-1/8}$ for two positive optima and
+$0.30162\ldots K^{-1/8}$ for coexistence with zero.
+Requiring a fixed relative rise in the mean between
+successive global minima changes the order at fixed lengths to
+$1+\log K$. For any pair of global minima we can retain the
+minimum time and at least their separation and barrier height
+using only one high-density interval per reflecting segment.
+\end{abstract}
+
+\section{Question and model}
+Cao and Xiao \cite{cao} obtain arbitrarily many coexisting optimal
+restart rates on trees having only one junction. Their closing discussion asks how the number
+of wells depends on speed contrast and available arm lengths.
+We give matching bounds up to absolute constants for every pair
+of reflecting lengths, including pairs which vary with contrast.
+The shorter length alone enters the order of growth. The jump from one to two
+reflecting segments is essential. With a single reflecting
+segment, even a highly inhomogeneous diffusion on an interval
+has at most one optimal rate in this model \cite{cao,he}.
+
+The generator on each edge is $w^{-1}d^2/dx^2$, with continuous
+values and ordinary Kirchhoff matching at the junction, no holding,
+and positive bounded piecewise continuous $w$ bounded away from zero.
+At density jumps the function and its first derivative match.
+Equivalently take Kirchhoff Brownian motion of generator $d^2/dx^2$
+and change its clock by the additive functional
+$\int_0^t w(X_s)\dd s$ up to absorption.
+The target is an absorbing leaf. The other two leaves reflect.
+Start and reset at the same point on a reflecting arm.
+Every reset is instantaneous. By rescaling space and time we take
+the start-to-target distance to be one and $1\le w\le K$.
+The path from start to target consists of a segment of length $b$
+to the junction and a segment of length $c=1-b$ to the target.
+The reflecting segment behind the start has length $\ell_1$,
+the remaining arm length $\ell_2$. We take $b\ge0$ and $c>0$.
+The argument allows $\ell_1=0$ by omission of that segment.
+If $b=0$, put $S_b/b=1$ by continuity in the expressions below.
+Write $T$ for the hitting time without restart, $F(r)=\E e^{-rT}$,
+and $M(r)$ for the mean with rate $r$. Renewal \cite{renew} gives
+$M(r)=(1/F(r)-1)/r$, continued at zero by $\E T$.
+
+Only ratios of lengths have intrinsic meaning for this question.
+A common spatial rescaling changes the time scale but preserves
+the count. A local minimum at rate zero is understood one-sidedly.
+
+\begin{theorem}\label{thm:main}
+Let $K\ge1$. Fix finite lengths $\ell_1,\ell_2>0$ and put
+\[
+ L=\min(\ell_1,\ell_2),\qquad
+ \Phi(K,L)=1+K^{1/4}\sqrt{\log(1+\min\{K,L\})}.
+\]
+For all trees in this model with these lengths, $M'$ has at
+most $C_*\Phi(K,L)$ positive zeros counted with multiplicity.
+The maximum number of distinct global minima on $[0,\infty)$
+lies between $c_*\Phi(K,L)$ and $C_*\Phi(K,L)$, and likewise
+for local minima. All constants are absolute. Whenever $\Phi(K,L)$
+exceeds an absolute threshold one can realize at least
+$c_*\Phi(K,L)$ distinct, nondegenerate positive global minima with
+$b=\min(L,1)/2$ and smooth densities identically one along the
+path to the target.
+\end{theorem}
+
+The same bounds hold when each length is specified only by a cap,
+by monotonicity of $\Phi$ and by taking the two caps as lengths in
+the construction. A positive minimum is stationary, and zero
+contributes at most one minimum. Thus the upper bound on stationary
+rates controls both sorts of minima. For $L\le1$ the answer is of
+order $1+K^{1/4}\sqrt L$. If $KL^2\le 2/9$, the number of minima
+is exactly one by Theorem~\ref{thm:short}. The constant $2/9$
+is optimal, with the sharp version for each interior junction
+position given by Theorem~\ref{thm:threshold}.
+Theorem~\ref{thm:first} gives the sharp first finite-contrast
+correction, which depends on whether zero is one of the optima.
+At fixed positive lengths it is of order
+$K^{1/4}$, while unrestricted lengths permit order
+$K^{1/4}\sqrt{1+\log K}$. The lower bound
+in Theorem~\ref{thm:invsquare} allows arbitrary distinct nodes
+in a specified narrow interval. The construction does not
+prescribe arbitrarily distant rates at that same cost.
+If each reflecting segment is individually homogeneous then at
+most two local minima are possible, even with an inhomogeneous
+path. Theorems~\ref{thm:homogeneous} and \ref{thm:constant}
+prove the bound and show that two equal global minima can occur
+already at $K=1$.
+
+The upper bound has two parts. A high-rate estimate limits how
+many stationary rates can be far from zero. To control the rest,
+we count low spectral poles when there is a gap, and detect slow
+decay of the survival probability otherwise. To remove the longer
+length from the estimate, we build rational test functions using
+permanents. They turn all spectral poles from that segment into
+residues of a common sign. For the lower bound,
+a shifted optical coordinate produces a long response interval
+at the required contrast. A local inverse for the reflection
+amplitudes then corrects the path terms, with finite reflecting
+boundaries kept under control throughout.
+
+\input{related}
+
+\section{Transfer functions and the two reflecting segments}
+Write the transfer matrix for $u''=rwu$ on a segment of length $a$,
+oriented toward the target, as
+\[
+ \begin{pmatrix}C_a&S_a\\ E_a&D_a\end{pmatrix},\qquad
+ \binom{u(a)}{u'(a)}=
+ \begin{pmatrix}C_a&S_a\\ E_a&D_a\end{pmatrix}
+ \binom{u(0)}{u'(0)}.
+\]
+Subscripts $b,c$ refer to the actual path segments and $C,S,E,D$
+to their concatenation. The determinant is one by the Wronskian.
+All entries are entire in $r$ with nonnegative Taylor coefficients,
+bounded coefficientwise between those for unit speed and for speed
+$K$. This follows by iterating
+$u(x)=u(0)+xu'(0)+r\int_0^x(x-t)w(t)u(t)\dd t$.
+In particular the upper entries for constant $K$ are
+$\cosh(a\sqrt{Kr})$ and $\sinh(a\sqrt{Kr})/\sqrt{Kr}$.
+
+On a reflecting segment of length $\ell$ oriented away from the path,
+solve $f''=rwf$ with $f(0)=1$ and $f'(\ell)=0$. For $r\ge0$ write
+\[
+ h=-f'(0),\qquad
+ \rho=h/r=\int_0^\ell wf,\qquad D_\rho=-\rho'.
+\]
+We use $\rho_i$ and $D_i^*=-\rho_i'$ for the two segments and set
+them to zero if a segment is absent. The solution satisfies $0<f\le1$.
+Let $B$ be the integral operator with kernel $\min(x,y)$ on
+$L^2(w\dd x)$. It is positive and compact, and $f=(1+rB)^{-1}1$.
+Consequently $\rho$ is a positive mixture of $(1+r\lambda)^{-1}$
+for $\lambda\ge0$. We use
+\begin{align}
+ h'&\ge0,\qquad \rho\,\rho''\ge2(D_\rho)^2,\qquad
+ D_\rho=\langle f,Bf\rangle
+ =\int_0^\ell\left(\int_t^\ell wf\right)^2\dd t
+ \ \ge\ \frac{\rho^3}{3K}. \label{eq:tail}
+\end{align}
+The second inequality is Cauchy--Schwarz for the mixture.
+The inner integral is at least $(\rho-Kt)_+$, giving the last
+bound. Also $h$ is the minimum of
+$\int_0^\ell (u'^2+rw u^2)\dd x$ over $u(0)=1$.
+Comparison with constant speed $K$ gives $\rho(r)\le\sqrt{K/r}$
+for $r>0$.
+
+Normalize the hitting transform in space to be one at the start.
+The derivative toward the junction starts at $h_1$ and increases
+at the junction by $h_2$ times the value there. Thus
+\begin{equation}\label{eq:transfer}
+ M=P+S\rho_1+V\rho_2+r W\rho_1\rho_2,\qquad
+ P=(C-1)/r,\quad V=C_b S_c,\quad W=S_b S_c .
+\end{equation}
+This uses the ordinary backward equation and reflection. In
+particular $M$ is positive and real analytic on $[0,\infty)$.
+
+\section{The large-rate scale}
+Use $W_0=(S_b/b)(S_c/c)$, which equals one at zero.
+There is a unique $R>0$ satisfying
+\begin{equation}\label{eq:scale}
+ R W_0'(R)/W_0(R)=3/2 .
+\end{equation}
+Indeed the logarithmic derivative multiplied by $r$ is the mean
+index for Taylor terms weighted by $r^n$. Its derivative in
+$\log r$ is their strictly positive variance. The mean tends to
+infinity because the series has infinitely many positive terms.
+Moreover
+\begin{equation}\label{eq:R}
+ 1/K\ \le R\le C_{\rm loc}
+\end{equation}
+for an absolute constant $C_{\rm loc}$. For the lower bound, on each segment
+at $r=1/K$ the numerator $r(S_a/a)'$ is at most
+$\sum_{n\ge1}n/(2n+1)!<1/2$ and the denominator is at least one.
+For the upper bound, split a segment of length at least $1/2$
+into four equal subsegments. As shown just below, the logarithmic
+derivative of its $S$ dominates the sum of those on the subsegments.
+On each, $r S_a'/S_a\ge 1-a/S_a\ge1-(1+ra^2/6)^{-1}$.
+Thus $C_{\rm loc}=384$ suffices.
+
+\paragraph{Monotone ratios.}
+For a path segment, $C_a/S_a$ and $D_a/S_a$ are the minimum
+Dirichlet energies with opposite endpoint values zero and one,
+in the two orders. Here energy includes the term $rw u^2$.
+They are increasing, and increasing the argument by a factor
+$q\ge1$ increases either by at most a factor $q$.
+The ratio $E_a/S_a=(C_a/S_a)(D_a/S_a)-1/S_a^2$ is also increasing.
+For two concatenated segments the identities
+\[
+ \frac{S}{S_b S_c}=\frac{C_c}{S_c}+\frac{D_b}{S_b},
+ \qquad
+ \frac{C}{S_b S_c}=\frac{C_b}{S_b}\frac{C_c}{S_c}+\frac{E_b}{S_b}
+\]
+show that $S/W_0$, $C/W_0$ and $V/W_0$ are increasing.
+The assertion for concatenation applies to every subdivision.
+For $b=0$ the single-segment ratios give the same conclusions.
+Since $r\rho_i$ is increasing, \eqref{eq:transfer} now gives
+\begin{equation}\label{eq:anchor}
+ r M'(r)\ \ge\ M(r)/2,\qquad r\ge R.
+\end{equation}
+For the term $P$ use $rC'/(C-1)\ge rC'/C$, and for
+$rW\rho_1\rho_2$ use the two factors $r\rho_i$ and one division by $r$.
+
+\paragraph{Uniform growth near the scale.}
+For each fixed $q\ge1$,
+\begin{equation}\label{eq:growth}
+ W_0(qR)\le e^{3(q-1)/2} W_0(R).
+\end{equation}
+In fact $\log S_a$ is concave on the positive axis. The zeros of
+$S_a$ are negative real numbers, by integrating the Dirichlet
+eigenvalue equation against the conjugate solution. The Volterra
+bound gives entire order at most $1/2$, so Hadamard factorization of genus zero gives the concavity directly. Equivalently one can
+differentiate the Dirichlet resolvent trace.
+Apply the tangent inequality at $R$ to $\log W_0$.
+
+The same fixed-factor bound, up to constants depending only on $q$,
+holds separately for $S_b,S_c$ by monotonicity and
+\eqref{eq:growth}, and for $C_a,D_a$ on these two segments
+by the energy comparison above. It holds for $S,V,W$ by products
+and addition. To control $P$, first write
+$E_b(r)=r\int_0^b w(x)C_{[0,x]}(r)\dd x$.
+Every subsegment of either path piece has $S(qR)/S(R)$ bounded by
+the same constant, by the concatenation inequality and log concavity.
+Hence $C_{[0,x]}(qR)/C_{[0,x]}(R)$ is bounded by energy comparison.
+Integrating proves the required fixed-factor bound for $E_b$.
+Use $C=C_c C_b+S_c E_b$. Here $C(R)\ge W_0(R)$ since
+$C/W_0$ is increasing from one. By log concavity,
+$\log W_0(R)\ge3/2$. Thus $C(R)-1$ is comparable to $C(R)$,
+which proves the bound for $P$.
+
+\section{Controlling the low rates}
+We first show that the coexistence of many small stationary rates
+prevents a long reflecting arm, even when that arm is attached
+very close to the target. Throughout this section upper case numerical
+constants without geometric subscripts are absolute.
+
+\begin{lemma}\label{lem:low}
+At a stationary rate $0<r\le1/K$ one has $M(r)\le A K$ for an
+absolute constant $A$. If also $M''(r)\le0$, then $c\ge a_0 K^{-3}$
+for an absolute $a_0>0$.
+\end{lemma}
+\begin{proof}
+In this range, the constant-speed majorants give
+\[
+ 1\le S\le2,\quad c\le V\le4c,\quad 0\le W\le4c,\quad
+ P\le K,\quad P'\le K^2,\quad S'\le K,\quad
+ V', W'\le4cK.
+\]
+Indeed the differentiated series for each $C_a$ and $S_a/a$
+are bounded by $K\sum n/(2n)!<K$. All these derivatives are
+nonnegative. At a stationary point, differentiation of
+\eqref{eq:transfer} and \eqref{eq:tail} give, with
+$u=\max(\rho_1,c^{1/3}\rho_2)$,
+\[
+ \frac{u^3}{3K}\le D_1^*+c D_2^*
+ \le K^2+5Ku+8u^2.
+\]
+Thus $u<30K$ and $D_1^*<8000K^2$. Return to \eqref{eq:transfer}
+to get $M(r)\le4000K$, so we may take $A=4000$.
+
+Put $\lambda=S'/S$, $M_0=P+S\rho_1$ and $U=V+rW\rho_1$.
+The interval part $M_0$ satisfies
+\begin{align*}
+ M_0''+2\lambda M_0'
+  &=P''+2\lambda P'+S''\rho_1
+      +2S(\rho_1''/2+2\lambda\rho_1'+\lambda^2\rho_1)
+    \ \ge\ P''\ge 1/360 .
+\end{align*}
+The bracket is nonnegative by \eqref{eq:tail} or by completing
+a square under the spectral mixture. The last inequality uses the
+unit-speed term of order $r^3$ in $C$. In fact this argument gives
+strict increase of $S^2 M_0'$ at all nonnegative rates, an alternative
+interval calculation related to \cite{cao}.
+
+At the stationary point, $c\le U\le124c$, $0\le U'/U\le250K$
+and $U''/U\ge-64000K^2$. For these inequalities use $h_1=r\rho_1$,
+$0\le h_1'\le\rho_1$, $h_1''\ge-2D_1^*$ and $W\le4c$.
+For $\rho_2>0$ let $v=D_2^*/\rho_2$. Then
+\[
+ \frac{(U\rho_2)''+2\lambda(U\rho_2)'}{U\rho_2}
+ \ge 2v^2-502K v-64000K^2 .
+\]
+The quadratic is positive when $v\ge 530K$, and is bounded
+below by $-10^5 K^2$ everywhere. If $M''\le0$, the left hand
+side must be negative. Hence $\rho_2^2/(3K)\le v<530K$ and
+$\rho_2<40K$. The negative contribution must have magnitude
+at least $1/360$. Since $U\le124c$, this proves the claimed
+bound, for example with $a_0=10^{-12}$. The case of no second
+arm cannot have $M''\le0$.
+\end{proof}
+
+\begin{lemma}[A spectral gap or few zeros]\label{lem:long}
+There is an absolute $\eta>0$ such that if either reflecting
+segment has first Dirichlet--Neumann eigenvalue at most $\eta/K$,
+there are at most $O(\log(2K))$ zeros of $M'$ in $(0,\eta/K]$,
+counted with multiplicity. Dirichlet conditions are at the attachment
+and an absent segment has eigenvalue $+\infty$.
+\end{lemma}
+\begin{proof}
+Take $\eta=1/(8A)$, $B_0=\pi\sqrt{8A}$ and $L_*=B_0\sqrt K$.
+Let $q(t)=\Pr(T>t)$ and
+\[
+ g(r)=\frac{1-F(r)}{r}=\int_0^\infty e^{-rt}q(t)\dd t,\qquad
+ g_j(r)=(-1)^j g^{(j)}(r)/j!\quad (j\ge0).
+\]
+Each $g_j$ is nonnegative and decreasing. As $M=g/(1-rg)$,
+its derivative has the zeros and orders of $J=-g'-g^2$.
+Suppose we select $n\ge2$ zeros in the indicated range.
+There must be a stationary point with $M''\le0$ there:
+a repeated zero suffices, and successive simple crossings cannot
+both be upwards. Hence $c\ge a_0 K^{-3}$.
+By retaining repeated roots and taking one Rolle zero per gap,
+choose a nondecreasing list $x_0,\ldots,x_{n-1}$ with
+$J^{(j)}(x_j)=0$. Take the leftmost member of each successive
+Rolle list. Then $g(x_0)\le M(x_0)\le AK$, and
+\[
+ g_{j+1}(x_j)=\frac{1}{j+1}\sum_{i=0}^j g_i(x_j)g_{j-i}(x_j)
+              \le (AK)^{j+2}.
+\]
+The inequality follows inductively by monotonicity in $r$. In
+particular $g_n(\eta/K)\le (AK)^{n+1}$.
+
+Consider a segment with eigenvalue at most $\eta/K$.
+If its length is at most $L_*$, keep the whole segment with
+Dirichlet condition at the attachment and reflection at the far end.
+Otherwise restrict to $[0,L_*]$ and kill at both ends.
+In this second case the first eigenvalue is at most
+$\pi^2/L_*^2=\eta/K$ by the Rayleigh quotient of $\sin(\pi x/L_*)$
+and $w\ge1$. In either case choose a point where the positive
+principal eigenfunction takes its maximum, normalized to one.
+The probability of reaching this point before the target is at
+least $c/(1+L_*)$, by linear harmonic interpolation along the
+intervening path. The remaining reflecting branches are constant
+for that interpolation. From this point the probability of surviving
+within the chosen segment for a further time $t$ is at least
+$\exp(-\eta t/K)$, by testing the killed semigroup on the normalized
+eigenfunction. By the strong Markov property
+\[
+ q(t)\ge\frac{c}{1+L_*}\exp(-\eta t/K).
+\]
+Thus
+\[
+ (AK)^{n+1}\ge g_n(\eta/K)
+ \ge \frac{a_0 K^{-3}}{1+L_*}
+      \left(\eta/K+\pi^2/L_*^2\right)^{-(n+1)}
+ = \frac{a_0 K^{-3}}{1+L_*}(4AK)^{n+1}.
+\]
+This proves the assertion.
+\end{proof}
+
+\section{Complex zero count}
+Use $Z=\sqrt R$ and the holomorphic function
+\[
+ H(z)=R M'(z^2)/M(R),\qquad \Rea z>0 .
+\]
+There are no poles by the positive mixture representation of
+$\rho_i$ and \eqref{eq:transfer}. Equation~\eqref{eq:anchor}
+gives $H(Z)\ge1/2$.
+
+\begin{lemma}\label{lem:disk}
+For $|z|\le2Z$, $x=\Rea z>0$,
+\[
+ |H(z)|\le C_1(1+Z/x)^{C_2}
+\]
+with absolute constants. For $0<\delta\le Z/2$, the number of positive zeros of $H$
+on $[\delta,Z]$ is $O(Z/\delta)$ with multiplicities.
+\end{lemma}
+\begin{proof}
+For $|z|\le 5Z/2$, $x>0$, the estimate
+$|1+\lambda z^2|\ge (x/|z|)(1+\lambda |z|^2)$ follows by
+squaring. Comparison with the same mixture at $z=Z$ gives
+\[
+ |\rho_i(z^2)|\le\frac{|z|}{x}
+        \max(1,Z^2/|z|^2)\rho_i(R).
+\]
+Here $|z^2|\le9R$ since $Z^2=R$.
+Use \eqref{eq:transfer}, nonnegative Taylor coefficients and the
+fixed-factor growth with $q=9$. Each term of the right side
+in absolute value is bounded by its value at $R$ times an absolute
+polynomial in $1+Z/x$. This bounds $|M(z^2)|/M(R)$
+on the larger region. Cauchy's estimate on the circle of radius
+$x/4$ around each $z$ with $|z|\le2Z$ gives the derivative in $z$.
+Multiplication by $R/(2z)$ proves the asserted estimate.
+
+On every circle $z=Z+t e^{i\theta}$ with $0<t<Z$, the mean
+of $\log^+|H|$ is bounded by an absolute constant. Indeed
+$x/Z\ge1+\cos\theta$ when $\cos\theta\le0$ and $x/Z\ge1$
+otherwise, and the logarithmic singularity at $\pi$ is integrable.
+Take $t=Z-\delta/2$. Jensen's formula and the center bound show
+that the sum of logarithmic weights of zeros in this disk is
+bounded by an absolute constant. Each zero in $[\delta,Z]$
+contributes at least
+$\log[(Z-\delta/2)/(Z-\delta)]\ge\delta/(2Z)$.
+\end{proof}
+
+\input{gap}
+\input{length}
+\input{optical}
+\input{variable}
+\input{../extensions/asymmetric}
+\input{short}
+\input{threshold}
+\input{correction}
+\input{bands}
+\input{robust}
+\input{homogeneous}
+\input{constant}
+
+\paragraph{Verification and scope.}
+The Lean development verifies the split-dependent cutoff of
+Theorem~\ref{thm:short} for bounded speeds with one-sided
+limits, including jumps. It proves existence and uniqueness of
+the spatial mean, identifies it with the survival integral for
+every law satisfying the stopped generator identity, and proves
+sharpness with a tie between zero and a positive rate for either
+choice of the shorter arm. The speed of the start-to-target path
+is one in the sharpness construction and the longer arm has length
+one. The probability law itself is an input. Separate modules
+verify a path-dependent criterion and parts of the quantitative
+count and the finite-contrast argument. The general growth
+theorem, inverse construction and first correction still rely
+on analytical arguments outside the formal development.
+The constant-speed example, near-threshold certificate
+and residue cancellations have separate rational checks.
+Theorem~\ref{thm:main} imposes no condition on the separation
+or a minimum barrier height. Its constructed rates can be very close,
+and no uniform bound is placed on derivatives of the density.
+
+\begin{thebibliography}{99}
+\bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily
+Many Optimal Resetting Rates, preprint, Theorems 1.1 and 1.2 and
+final discussion (2026), \href{https://doi.org/10.5281/zenodo.25275331}{doi:10.5281/zenodo.25275331}.
+\bibitem{renew} A. Pal and S. Reuveni, First Passage under Restart,
+Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017),
+\href{https://doi.org/10.1103/PhysRevLett.118.030603}{doi:10.1103/PhysRevLett.118.030603}.
+\input{references}
+\end{thebibliography}
+\end{document}

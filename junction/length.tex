@@ -1,0 +1,213 @@
+\section{A bound uniform in the available lengths}\label{sec:length}
+
+It remains to allow small eigenvalues. We use a second estimate
+on the stationary rates, this time weighting small rates more
+heavily. The first reflecting segment lies behind the starting
+point, while the second is reached through the junction. The
+distinction matters when $c$ is small.
+
+\paragraph{Units for this section.}
+Use time in units of $K$. Write $t=Kr$, $\zeta=\sqrt t$,
+$T_*=KR$, $Z_*=\sqrt{T_*}\ge1$, and
+\[
+ m(t)=M(t/K)/K,\qquad p_i(t)=\rho_i(t/K)/K .
+\]
+Use $P,S,V,W,C$ for the path functions recomputed with $v=w/K$
+in place of $w$, so $P=(C-1)/t$. Thus
+\begin{equation}\label{eq:rescale}
+ m=m_0+c U p_2,\qquad
+ m_0=P+S p_1,\qquad U=V/c+t(W/c)p_1 .
+\end{equation}
+Derivatives in this section are with respect to $t$.
+Let $\mu_i$ be the first Dirichlet--Neumann eigenvalue of
+the corresponding reflecting segment in these units. Put
+\[
+ L=\max(\ell_1,\ell_2),\qquad D=1+\log(1+\min(L,\sqrt K)),
+ \qquad \eta=1/(8A).
+\]
+Below $s$ denotes one of two fixed positive absolute constants
+with $s\le\eta$. Constants in estimates may depend on these
+choices, made independently of $K$ and the geometry.
+
+\begin{lemma}\label{lem:pathscale}
+For $|t|\le4T_*$, each of $P,S,V/c,W/c$, together with its first
+two derivatives, satisfies
+\[
+ |f^{(j)}(t)|\le C_1(1+|t|)^{C_2} f^{(j)}(s)
+ \qquad (0\le j\le2).
+\]
+The rightmost factors $f^{(j)}(s)$ are bounded by absolute constants.
+\end{lemma}
+\begin{proof}
+For the full path entries $f=C,S$ the zeros are real negative,
+by the same separated boundary value argument as for $S_a$.
+Write $f(t)/f(0)=\prod_\nu(1+t/\theta_\nu)$. Here
+$\theta_\nu\ge1$ by the Dirichlet energy bound with $v\le1$ and
+at least one Dirichlet endpoint. By the fixed-factor growth at
+$T_*$, $f(2T_*)/f(T_*)$ is bounded above. This follows also
+for $C$ from $C=1+tP$. Hence
+$\sum_\nu T_*/(\theta_\nu+T_*)\le C_3$, by taking logarithms.
+There are at most $2C_3$ factors with $\theta_\nu\le T_*$, and
+the remaining factors have product at $|t|\le4T_*$ bounded by
+$\exp(8C_3)$. Therefore $f(|t|)/f(0)\le C(1+|t|)^C$.
+For any fixed derivative order $j$, the product rule gives
+$f^{(j)}(|t|)\le f^{(j)}(0) f(|t|)/f(0)$, first for finite
+products and then by local uniform convergence.
+This proves the estimate for $S$, and for $P$ by
+$P^{(j)}(t)=\int_0^1 x^j C^{(j+1)}(xt)\dd x$.
+For $V/c,W/c$ the same product argument applies to the factors
+on the two pieces by their fixed-factor growth. The last assertion
+follows from the unit-density coefficient majorants.
+\end{proof}
+
+Each $p_i$ has a representation $\int (1+tq)^{-1}\dd\nu_i(q)$
+for a positive measure, and $p_i(s)\le1/\sqrt{s}$. On
+\begin{equation}\label{eq:region}
+ \Rea\zeta\ge\sqrt{s}/4,\qquad |\zeta|\le2 Z_*,\qquad t=\zeta^2
+\end{equation}
+we have
+\[
+ \frac{1+s q}{|1+tq|}
+ \le \frac{|\zeta|}{\Rea\zeta}
+           \max(1,s/|\zeta|^2)
+ \le C(1+|\zeta|).
+\]
+Consequently $p_i$ and its first two derivatives have absolute
+polynomial bounds in $1+|\zeta|$, since $q/(1+sq)\le1/s$.
+So do $m'$ and the first two derivatives, including order zero,
+of $U p_2$ by Lemma~\ref{lem:pathscale}.
+
+\paragraph{One reflecting segment with slow decay.}
+If $\mu_i\le s$, there exists a point on that segment at distance
+$X$ from its attachment, with
+\begin{equation}\label{eq:X}
+ X\le \min(L,\pi\sqrt{K/s}),
+\end{equation}
+from which the probability of surviving on the segment for time
+$u$ is at least $e^{-su}$ in rescaled units. Use the positive
+eigenfunction as in Lemma~\ref{lem:long}, killing at
+$\pi\sqrt{K/s}$ if the segment extends beyond that point.
+
+Suppose first $\mu_1\le\eta$ and take $s=\eta$. In this case
+the starting point reaches $X$ before the target with probability
+$1/(1+X)$ independently of $c$. We claim
+\begin{equation}\label{eq:anchor1}
+ \sup_{|t-s|\le s/4}|m'(t)|\ge c_1 e^{-C_1 D}.
+\end{equation}
+Indeed let $g(t)=(1-F(t/K))/t=m(t)/(1+tm(t))$ and $m_s=m(s)$.
+The transfer formula and $p_i(s)\le1/\sqrt{s}$ give
+$m_s\le5+6/\sqrt{s}\le1/(8s)$.
+If the supremum is $h$ then
+\[
+ \left|g(t)-\frac{m_s}{1+tm_s}\right|
+ =\left|\frac{F(t/K)(m(t)-m_s)}{1+tm_s}\right|\le s h
+\]
+on the disk. The survival lower bound, Cauchy's estimate and
+the Taylor coefficients of the comparison function give
+\[
+ \frac{(2s)^{-j-1}}{1+X}
+ \le \frac{(-1)^j g^{(j)}(s)}{j!}
+ \le (8s)^{-j-1}+s h(4/s)^j .
+\]
+Take $j=\lceil C_2 D\rceil$ with $C_2$ sufficiently large,
+using \eqref{eq:X}, to obtain \eqref{eq:anchor1}.
+
+\paragraph{A small contribution through the junction.}
+Suppose now $\mu_1>\eta$ but $\mu_2\le s$ for a sufficiently
+small absolute $s>0$ to be fixed. A direct survival estimate
+would lose a factor $c$. We instead use the functions
+\[
+ \mathcal J(f)=S f''+2S'f',\qquad J=\mathcal J(m),\quad
+ J_0=\mathcal J(m_0),\quad B_*=J_0(s)+c .
+\]
+The identity $(S^2 f')'=S\mathcal J(f)$ preserves a Rolle count.
+The interval calculation has the stronger form
+\begin{align}
+ J_0(t)&=S P''+2S'P'+S S''p_1 \notag\\
+ &\quad +2\int
+ \frac{(S'(t)(1+tq)-S(t)q)^2}{(1+tq)^3}\dd\nu_1(q).
+ \label{eq:square}
+\end{align}
+All summands at $s$ are nonnegative.
+
+\begin{lemma}\label{lem:square}
+On \eqref{eq:region} one has
+$|J(t)|\le C(1+|\zeta|)^C B_*$. On $|t|\le\eta/2$ one has
+$|J_0(t)|\le C J_0(s)$.
+\end{lemma}
+\begin{proof}
+On the smaller disk the mixture of $p_1$ has $q\le1/\eta$,
+so $(1+sq)/|1+tq|$ is bounded by an absolute constant there as
+well. In either region the first three terms of \eqref{eq:square}
+are bounded by their values at $s$ times a polynomial in
+$1+|t|$ by Lemma~\ref{lem:pathscale} and the mixture bound.
+For the last term, integration of $S''$ from $s$ to $t$ gives
+\[
+ \frac{|S'(t)(1+tq)-S(t)q|}{1+sq}
+ \le\left|S'(s)-\frac{S(s)q}{1+sq}\right|
+       +C(1+|t|)^C S''(s).
+\]
+Indeed the derivative of the numerator before absolute values
+is $(1+tq)S''(t)$. Squaring and using the denominator comparison
+bounds the integral by a polynomial times its value at $s$ plus
+a polynomial times $S''(s)^2p_1(s)$.
+The latter is controlled by $S(s)S''(s)p_1(s)$ since
+$S''(s)$ is bounded and $S(s)\ge1$. This proves both estimates
+for $J_0$. On \eqref{eq:region} the additional term
+$c\mathcal J(U p_2)$ has the required bound by the estimates
+following \eqref{eq:region}.
+\end{proof}
+
+
+\input{../extensions/side-pole}
+
+\paragraph{Combining the counts.}
+In the two cases just proved let $B(\zeta)$ be $m'(\zeta^2)$
+or $J(\zeta^2)/B_*$, respectively. Set $a=\sqrt{s}$.
+On the disk of center $Z_*$ and radius $T_0=Z_*-a/4$ we have
+$|B(\zeta)|\le C(1+|\zeta|)^N$ by \eqref{eq:region} and
+Lemma~\ref{lem:square}. By \eqref{eq:anchor1} or \eqref{eq:anchor2}
+there is a point $w$ with $|w-a|\le a/4$ and
+$|B(w)|\ge c_1 e^{-C_1 D}$. Indeed take the principal square root
+of the corresponding $t$, using $|\sqrt{t}+a|\ge a$.
+Divide $B$ by $(1+\zeta)^N$ so the new function is bounded by
+an absolute constant on the whole disk, while the bound from
+below at $w$ changes by at most a constant factor.
+
+For any list of zeros $\xi\in[a,Z_*]$ of $B$, repeated according
+to their orders, divide the bounded function by the corresponding
+disk Blaschke factors. Each has unit boundary modulus and satisfies
+\[
+ 1-|\mathcal B_\xi(w)|^2
+ =\frac{(T_0^2-|w-Z_*|^2)(T_0^2-|\xi-Z_*|^2)}
+ {|T_0^2-(w-Z_*)(\xi-Z_*)|^2}
+ \ge c_2 a/\xi .
+\]
+The numerator factors are bounded below by constant multiples of
+$Z_* a$ and $Z_*\xi$ respectively, and the denominator is
+$O(Z_*^2\xi^2)$ by expansion. The maximum principle at $w$ gives
+\[
+ \sum_\xi a/\xi\le C D .
+\]
+The same conclusion holds for the zeros $\zeta_i$ of
+$m'(\zeta^2)$ in $[a,Z_*]$. In the second case apply Rolle to
+$S^2m'$ in $t$, retaining repeated roots with one less copy.
+The resulting ordered list has a zero of $J$ between each
+consecutive pair, endpoints included, so bounding the weight of
+each right endpoint costs at most the sum just obtained. The
+first weight is at most one.
+
+On the other hand Jensen's formula in Lemma~\ref{lem:disk}
+gives $\sum_i\zeta_i/Z_*\le C$, by taking the radius up to the
+center value from below and using $-\log(1-x)\ge x$.
+Cauchy--Schwarz bounds the number of these zeros by
+$C\sqrt{Z_* D/a}\le C K^{1/4}\sqrt{D}$.
+The remaining zeros below $a$ number $O(\log(2K))$ by
+Lemma~\ref{lem:long}, absorbed by $O(K^{1/4})$.
+If neither slow case holds, $\mu_i\ge s$ on both segments.
+Theorem~\ref{thm:gapu}, with its gap parameter set to this
+absolute $s$, gives the same bound (then $L\le2\sqrt{K/s}$).
+This proves the upper estimate $C K^{1/4}\sqrt D$ using the longer
+reflecting length. Section~\ref{sec:asymlength} sharpens it to
+the shorter length and treats shrinking segments.
+

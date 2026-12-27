@@ -1,0 +1,213 @@
+\section{Sharpness of the uniqueness threshold}
+\label{sec:threshold}
+
+\begin{theorem}\label{thm:threshold}
+Fix $0<b<1$, $c=1-b$ and $a=(b^2+c^2)/6$. For every
+$s>0$ with $s^2>8a/3$, either choice of shorter segment, and
+any fixed length $D>0$ of the other segment, the following
+holds for all sufficiently large $K$. With shorter length
+$s/\sqrt K$ there are exactly two global minima for a suitable
+density. They are zero with positive right derivative and a
+positive rate with positive second derivative. The path has unit
+density, and each reflecting segment has just one band of density
+$K$ on a unit background. Smooth densities also suffice.
+\end{theorem}
+
+Together with Theorem~\ref{thm:short} this gives the best
+guarantee of uniqueness in terms of $K L^2$ alone, both at each
+fixed interior junction position and uniformly over all positions.
+The uniform constant is $2/9$ by minimization at $b=c=1/2$.
+This assertion allows the contrast to vary. It does not determine
+the best constant at each finite $K$ separately.
+
+\begin{proof}
+For the unit path put
+\[
+ W_0=\frac{W}{bc}
+ =\frac{\sinh(b\sqrt r)}{b\sqrt r}
+  \frac{\sinh(c\sqrt r)}{c\sqrt r},\qquad
+ X_1=S,\qquad X_2=V/c .
+\]
+All three values at zero are one. The initial slopes of $X_1,X_2$
+exceed $W_0'(0)=a$ by $bc/3$ and $b^2/3$, respectively.
+Write $u_1=\rho_1$, $u_2=c\rho_2$ and use $u,v$ for the short
+and long responses in this scaling. Let $X$ correspond to the
+short segment and $Y$ to the long one. By \eqref{eq:transfer},
+\[
+ M=P+Xu+Yv+b r W_0uv .
+\]
+
+\paragraph{The short segment.}
+Choose $0<\sigma<s$ with
+\[
+ a<p_*:=3\sigma^2/8<\min(X_1'(0),X_2'(0)).
+\]
+Write $N=K^{1/8}$, a real parameter tending to infinity.
+On the short segment of length $s/N^4$ put density $K=N^8$
+on $\sigma/(4N^4)<x<\sigma/N^4$ and one elsewhere. Set
+$m=u(0)\asymp N^4$, $\phi_N=u/m$. In the coordinate $N^4 x$
+the scaled density is one on the band and $N^{-8}$ off it.
+Consequently on every bounded nonnegative rate interval, with
+all fixed-order derivatives,
+\[
+ \phi_N\longrightarrow \phi(r)=
+ \frac{\tanh(l\sqrt r)}
+ {l\sqrt r\,[1+e\sqrt r\tanh(l\sqrt r)]},
+ \qquad e=\sigma/4,\quad l=3\sigma/4 .
+\]
+Indeed in the scaled variable the limiting end piece has zero
+admittance, the band input admittance is $\sqrt r\tanh(l\sqrt r)$,
+and a zero-density gap of length $e$ maps admittance $h$ to
+$h/(1+eh)$. The change of variable scales every admittance by
+the same factor, which cancels on normalization. Convergence
+follows by multiplication of the constant-density transfer
+matrices. Their entries are analytic in both density and rate,
+and the input admittance vanishes at zero, making division by
+$r$ removable. Thus $p_N=-\phi_N'(0)\to l^2/3+el=p_*$.
+The slope argument of Theorem~\ref{thm:short}, using
+$1/X'(0)$ in place of $1/a$, gives $(Xu)'\ge0$ for large $N$.
+In particular $P+Xu$ is strictly increasing.
+
+The limiting profile $G=W_0\phi$ has $G(0)=1$,
+$G'(0)=a-p_*<0$, and tends to infinity since
+$\phi\ge1/(1+p_*r)$ by Jensen applied to the normalized
+Stieltjes mixture for $\phi_N$ and passage to the limit.
+It has exactly one minimum, at $r_*>0$, with $G''(r_*)>0$.
+Indeed the square identity of Theorem~\ref{thm:short} with
+both transfer factors equal to $W_0$ gives
+\[
+ (W_0\phi_N)''+2\frac{W_0'}{W_0}(W_0\phi_N)'
+ \ge W_0''\phi_N .
+\]
+Pass to the limit and use $W_0''\phi>0$. Thus $W_0^2G'$ is
+strictly increasing. Write $g=G(r_*)\in(0,1)$ and choose a
+closed interval $I=[\theta_-,\theta_+]\subset(0,1)$ containing
+$g$ in its interior.
+
+\paragraph{The long segment.}
+Put density $K$ on a band of thickness $t=N^{-3}$ beginning at
+\[
+ y=\theta b m/n_0,\qquad n_0=D+(K-1)t,\qquad\theta\in I,
+\]
+and one elsewhere. Thus $n=v(0)$ is $n_0$ or $cn_0$, of order
+$N^5$. The band fits for large $N$ since $y\asymp N^{-1}$.
+For $q_N=-v'(0)/v(0)$ one has uniformly
+\[
+ q_N=n_0y+O(n_0t+1)=\theta b m+o(m).
+\]
+Indeed $q_N/n_0$ is the average of $\min(x,x')$ for two
+independent samples from the normalized density on the long
+segment. Both lie in the band except for probability $O(1/n_0)$.
+
+On each compact subinterval of $(0,\infty)$ the input admittance
+$h_{\rm in}$ satisfies $y h_{\rm in}\to1$ in $C^2$ uniformly
+in $\theta$. To verify this, the terminal light piece has
+admittance $h_T=\sqrt r\tanh((D-y-t)\sqrt r)$ and the band input is
+\[
+ h_B=k\frac{h_T+k\tanh(kt)}{k+h_T\tanh(kt)},\qquad k=N^4\sqrt r .
+\]
+Then $h_B/k\to1$ in $C^2$ since $kt=N\sqrt r$.
+The initial light gap gives
+\[
+ y h_{\rm in}=
+ \frac{1+(\sqrt r/h_B)\tanh(y\sqrt r)}
+ {1/(y h_B)+\tanh(y\sqrt r)/(y\sqrt r)} .
+\]
+Both numerator and denominator tend to one in $C^2$ since
+$yk\to\infty$ and $y\to0$. As $v/n=h_{\rm in}/(rn_0)$, we obtain
+\begin{equation}\label{eq:thresholdlimit}
+ \frac{M(r)}{n}\longrightarrow \frac{G(r)}{\theta}
+    \quad\text{in }C^2_{\rm loc}(0,\infty),\qquad
+ \frac{M(0)}{n}\longrightarrow1
+\end{equation}
+uniformly in $\theta$. In fact the mixed term after normalization
+is exactly $G_N(r)y h_{\rm in}/\theta$ with $G_N=W_0\phi_N$,
+and all other terms tend to zero on the positive compact sets.
+
+\paragraph{Global comparisons.}
+Choose $0<\delta<r_*$ small so $bm/(1+p_N\delta)>q_N$ uniformly
+in $I$ for large $N$. For $0<r\le\delta$, use $Y,W_0\ge1$
+and Jensen on both segments to get
+\[
+ \frac{(Y+brW_0u)v}{n}
+ \ge\frac{1+bmr/(1+p_N\delta)}{1+q_Nr}>1.
+\]
+Together with the increasing $P+Xu$ this gives $M(r)>M(0)$ and
+$M'(0)>0$. For $r\ge1$ one has uniformly
+\[
+ \frac{M(r)}{n}\ge
+ \frac{bmr}{1+q_Nr}\frac{W_0(r)}{1+p_Nr}
+ \ge C\frac{W_0(r)}{1+C'r}\longrightarrow\infty
+\]
+with positive constants. On the intervening compact interval
+$[\delta,R]$ with $R>r_*$ sufficiently large, choose a smaller
+closed interval about $r_*$ with $G''>0$ and opposite derivative
+signs at the endpoints. Outside its interior in $[\delta,R]$ the
+values of $G$ have a uniform positive gap above $g$.
+These comparisons persist by \eqref{eq:thresholdlimit}. Thus
+$M$ has a unique minimum on $[\delta,R]$, with positive second
+derivative, and only this point and zero can minimize globally.
+
+The compact-interval minimum is continuous in $\theta$, and
+after normalization by $n$ tends uniformly to $g/\theta$. It is
+above the endpoint value at $\theta_-$ and below at $\theta_+$.
+Continuity gives the asserted coexistence.
+
+For smooth versions fix a sufficiently large $K$ and convolve
+the two band indicators with a smooth nonnegative kernel of mass
+one and small compact support. All band endpoints are strictly
+interior, uniformly in $\theta$. The path is unchanged. On
+bounded rate intervals the transfer matrices and two rate
+derivatives converge uniformly in $\theta$ as the kernel width
+shrinks, by the integral equation and its differentiated versions
+since the densities converge uniformly in $L^1$.
+The strictly positive derivative at zero, strict comparisons
+away from zero and the candidate interval, strict convexity in that
+interval and the two comparisons at the parameter endpoints
+persist by compactness. At arbitrarily large rates use $M\ge P$
+and the uniform bound on $M(0)$ at fixed $K$. The continuity
+argument therefore still applies.
+\end{proof}
+
+\paragraph{A finite certificate.}
+The companion script \texttt{threshold\_certificate.py} gives an
+independent rational check of coexistence for a specific
+$0<KL^2-2/9<10^{-12}$. It uses a large contrast to simplify the
+estimates. Set $b=c=1/2$, $N=10^{14}$, $K=N^{16}$,
+$L=0.471404520792/N^8$. The first reflecting segment has length
+$L$ with density $K$ on its last three quarters. The second has
+length one with density $K$ on $[y,y+t]$, $t=N^{-7}$. All other
+densities are one. Write
+\[
+ M=A+B\rho_2,\quad A=P+S\rho_1,\quad
+ B=c(S+br W_0\rho_1),\quad W_0=W/(bc)
+\]
+using $V=cS$. Put $m=\rho_1(0)$, $p=-\rho_1'(0)/m$,
+$d=(K-1)t$, $n=\rho_2(0)=d+1$ and $q=-\rho_2'(0)/n$.
+The script checks $1/12<p<1/6$, so $A$ increases strictly.
+Vary $y$ from zero to $m/n$. At zero the squared-tail formula
+gives $q\le nt+1/n<bm/(12p)$. Hence $B\rho_2>cn$ at every
+positive rate, with positive derivative at zero, by Jensen
+and $W_0\ge1+r/12$.
+At $y=m/n$, $q\ge d^2y/n$ exceeds
+$q_*=1/6+bm+A'(0)/(cn)$, so $M'(0)<0$.
+
+At the first $y$ with $M'(0)=0$ we have $q=q_*$ and
+\[
+ M''(0)/2=A''(0)/2+q_*A'(0)
+ +cn\left[1/120+bm(1/12-p)+\operatorname{Var}(Z)\right],
+\]
+where $Z(x)=\int_0^1\min(x,z)w_2(z)\dd z$ under the normalized
+second density. The variance equals $\rho_2''(0)/(2n)-q^2$
+by the kernel formula. On the band $|Z-dy|\le dt+1$,
+and everywhere $|Z-dy|\le d(y+t)+1$. The latter bound is needed
+only for the background fraction $1/n$.
+Also $A''(0)/2\le1/720+m(1/120+mLp)$ since the first integral
+operator has norm at most $mL$. The script checks that these
+bounds imply $M''(0)<0$ by rational arithmetic.
+Thus a positive rate improves on zero already just before the
+first derivative crossing. On this shortened parameter interval
+$M'(0)$ is uniformly positive, excluding small positive rates,
+and $M\ge P$ excludes large rates. Continuity of the minimum
+on the intervening compact interval gives coexistence with zero.
+This independent certificate does not count the positive minima.

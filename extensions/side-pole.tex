@@ -1,0 +1,72 @@
+\begin{lemma}[Detection of a slow second arm]\label{lem:sidepole}
+Take $s=\eta/32$. If $\mu_1>\eta$ and $\mu_2\le s$, then
+\begin{equation}\label{eq:anchor2}
+ \sup_{|t-s|\le s/4}|J(t)|\ge c_1 B_*\exp(-C_1D)
+\end{equation}
+for absolute $c_1,C_1>0$.
+\end{lemma}
+\begin{proof}
+If $|J(s)|\ge B_*/2$ the result follows. Otherwise
+$J_0(s)\le B_*/2+C c$ since $\mathcal J(Up_2)(s)$ is bounded
+by the estimates following \eqref{eq:region}. Thus $B_*\le C'c$,
+and Lemma~\ref{lem:square} gives $|J_0|/c\le C''$ on
+$|t|\le\eta/2$.
+
+The rescaled mixture gives $p_1(0)\le2p_1(\eta)\le2/\sqrt{\eta}$
+by the gap and energy comparison with $v=1$. Thus
+$|p_1(t)|\le4/\sqrt{\eta}$ on $|t|\le\eta/2$. There
+$|S-1|\le\eta$, $|V/c-1|\le3\eta$, $|W/c|\le4$ by the path series
+with $v\le1$ (each of $C_b,S_c/c,S_b/b$ differs from one by at
+most $\eta$). Hence $|U-1|\le3\eta+8\sqrt{\eta}<1/2$.
+
+Put $Y=Up_2$ and $E=\sup_{|t-s|\le s/4}|J(t)|/c$.
+The identity $(S^2Y')'=S(J-J_0)/c$ suggests the analytic function
+\[
+ A_*(t)=\frac{1}{U(t)}
+ \left[Y(s)+\int_s^t\frac{1}{S(u)^2}
+ \left(S(s)^2Y'(s)-\int_s^u S(v_*)J_0(v_*)/c\,dv_*\right)du\right].
+\]
+It is bounded on $|t-s|\le8s$ by a constant $B$ independent of
+the geometry and contrast. Indeed $p_2(s)\le1/\sqrt{s}$, $|p_2'(s)|\le p_2(s)/s$
+by the mixture, and $U'(s)$ is bounded by Cauchy's estimate.
+On $|t-s|\le s/4$ subtract the same formula with the missing
+forcing $SJ/c$ restored. Integrating along straight segments yields
+$|p_2-A_*|\le C E$. Thus the absolute Taylor coefficient of order
+$j$ of $p_2$ at $s$ is at most
+\[
+ B(8s)^{-j}+C E(4/s)^j .
+\]
+
+Use the point $X$ from \eqref{eq:X} on segment two.
+On the original segment in scaled time let $T_0$ be the hitting
+time of the attachment, and $f_t(x)=\mathbb E_x e^{-tT_0}$.
+For $0<x<X$, harmonic interpolation gives probability $x/X$ of
+reaching $X$ before zero. The eigenfunction test and the strong
+Markov property therefore give
+\[
+ \frac{1-f_t(x)}{tx}=\frac1x\int_0^\infty
+ e^{-tu}\Pr_x(T_0>u)\,du,\qquad
+ \Pr_x(T_0>u)\ge(x/X)e^{-su}.
+\]
+The left side converges locally uniformly near $t=s$ to $p_2(t)$
+as $x\downarrow0$. Indeed the transfer equation gives
+\[
+ \frac{1-f_t(x)}{tx}
+ =p_2(t)-\frac1x\int_0^x(x-v)(w(v)/K)f_t(v)\,dv.
+\]
+The last term has modulus at most $x/2$ on $\Rea t>0$ since
+$|f_t|\le1$. Differentiating the survival integral at $s$ under
+exponential domination and passing to the limit by Cauchy's formula
+shows that the absolute Taylor coefficient of order $j$ is at least
+$1/(X(2s)^{j+1})$.
+
+Consequently
+\[
+ X^{-1}(2s)^{-j-1}\le B(8s)^{-j}+C E(4/s)^j.
+\]
+Choose the least integer $j\ge0$ with $4^j\ge1+4sBX$. The ratio of the
+first term on the right to the left side is exactly
+$2sBX\,4^{-j}\le1/2$. Hence
+$E\ge (4CsX)^{-1}8^{-j}\ge c_2(1+X)^{-5/2}$.
+Combining \eqref{eq:X} with $B_*\le C'c$ proves \eqref{eq:anchor2}.
+\end{proof}

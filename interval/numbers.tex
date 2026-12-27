@@ -1,0 +1,60 @@
+\section{Certified examples on the unit interval}
+
+For $L=p=w=1$, the following examples use a common initial and reset
+law. The table gives positions and probabilities in matching order.
+Each displayed decimal differs from a certified value by less than one
+unit in its last place. The rates in the first column are exact. Use
+the enclosed solutions for exact ties, since rounding a law can split
+equal minima.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Minimizers & Position & Probability & Minimum mean\\
+\midrule
+$10,1000$ & .5171010384 & .9770774401 & .3190067121\\
+          & .9369827240 & .0229225599 & \\
+\addlinespace
+$0,10,500$ & 0 & .5279821487 & .4063136682\\
+           & .6037703683 & .4396364397 & \\
+           & .9149604890 & .0323814115 & \\
+\addlinespace
+$5,100,2500$ & .3416419646 & .8482511999 & .3996488365\\
+             & .7941719426 & .1447057664 & \\
+             & .9608583460 & .0070430337 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+For the first law, $M(0)=.3593056522$ and $M(100)=.4895541802$.
+Thus the mean at the intermediate rate exceeds the common minimum
+by more than $53\%$.
+
+The two local minima need not be equal. Take positions near $(.4543462223,.9800274729)$ with probabilities
+$(.9898778907,.0101221093)$. Its complete stationary list is
+$2,100,10000$, with mean values $.3906176396$, $.7890321474$ and
+$.0726988981$, respectively. The outer rates are strict local minima,
+and only the last is global. The derivative bound in Lemma~\ref{lem:der}
+excludes any additional critical point or multiplicity.
+
+\paragraph{Verification.}
+The companion script \texttt{examples.py} solves the mass constraint
+and the two equations $H_m(s)=H_m'(s)=0$ at each positive prescribed
+minimizer. When zero is included it adds $M(0)=m$ and fixes a reflector
+atom. The zero count for $H_m$ proves that these are exactly the global
+minimizers. For the last example the script instead uses the mass
+constraint and the equations $s^2 C(s)^2 M'(s)=0$, with
+$C(s)=\int K_s\,d\mu$.
+
+Write $f$ for each square system. Around a dyadic approximation $c$ the
+script verifies on the closed maximum-norm box $X$ of radius $2^{-100}$
+that
+\[
+ \|Yf(c)\|_\infty<2^{-180},\qquad
+ \sup_{x\in X}\|I-Yf'(x)\|_\infty<2^{-50}
+\]
+for a fixed approximate inverse $Y$. Consequently $x\mapsto x-Yf(x)$
+is a contraction into the box, and $Y$ is invertible by the second
+bound. This proves existence and uniqueness inside each box. The
+bounds use outward integer interval arithmetic, integer square roots,
+and the exponential series on $[0,1]$ with tail at most $2/121!$
+after order 120, followed by repeated squaring. The numerical search
+is separate from the interval check.

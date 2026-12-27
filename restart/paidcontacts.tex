@@ -1,0 +1,70 @@
+\subsection{Prescribing a whole delayed level set at a uniform scale}
+There is a direct prescription of the contacts with one level.
+It fixes the sum of the level and the delay even for unbounded
+lists of rates of a given size.
+
+\begin{theorem}\label{thm:paidcontacts}
+Fix an irreducible transient generator of dimension $S=\dim\mathcal K$.
+Given any neighborhood of its quasi-stationary law and any
+$\eta>0$, there exists $T>0$ such that the following holds.
+For \emph{every} multiset of $S$ nonnegative numbers, there are
+a strictly positive common starting law in this neighborhood and
+a mean delay $0<H<\min(T,\eta)$ such that the complete multiset
+of contacts of $M_H$ with $T-H$ on $[0,\infty)$ is the given one.
+The reduced survival degree is $S$. One can also prescribe
+any $k$ distinct positive global minima and optional zero $z$
+with $k+z>0$ and $2k+z\le S$. In the saturated case
+$2k+z=S$ there are no other local minima.
+\end{theorem}
+\begin{proof}
+Write $D=(r+\alpha)C$ as above. Choose $\beta$ close to $\alpha$
+with $D(-\beta)=(-1)^{S+1}\delta$ for a small positive $\delta$,
+using $C(-\alpha)>0$. Put $T=1/\beta$ and
+\[
+ Q(r)=\prod_{j=1}^{S}\frac{r-s_j}{\beta+s_j},\qquad
+ c=[r^S]Q,\qquad u=\frac{T\delta}{1+c\delta},\qquad
+ H=cu,\quad m=T-H.
+\]
+For a list of minima, take each positive point twice and the
+endpoint once if requested. Fill unused factors with
+$1+2r/\beta$. Each factor takes value $-1$ at $-\beta$
+and has positive leading coefficient. The coefficients of $Q$
+are bounded uniformly for all lists with $\beta$ near $\alpha$.
+We have $u=m\delta$, so $H$ is uniformly small, and
+\[
+ B(r)=\frac{mD(r)+uQ(r)}{1+Tr}
+\]
+is polynomial by cancellation at $-\beta$ and monic of degree $S-1$
+since $m+uc=T$. As $\beta\to\alpha$ it tends coefficientwise to $C$
+uniformly over the lists. Use the signed right inverse as in
+Theorem~\ref{thm:fixed} to realize $B$ by a law near the
+quasi-stationary law. No common factor with $D$ is possible since
+all roots of $Q$ are nonnegative or $-\beta/2$ and the roots of $D$
+lie in $\Re r\le-\alpha$. Thus
+\[
+ (M_H-m)(D-rB)=(1+Tr)B-mD=uQ.
+\]
+Positivity of $D-rB$ gives the orders, signs and minima.
+The local-minimum bound in Theorem~\ref{thm:paidfixed}
+excludes any extra minimum in the saturated case.
+\end{proof}
+
+The delay must be allowed to vary to prescribe arbitrarily large
+minimizers on one fixed chain. With maximum killing rate $q$,
+the mean active time $M$ is at least $1/q$, since
+$F=p(rI-Q)^{-1}(-Q\mathbf1)\le q p(rI-Q)^{-1}\mathbf1$.
+At a global minimum, $(1+Hr)/q\le M_H(0)$, and the right hand
+side is bounded by the largest mean absorption time over individual
+starting states. Thus a fixed $H>0$ bounds all minimizing rates.
+
+A serial chain also realizes this prescription with $T=1$
+and $N=S$ states, including $S=1$. Take
+$a=1-(-1)^N e$, $D=(r+a)(r+2)^{N-1}$, where $e>0$ is
+small, so $D(-1)=(-1)^{N+1}e$. At $e=0$ the unit-rate
+exponential law has strictly positive serial weights as above.
+The triangular basis persists for $a$ near one. The polynomials
+$A=D-rB$ tend uniformly in coefficients to $(r+2)^{N-1}$
+and have $A(0)=D(0)$, so the same positivity and normalization
+apply. In particular $2k+z$ active states suffice with variable
+positive overhead. This is minimal by the derivative bound in
+Theorem~\ref{thm:paidfixed}.

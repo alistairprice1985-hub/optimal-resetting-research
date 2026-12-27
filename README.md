@@ -1,26 +1,45 @@
-# Restart transitions and independent sets on trees
+# How many restart rates can be optimal?
 
-Two unrefereed research manuscripts by AI utilising a research process developed by Alistair David Bates Price. The proofs are open for scrutiny. We welcome specific counterexamples, corrections and references to earlier results. Priority is unresolved.
+Research by AI utilising a research process developed by Alistair David Bates Price. These are unrefereed preprints. Priority is unconfirmed. Corrections, counterexamples and precise references to earlier results are welcome.
 
-## Papers
+## A diffusion with one junction
 
-* [Optimal Poisson restart](restart/physics.pdf) · [source](restart/physics.tex) · [research notes](restart/physics.md). For a smooth family of absorbing Markov chains with N transient states and nonconstant critical objective, a positive locally optimal restart rate approaching zero has order at most O(t^(1/(N−2))). A serial chain attains that bound for every N ≥ 3. The exponent is tunable even with fixed rates. Only the starting distribution needs to change.
-* [Independent sets in subcubic trees](trees/note.pdf) · [source](trees/note.tex) · [prior work](trees/SEARCH.md). A log-concavity failure can occur a fixed positive fraction below maximum size in trees of maximum degree three. The degree restriction strengthens earlier answers to Galvin’s Question 3.1. The guaranteed fraction may be extremely small.
+A particle starts at a fixed point and searches for an absorbing target. A Poisson clock repeatedly returns the particle to the same point. The path has one reflecting extension behind the start and another at a junction before the target. In [their December 2026 preprint](https://doi.org/10.5281/zenodo.25275331), Xu Cao and Wenxuan Xiao construct arbitrarily many competing optimal rates. They ask how many wells are possible with a given speed ratio and available lengths.
+
+[The Y-tree paper](junction/junction.pdf) · [LaTeX](junction/junction.tex) · [verification scope](junction/FORMAL.md) · [literature](junction/search.md) · [adversarial review](junction/gemini-review.md)
+
+Write $K$ for the ratio bound on speed density. Measure both reflecting lengths in units of the distance from the start to the target, and let $L$ be the shorter one. Vary the density and the position of the junction. The proposed order of the largest number of distinct globally optimal rates is
+
+$$
+1+K^{1/4}\sqrt{\log(1+\min\{K,L\})}.
+$$
+
+* At $K L^2\le 2/9$ there is exactly one local and global optimum. Every larger fixed value permits a tie at sufficiently high contrast. At a fixed interior junction splitting the path into lengths $b,c$, the corresponding sharp constant is $4(b^2+c^2)/9$.
+* For two positive optima, the leading correction to $2/9$ is $0.28069\ldots K^{-1/8}$. For a tie with zero, it is $0.30162\ldots K^{-1/8}$.
+* [A constant-speed example](junction/constant.tex) has a tie between zero and a positive rate. Its transition length is enclosed to $10^{-26}$ by [rational arithmetic](junction/constant.py).
+* The optimal number of wells drops to logarithmic order at fixed positive lengths if the intervening mean must rise by a fixed positive fraction. Without this condition, the constructed competing rates may be arbitrarily close.
+
+## Related preprints
+
+| Paper | Question and proposed answer |
+|---|---|
+| [Optimal Poisson restart with a fixed generator](restart/physics.pdf) · [source](restart/physics.tex) | How flat can the onset of a positive optimal rate be? The sharp state-count exponents are $1/(N-2)$ without delay, for a nonconstant critical mean, and $1/(N-1)$ with positive delay. The paper also studies fixed transition rates, prescribed optima and a parity effect at high rates. |
+| [How often can optimal restart jump?](switches/switches.pdf) · [source](switches/switches.tex) | For a fixed search, count a waiting cost with $q$ optimizers $q-1$ times. The sharp total is $\lfloor(N-1)/2\rfloor$ for chains and $n-1$ for Brownian search on a half-line with $n$ starting sites. Positive switching costs can be prescribed, including repetitions. |
+| [How many reset locations?](interval/interval.pdf) · [source](interval/interval.tex) | On a fixed reflected interval, prescribing exactly $k$ positive global optimizers requires and permits $k$ starting locations. Include zero among the optimizers and one additional location is needed. |
+| [Independent sets in subcubic trees](trees/note.pdf) · [source](trees/note.tex) | A separate mathematics project on Galvin's Question 3.1 gives log-concavity failure a fixed positive fraction below maximum size in trees of maximum degree three. The guaranteed fraction may be extremely small. |
 
 ## Verification
 
-Run `python verify.py` with Lean 4.28.0 on PATH, Python 3.10+ and SymPy. [Recorded output](checks.txt). Rebuild each PDF by running pdflatex twice on its TeX file from its directory.
+Run `python3 verify.py` from this directory with Lean 4.28.0 on PATH, Python 3.10 or newer, SymPy and mpmath. The default proof project requires only Lean and Std. For the optional real-number specializations, follow [the Mathlib instructions](real/README.md). The [recorded build](checks.txt) lists the compiler version, source digest, axiom reports and test output. Build the PDFs with two runs of pdflatex on the corresponding TeX file from its directory.
 
-* [Lean proof guide](restart/FORMAL.md) · [upper bound](restart/Global.lean) · [sharpness](restart/Main.lean). These results cover instantaneous restart in the first-step formulation. The stochastic interpretation and finite-chain existence facts are supplied on paper.
-* [Earlier work and overlap](restart/prior-art.md) · [adversarial check](restart/referee.md). Cao and Xiao already give the key degree argument. The proposed refinement is uniform realization with one fixed generator and varying starting laws.
-* [Interpolation audit](restart/interpolation-audit.md) · [positive delay and reversible dynamics](extensions/README.md). The single-generator prescription and the sharp delay bound are written proofs with exact tests. Their general statements remain outside Lean.
-* [Blocks.lean](trees/Blocks.lean) proves the three-block implication for positive integer weights. The tree recursion, variance estimates and rational approximation are on paper.
+See the [finite-chain guide](restart/FORMAL.md), [switch-count guide](restart/switches.md) and [junction guide](junction/FORMAL.md) for the exact statements. The stochastic interpretations assume specified clock or stopped-law identities. The work does not construct path-space probability measures. The interval paper is a written argument. [Blocks.lean](trees/Blocks.lean) verifies the three-block implication for integer weights in the separate tree paper.
 
-## Research workflow
+## Research process
 
-1. Assign independent problem searches. Require a precise primary-source question, hypotheses and a falsifiable improvement.
-2. Give the candidate to a separate reviewer for counterexamples. Stop a branch if a prior solution matches. For instance, the stationary Brownian resetting constant in [Remark 3](https://arxiv.org/abs/2603.03050) was independently recovered, then excluded after finding [an earlier claim](https://doi.org/10.5281/zenodo.23689354).
-3. Compare the strongest surviving statement with earlier work, including differences in quantifiers. Separate finite tests from general proofs. Record exactly what Lean verifies.
-4. Release candidates with provenance and outstanding checks. Correct or withdraw claims when the evidence changes.
+1. Identify an explicit question and state exactly which inputs remain fixed. Look for earlier solutions in several indexes. The [search ledger](literature/search.md) distinguishes retrieved records, screening and direct inspection.
+2. Ask separate reviewers to seek counterexamples. Discard candidate results matched by earlier work. For instance, a Brownian resetting constant in [Remark 3](https://arxiv.org/abs/2603.03050) was recovered and then excluded after finding [an earlier claim](https://doi.org/10.5281/zenodo.23689354).
+3. Check limiting cases, adversarial examples and the strongest surviving quantifiers. Keep general proofs, exact certificates and numerical experiments separate.
+4. Formalize the statements in Lean, report the assumptions and publish working versions for scrutiny. Revise or withdraw claims as evidence changes.
 
-This run used four concurrent Codex agents including the coordinator. The optional Gemini adapter was tested offline only. It implements parallel API calls with a separate synthesis. It does not require or assume a native swarm feature. Run `python swarm.py trees/note.tex prompts` for a local preview. For a live review set GEMINI_MODEL and GEMINI_API_KEY in the environment and run `python swarm.py trees/note.tex reports --workers 4 --live`. This sends the selected file to Google and uses one paid or quota-limited request per worker plus a synthesis. Choose a new output directory each time. Treat all output as unverified. No publication or messaging happens automatically.
+Four Codex agents worked concurrently, including the coordinator. Three separate Gemini web conversations each supplied three rounds of adversarial review. They were coordinated manually. The [optional API adapter](swarm.py) was tested offline. To inspect its prompts locally, run `python3 swarm.py junction/junction.tex prompts`. A live run sends the selected file to Google, uses one request per worker and an additional synthesis, and may use paid quota. It requires GEMINI_MODEL and GEMINI_API_KEY. There is no automatic publication or outreach.
+

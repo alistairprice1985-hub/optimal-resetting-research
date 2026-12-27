@@ -1,0 +1,171 @@
+\section{Brownian search on the half-line}\label{sec:halfline}
+There is no reflecting endpoint or quasi-stationary starting law
+in the next model. Take generator $\partial_{xx}$ on $(0,\infty)$,
+absorb at zero, and use the same launch law for every attempt.
+Write $s=u^2$, $u>0$ and $F(u)=\int e^{-ux}\dd\mu(x)$.
+The mean time is
+\[
+ M_\mu(u^2)=\frac{1-F(u)}{u^2 F(u)}.
+\]
+This is the free distributed-resetting objective in
+\cite{abrupt}, Eq.~(5). The two-site case with the same random
+initial law already exhibits a jump in the optimizing rate
+\cite{two}, Eq.~(12) and Fig.~6.
+
+\begin{theorem}[Half-line prescription]\label{thm:halfline}
+For a probability on $k\ge1$ distinct positive finite sites,
+$M_\mu'$ has at most $2k-1$ positive zeros counted with multiplicity.
+Every multiset of $2k-1$ positive zeros is attainable exactly.
+The averaged replacements of Corollary~\ref{cor:averages} are also
+possible for intervals contained in $(0,\infty)$.
+In particular, every set of $k$ distinct positive rates can be
+prescribed as the entire set of global minima, all nondegenerate,
+with exactly $k$ sites, and fewer sites cannot suffice.
+\end{theorem}
+
+\paragraph{Counting zeros.}
+For $0\le b\le1$ consider
+\[
+ T_b(u)=\frac{1-b F(u)}{u^2 F(u)},\qquad
+ R_b(u)=uF'(u)+2F(u)(1-bF(u)),\qquad
+ T_b'(u)=-\frac{R_b(u)}{u^3 F(u)^2}.
+\]
+Allow auxiliary probability laws on $[0,\infty]$ using
+$e^{-u\infty}=0$. Assume some mass lies at finite sites, and
+exclude $b=1,\mu=\delta_0$. The numerator transform
+\[
+ \frac{1-bF(u)}{u^2}
+ =\int_0^\infty e^{-uz}
+   \left((1-b)z+b\int\min(z,x)\dd\mu(x)\right)\dd z
+\]
+has positive density for $z>0$. If there are $n$ finite strictly
+positive sites and $e\in\{0,1\}$ atoms at zero, the interlacing
+argument of Lemma~\ref{lem:der} gives at most $2n+e-1$ zeros of
+$R_b$ with multiplicities on $(0,\infty)$. Indeed, split the
+density at those $n$ sites and interlace the $n+e$ atoms.
+The atom at infinity contributes no piece in the denominator.
+The ordered transform Wronskians are nonzero because the kernel
+derivatives are $(-z)^j e^{-uz}$, whose evaluation determinant
+is an exponential factor times a signed Vandermonde.
+All differentiations are justified by exponential decay locally
+uniformly for positive $u$. Apply the normalized-tail argument to
+$T_b/(1+T_b)$ as before. The change $s=u^2$ preserves multiplicities.
+
+\paragraph{Compactness despite escape to infinity.}
+Parameterize the $k$ ordered positions by $x_i/(1+x_i)$ and eliminate
+one of the $k$ positive weights. In this bounded open parameter set
+all configurations for which $R_b$ has $2k-1$ zeros with multiplicity
+in a fixed compact interval $[A,B]\subset(0,\infty)$, for any
+$b\in[0,1]$, lie in a compact subset of the open set.
+
+To see this, take a sequence approaching its boundary, and pass to
+limits of positions, weights, $b$ and the ordered zeros. Use subscript
+$j$ for the sequence. At each zero,
+\[
+ 2F_j(1-b_jF_j)=-uF_j'\le 1-F_j,
+\]
+since $v e^{-v}\le 1-e^{-v}$. Hence $F_j\le1/2$ there.
+If the limiting probability has finite-site mass, the transforms
+and all derivatives converge uniformly on $[A,B]$, also in the
+presence of escaping atoms. Collapse to $\delta_0$ is impossible.
+The limit loses at least one unit of the count $2n+e$, even if the
+lost site is at infinity. Rolle's theorem transfers the zero
+multiplicities, contradicting the preceding bound.
+
+It remains to exclude convergence to $\delta_\infty$. Let $a_j$
+be the smallest listed zero, $a_j\to a$, and put
+\[
+ c_j=F_j(a_j)\to0,\qquad
+ p_{ij}=\frac{w_{ij}e^{-a_j x_{ij}}}{c_j},\qquad
+ H_j(u)=F_j(u)/c_j.
+\]
+Here $w_{ij}$ are the original weights. The tilted probabilities
+$p_{ij}$ have first moments $2(1-b_jc_j)/a_j\le2/A$.
+They therefore have a subsequential probability limit supported on
+at most $k-1$ finite sites, since at least one original position
+escapes. For $k=1$ this is already impossible. Write
+$H(u)=\sum_i p_i e^{-(u-a)x_i}$ for the finite-site limit.
+Strictly to the right of $a$, locally uniformly with every derivative,
+\[
+ R_{b_j}/c_j=uH_j'+2H_j-2b_j c_jH_j^2\longrightarrow uH'+2H .
+\]
+The latter function is the $b=0$ residual of a finite-site probability
+up to a positive constant, after absorbing $e^{a x_i}$ into the
+weights and normalizing.
+
+Suppose $d$ listed zeros converge to $a$. For $0\le l<d$ choose
+zeros $v_{lj}$ of the $l$th derivative of $R_{b_j}/c_j$ among this
+cluster, with $v_{0j}\ge\cdots\ge v_{d-1,j}\ge a_j$.
+Take the rightmost member of each successive Rolle list,
+retaining repetitions. At $v=v_{lj}$ the signed derivative equation is
+\begin{align*}
+ 0={}&\sum_i p_{ij}x_{ij}^{l}(2+l-v x_{ij})e^{-(v-a_j)x_{ij}}\\
+ &-2b_jc_j\sum_{i,i'}p_{ij}p_{i'j}(x_{ij}+x_{i'j})^l
+             e^{-(v-a_j)(x_{ij}+x_{i'j})}.
+\end{align*}
+At $l=d-1$ the second sum enters nonpositively, the bounded-site
+terms of the first sum are bounded, and all escaping terms are
+eventually negative. Since $v\ge A$, this bounds
+$\sum_i p_{ij}x_{ij}^{d}e^{-(v_{d-1,j}-a_j)x_{ij}}$ uniformly.
+Consequently for $l\le d-2$ every escaping term in the first sum
+at $v_{lj}$ tends to zero, by at least one spare power of $x_{ij}$.
+The double sum before multiplication by $c_j$ is bounded by the
+same moment estimate and $(x+y)^l\le 2^l(1+x^d+y^d)$.
+Thus at least $d-1$ orders survive at $a$. All other orders
+survive by local convergence to its right. In total at least
+$2k-2$ zeros survive, exceeding $2(k-1)-1$. This proves compactness.
+
+\paragraph{Degree at a repeated node.}
+Use the divided differences in \eqref{eq:dd} with $R_b$ in place
+of $G_\theta$ and nodes in the variable $u$. Deform $b$ from one
+to zero and the nodes to a common $a>0$. Compactness permits a
+single relatively compact open domain for the homotopy.
+At $b=0$ write $p_i=w_i e^{-a x_i}/F(a)$.
+This change of weights is a smooth diffeomorphism at fixed
+positions. The first $2k-1$ derivatives starting at order zero
+of $R_0$ at $a$, after division by $(-1)^l F(a)$ at order $l$,
+are
+\[
+ (l+2)m_l-a m_{l+1},\qquad
+ m_l=\sum_i p_i x_i^l,\qquad 0\le l\le2k-2.
+\]
+Vanishing prescribes moments through order $2k-1$ of the probability
+density $a^2 x e^{-a x}$ on the positive half-line.
+There is exactly one such $k$-site rule. Indeed the monic node
+polynomial must be orthogonal to all polynomials of degree below
+$k$ for this density. Its unique monic orthogonal polynomial has
+$k$ simple positive roots, since otherwise multiplication by the
+product over its positive sign changes contradicts orthogonality.
+Interpolation at the roots and polynomial division give exactness
+through degree $2k-1$, and integrating squares of the Lagrange
+polynomials shows the weights are positive.
+
+The full map from positions and unrestricted weights to moments of
+orders zero through $2k-1$ has invertible Jacobian by Hermite
+interpolation at the distinct sites. Fixing total mass removes
+one coordinate on each side. The displayed recurrence is triangular
+with nonzero diagonal in the remaining moments. Divided-difference
+factorials and the factors $(-1)^lF(a)$ do not change regularity
+at a zero. Hence the degree is one modulo two, and the desired
+law exists at $b=1$. The count gives exact multiplicities.
+
+\paragraph{Equal heights.}
+For the averaged version, retain the divided differences of the
+unreplaced conditions and evaluate the others at their distinct
+interior midpoints. This is an invertible linear recombination of
+the equations at those nodes. At $b=1$ change the latter evaluations
+to evaluations of $M_\mu'(s)$ by the nonzero multiplier
+$-1/(2u^4F(u)^2)$. Its magnitude can be deformed continuously to
+one without changing any zero, and the sign has no effect modulo two.
+Move the point masses to the requested averaging measures as in
+Corollary~\ref{cor:averages}. Each zero average forces an interior
+derivative zero, so the same compactness result applies throughout.
+
+Finally impose stationarity at each of the $k$ prescribed positive
+rates and equal heights by uniform averaging of $M_\mu'$ across
+the $k-1$ gaps. Every forced zero is simple and no others occur.
+The mean diverges at both ends, by $1-F(u)\sim u\int x\dd\mu(x)$
+at zero and exponential decay at infinity. Thus the prescribed
+rates are precisely the global minima. Intervening maxima and the
+derivative bound prove minimality of the site count.
+\hfill$\square$

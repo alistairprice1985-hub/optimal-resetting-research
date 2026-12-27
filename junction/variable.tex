@@ -1,0 +1,410 @@
+\section{A matching construction for prescribed lengths}
+\label{sec:invsquare}
+When the shorter segment shrinks, we move the junction closer
+to the starting point. Measured in units of this new distance,
+the two reflecting segments still have room for a region of
+controlled wave propagation. A speed profile decaying as the
+inverse square of distance gives an optical length growing
+logarithmically with the available space. We choose the profiles
+so that the leading terms of the normalized mean sum to one,
+then correct the remaining path terms by interpolation.
+
+\begin{theorem}\label{thm:invsquare}
+There are absolute constants $C_*,\varepsilon>0$ and $n_0$ with
+the following property. Fix arbitrary finite lengths
+$\ell_1,\ell_2>0$. Put
+\[
+ L=\min(\ell_1,\ell_2),\qquad b=\tfrac12\min(L,1),\qquad c=1-b .
+\]
+For any even $n\ge n_0$, set
+\[
+ X=b\min(n,L/(2b)),\qquad H_X=\log(1+X/b),\qquad
+ B=C_*n^4/H_X^2,\qquad d=\varepsilon H_X/n .
+\]
+Given any $n/2$ distinct points $y_j\in[-1/(4n),1/(4n)]$, put
+$\lambda_j=(1+y_j)/(d(1-y_j))$.
+There is a smooth speed density $1\le w\le1024B/b^2$ on this
+Y-tree, equal to one on the start-to-target path and near both
+attachments, for which the complete set of minimizing rates is
+\[
+ \left\{(\lambda_j^2-1)/B:1\le j\le n/2\right\}.
+\]
+All are positive and nondegenerate. The minimum mean is $4B/(3b)$.
+
+In particular let
+\[
+ D(K,L)=\min\{L,1+\log(1+\min(L,\sqrt K))\},\qquad
+ N(K,L)=K^{1/4}\sqrt{D(K,L)} .
+\]
+Whenever $N(K,L)$ exceeds an absolute threshold, contrast at most
+$K$ permits at least an absolute positive constant times $N(K,L)$
+distinct nondegenerate positive global minima for these lengths.
+Counting zero as well, the attainable number of global minima is
+bounded below by a positive constant times $1+N(K,L)$ for every
+$K\ge1$ and $L>0$.
+\end{theorem}
+
+\begin{proof}
+Choose $\varepsilon$ sufficiently small and subsequently $C_*$
+sufficiently large. Define
+\[
+ a=\frac{b^2+c^2}{6},\qquad
+ \gamma=\frac{a n^2}{B d^2}=\frac{a}{C_*\varepsilon^2}.
+\]
+Since $1/12\le a\le1/6$, $\gamma$ can be made uniformly small
+and then stays bounded away from zero independently of the lengths.
+We always have
+$\log 2\le H_X\le\log(1+n)$ and $\ell_i-X\ge b$.
+All estimates hold for sufficiently large $n$ depending only on
+the fixed constants. Write
+\[
+ z^2=Br,\qquad \lambda=\sqrt{1+z^2},\qquad
+ y=\frac{d\lambda-1}{d\lambda+1},\qquad p=d\lambda .
+\]
+Thus real rates correspond to $1\le\lambda<\infty$.
+When working on a complex $y$-disk we take
+$\lambda=(1+y)/(d(1-y))$ and $r=(\lambda^2-1)/B$.
+We use $V_n$, the parity variation from Section~\ref{sec:optical},
+with a polynomial $U$ of degree less than $n$ in the compact convex set
+\[
+ V_n(U)\le D_0\gamma/n .
+\]
+Here $D_0$ will be fixed absolutely. In particular
+$\|U\|_{\rm coef}:=\sum_j |[y^j]U|\le D_0\gamma$.
+
+\paragraph{A shifted optical response.}
+Take
+\[
+ \kappa_1=2/b,\qquad \kappa_2=2/(3bc),\qquad
+ m=Bbc\kappa_1\kappa_2=4B/(3b).
+\]
+Then $2/3\le b\kappa_i\le2$. We first construct ideal half-line
+admittances
+\begin{equation}\label{eq:invresponse}
+ h_1=\kappa_1(\lambda-1)(1+(1+y)U(y)),\qquad
+ h_2=\kappa_2(\lambda-1).
+\end{equation}
+For arm one set
+\[
+ T(y)=(1-1/\lambda)(1+y)U(y)
+      =\big((1+y)-d(1-y)\big)U(y).
+\]
+For arm two take $T=0$. The coefficient sum of $(1-y^2)U$
+is at most $3V_n(U)$ since the last two coefficients cost at most
+$V_n(U)$ each. Consequently $V_{n+1}(T)\le C D_0\gamma/n$.
+Apply the Laplace estimate \eqref{eq:opticalnorm} and local inverse of
+Section~\ref{sec:optical} at spectral variable $\lambda$ in place
+of $z$ and with the present $d$. They use only the smallness of
+the Laplace norm $O(D_0\gamma)$ and impose no restriction on $nd$.
+Thus, with $a_\lambda,b_\lambda$ denoting the amplitudes of
+Section~\ref{sec:optical} and $k$ real with $\|k\|_1=O(D_0\gamma)$,
+\[
+ (1+T(1))\frac{a_\lambda(0)-b_\lambda(0)}
+                   {a_\lambda(0)+b_\lambda(0)}
+ =1+T(y),\qquad \Rea\lambda>0 .
+\]
+We retain the integrable $k$ for now. Put
+\[
+ u_\lambda(s)=e^{-\lambda s}(a_\lambda+b_\lambda)(s),\qquad
+ v_\lambda(s)=\lambda e^{-\lambda s}(a_\lambda-b_\lambda)(s).
+\]
+Then $u_\lambda'=k u_\lambda-v_\lambda$,
+$v_\lambda'=-\lambda^2 u_\lambda-k v_\lambda$ almost everywhere.
+The amplitude estimates give
+$u_\lambda(s)=e^{-\lambda s}(1+O(D_0\gamma))$ and
+$v_\lambda(s)=\lambda e^{-\lambda s}(1+O(D_0\gamma))$ uniformly.
+For arm $i$ define
+\[
+ \sigma(s)=\kappa_i(1+T(1))\left(\frac{u_1(s)}{u_1(0)}\right)^2,
+ \qquad x(s)=\int_0^s\frac{\dd t}{\sigma(t)},\qquad
+ w(x(s))=B\sigma(s)^2.
+\]
+In these formulas the subscript $1$ on $u$ denotes $\lambda=1$.
+In particular $\sigma(s)=\kappa_i e^{-2s}(1+O(D_0\gamma))$ and
+we may assume $\tfrac12 e^{-2s}\le b\sigma(s)\le4e^{-2s}$. Thus
+\begin{equation}\label{eq:invdensity}
+ \frac{e^{2s}-1}{8}\le\frac{x(s)}b\le e^{2s}-1,\qquad
+ \frac1{4(1+8x/b)^2}\le\frac{b^2w(x)}B\le\frac{16}{(1+x/b)^2}.
+\end{equation}
+
+The solution normalized at the left end is
+$f(x(s))=u_\lambda(s)u_1(0)/(u_1(s)u_\lambda(0))$.
+Indeed the derivative of $u_\lambda v_1-v_\lambda u_1$ is
+$(\lambda^2-1)u_\lambda u_1$, so $f_{xx}=z^2\sigma^2 f$ by the
+change of variable. Its negative initial derivative is
+\[
+ \kappa_i(1+T(1))
+ \left(\frac{v_\lambda(0)}{u_\lambda(0)}
+               -\frac{v_1(0)}{u_1(0)}\right)
+ =\kappa_i\big(\lambda(1+T(y))-1\big)
+\]
+since $T$ vanishes at the point corresponding to $\lambda=1$.
+This proves \eqref{eq:invresponse}. For real $\lambda>1$ this is a
+positive decaying solution, and at $\lambda=1$ it is the constant one.
+
+\paragraph{Finite reflecting arms.}
+On arm $i$ keep the profile through $x=X$ and append a terminal
+segment $[X,\ell_i]$ of density $1024B/b^2$ with reflecting endpoint.
+For all real $r>0$ this can only increase the admittance.
+Indeed, the ideal tail beginning at $X$ has input admittance at
+most $b^{-1}\min(16 z^2,4z)$ for $z=\sqrt{Br}$. To obtain the
+first bound, normalize its positive decaying solution to one at
+$X$ and integrate $f_{xx}=z^2(w/B) f$ using $0<f\le1$ and
+$\int_X^\infty (w/B)\dd x\le16/b$ by \eqref{eq:invdensity}.
+Its derivative tends to zero by convexity and decay.
+For the second bound compare to $g(x)=\exp(-4z(x-X)/b)$.
+Since $(f'g-fg')'\le0$ and the Wronskian tends to zero,
+$f'(X)\ge-4z/b$. The actual terminal admittance satisfies
+\[
+ \frac{32z}b\tanh\left(\frac{32z(\ell_i-X)}b\right)
+ \ \ge\ \frac{16z}b\min(32z,1)
+ \ \ge\ \frac1b\min(16z^2,4z).
+\]
+By the Wronskian identity, the admittance difference at zero
+equals the difference at $X$ times the two positive values at $X$
+of the solutions normalized at zero.
+
+We next estimate the change in $b h_i$ due to this finite
+termination on $|y|\le1/3$. Here
+$|\arg\lambda|\le 2\arctan(1/3)<\pi/4$,
+$\Rea\lambda\ge1/(2d)$ and $\Rea(z^2)>0$ for large $n$.
+The square root $z$ of $\lambda^2-1$ with positive real part
+satisfies $\Rea z\to\infty$ uniformly there.
+Write $f_I,f_F$ for the ideal and finite solutions on $[0,X]$,
+both normalized to one at zero. We have $|f_F|\le1$, since
+$(|f_F|^2)''=2|f_F'|^2+2\Rea(r)w|f_F|^2\ge0$ and the derivative
+of $|f_F|^2$ vanishes at the reflecting end.
+The terminal admittance formula gives $b|f_F'(X)|\le64|z|$,
+using $\ell_i-X\ge b$.
+The amplitude estimates and \eqref{eq:invdensity} give
+\[
+ |f_I(X)|+b|f_I'(X)|
+ \le C(1+|\lambda|)\exp\big(-(\Rea\lambda-1)s(X)\big),\qquad
+ s(X)\ge H_X/2 .
+\]
+Thus $(\Rea\lambda-1)s(X)\ge n/(8\varepsilon)$ for large $n$.
+Since the equations agree on $[0,X]$, the Wronskian identity gives
+\[
+ b|h_F-h_I|
+ =b|(f'_I f_F-f_I f'_F)(X)|
+ \le b|f'_I(X)|+64|z||f_I(X)|\le e^{-100n}.
+\]
+The polynomial factors in $n$ are absorbed by the choice of
+$\varepsilon$. This bound is uniform even as $b$ tends to zero.
+
+At this point the finite profiles are bounded below by
+$B/(4b^2(1+8n)^2)>1$ and above by $1024B/b^2$. Smooth them and
+change them to one near zero, continuously over the parameter set,
+so the normalized mean $M/m$ changes by at most $e^{-100n}$ on
+$|y|\le1/3$ and on $0\le r\le B/b$. These compact sets suffice.
+For fixed $n,\ell_1,\ell_2$, continuous
+dependence of $k$ in $L^1$ and the amplitude formulas give continuous
+dependence of $\sigma$ uniformly on bounded optical intervals.
+The coordinate inverses then depend continuously on compact physical
+intervals since $\sigma$ is bounded above and away from zero there.
+Hence the profiles form a compact set in $L^1[0,\ell_i]$. Extend by
+the constant one outside, convolve with a common smooth nonnegative
+approximate identity of compact support and apply a common smooth
+cutoff to the difference from one near zero. These operations
+preserve the bounds and converge uniformly in the $L^1$ metric on
+the compact family. The transfer integral equation gives uniform
+continuity of its entries on these spectral compact sets by
+Gronwall's inequality, including the divided entry $E_i^{\rm a}/r$
+at zero. The reflecting denominators do not vanish there by the
+energy identity, hence stay uniformly away from zero by compactness.
+This justifies the asserted smoothing accuracy without any derivative
+bound on the speed density.
+
+\paragraph{The ideal objective.}
+Write $\mathcal M=M/m$ for the smoothed finite objective and
+$\mathcal M_\infty$ for its ideal counterpart. For a unit-speed
+path put $S_u=\sinh(u\sqrt r)/\sqrt r$ and $C_u=\cosh(u\sqrt r)$.
+Then
+\[
+ P=(C_1-1)/r,\qquad S=S_1,\qquad V=C_b S_c,\qquad
+ A=W/(bc)=(S_b/b)(S_c/c)
+\]
+with removable values taken at zero. For arbitrary admittances set
+$H_i=h_i/\kappa_i$. The transfer identity gives
+\[
+ \frac{M}{m}=\frac Pm+
+ \frac{\tfrac32 S H_1+\tfrac12(V/c)H_2+A H_1H_2}{z^2}.
+\]
+In particular the exponentially small errors in $b h_i$ on
+$|y|\le1/3$ cause at most a polynomial in $n$ times $e^{-100n}$
+error here, since $b\kappa_i\ge2/3$, $|z|\to\infty$ uniformly
+and $|H_i|=O(1+|\lambda|)$ for the ideal solutions. All path
+factors $P,S,V/c,A$ are uniformly bounded for $|r|\le1$.
+
+Substituting \eqref{eq:invresponse} gives
+\begin{align*}
+ \mathcal M_\infty &=
+ \frac{P}{m}
+ +\frac{A(\lambda-1)+(3/2)S+(1/2)V/c}{\lambda+1}
+ +D_1(1+y)U(y),\\
+ D_1&=\frac{A(\lambda-1)+(3/2)S}{\lambda+1}.
+\end{align*}
+Thus $\mathcal M_\infty=1+D_1(1+y)(G+U)$ for a function $G$
+independent of $U$.
+
+Take $\alpha=\min(1/4,\varepsilon\log(2)/4)$, so
+$d\ge4\alpha/n$. Work on $|y|\le R_n=1-\alpha/n$ and
+on real $d\le p\le A_0 n$ with $A_0>1$ fixed later.
+Constants below may depend on $\varepsilon$ and $A_0$.
+Since $|p|\le\max(2/\alpha,A_0)n$, we have $|r|=O(\gamma)$.
+Uniformly over the path lengths,
+\[
+ A=1+ar+O(r^2),\qquad S=1+O(r),\qquad V/c=1+O(r),\qquad
+ D_1=\frac{\lambda+1/2}{\lambda+1}+O(r).
+\]
+Thus $D_1$ is bounded away from zero for small $\gamma$ since
+$\Rea\lambda>0$, and it is positive on the real interval.
+We obtain
+\begin{align}
+ G(y)&=\frac{\gamma}{n^2}J(y)+E(y),\qquad
+ J(y)=\frac{1+y}{(1-y)^2}, \label{eq:invmain}\\
+ |E(y)|&\le C\left(
+ \frac{\gamma^2}{n^4|1-y|^4}
+ +\frac{\gamma d}{n^2|1-y|}
+ +\frac{\gamma d^2}{n^2|1+y|}\right).\label{eq:inverror}
+\end{align}
+Indeed
+\[
+ D_1(1+y)G=
+ \frac Pm+\frac{(A-1)(\lambda-1)+\tfrac32(S-1)
+                   +\tfrac12(V/c-1)}{\lambda+1}.
+\]
+The ratio $(\lambda-1)/((\lambda+1)D_1)$ equals
+$1+O((1+|\lambda|)^{-1}+|r|)$, since
+$|1+\lambda|\ge(1+|\lambda|)/\sqrt2$.
+Using $1/m\le 1/B$ yields
+\[
+ (1+y)G=\frac{a\lambda^2}{B}
+    +O\left(\frac{|\lambda|^4}{B^2}+\frac{1+|\lambda|}{B}\right),
+\]
+which gives the two estimates by $\lambda=(1+y)/(d(1-y))$.
+
+\paragraph{Exact interpolation.}
+Let $Q(y)=\prod_j (y-y_j)^2$ and $\Pi$ be the degree less than $n$
+Hermite projection matching values and first derivatives at the nodes.
+Cancellation of the two principal terms gives
+\[
+ \frac{J-\Pi J}{Q}
+ =\frac1{Q(1)}\left(\frac{2}{(1-y)^2}
+ +\frac{2Q'(1)/Q(1)-1}{1-y}\right)
+ \ge \frac{c_1 n}{1-y}\quad (-1<y<1).
+\]
+Here $Q(1)$ is bounded above and below by absolute positive constants
+and $Q'(1)/Q(1)\ge n/(1+1/(4n))$.
+Multiplication by $1-y^2$ and expansion through degree $n-1$ give
+$V_n(\Pi J)\le C_0 n$, since $\|Q\|_{\rm coef}\le e^{1/4}$
+and the remaining simple pole has bounded coefficient.
+
+On $|y|=R_n$ the estimates in \eqref{eq:inverror} give
+\[
+ \|E\|_1\le C\gamma^2/n,\qquad
+ \|(1-y^2)E\|_2\le C\gamma^2/n^{3/2}
+\]
+with arc length measure. Indeed the first term uses the integrals
+of $|1-y|^{-4}$ and $|1-y|^{-6}$, of orders $n^3$ and $n^5$,
+respectively. The last two terms cost $O(\gamma d\log n/n^2)$
+and $O(\gamma d/n^2)$ in the respective estimates, negligible
+for large $n$ uniformly over the allowed $\gamma$. The bounds in
+\eqref{eq:projection} apply since $R_n^{-n}=O(1)$ and
+$|Q|\ge (1-(\alpha+1/4)/n)^n\ge1/2$ on this circle. They give
+\[
+ V_n(\Pi E)\le C\big(\|E\|_1+\sqrt n\|(1-y^2)E\|_2\big)
+ \le C\gamma^2/n .
+\]
+For real $0\le y\le1-1/n$ we have $R_n-y\ge(1-y)/2$,
+so the Cauchy remainder formula gives
+$|(E-\Pi E)/Q|\le C\gamma^2/(n(1-y))$.
+For $y>1-1/n$ on our real interval, the same estimate follows
+from $|Q|\ge(1-5/(4n))^n$, $|\Pi E|\le n V_n(\Pi E)$ and
+\eqref{eq:inverror}, since there $1-y\ge c_{A_0}/n$.
+For negative real $y$ in the specified interval we have
+$1+y=2p/(1+p)\ge d\ge4\alpha/n$.
+In particular $R_n-|y|\ge3\alpha/n$. In the remainder integral
+\[
+ \frac{E(y)-\Pi E(y)}{Q(y)}
+ =\frac1{2\pi i}\int_{|s|=R_n}\frac{E(s)}{Q(s)(s-y)}\dd s
+\]
+the portion $\Rea s\ge1/2$ costs $O(\gamma^2/n)$ using the
+$L^1$ estimate and $|Q(s)|\ge1/2$. On the other portion
+the supremum of $|E|$ is at most
+$C(\gamma^2/n^4+\gamma d/n^2+\gamma d^2/n)$.
+The integral of $1/|s-y|$ is $O(\log n)$, giving the same bound.
+Thus on the full real interval
+\begin{equation}\label{eq:invpositive}
+ (G-\Pi G)/Q\ge c'\gamma/(n(1-y))
+\end{equation}
+for sufficiently small $\gamma$.
+
+Let $F_*=(\mathcal M-\mathcal M_\infty)/(D_1(1+y))$.
+This is holomorphic on $|y|\le1/3$ and is bounded by $e^{-90n}$
+there by the finite-termination and smoothing estimates.
+On this circle $|Q|\ge(1/3-1/(4n))^n$.
+The interpolation formula therefore bounds all coefficients of
+$\Pi F_*$ and the modulus of $(F_*-\Pi F_*)/Q$ on $|y|\le1/4$
+by $e^{-80n}$. On the whole specified real interval the finite
+termination can only increase the mean by positivity of the
+transfer coefficients, and $1+y\ge d$. Thus $F_*\ge-e^{-90n}$
+there, since the interval has $r\le B/b$.
+
+Fix $D_0>2C_0+1$ and then $A_0$ as in the next paragraph.
+For sufficiently small $\gamma$ and large $n$ the continuous map
+$U\mapsto-\Pi(G+F_*)$ preserves $V_n(U)\le D_0\gamma/n$.
+At a Brouwer fixed point
+\[
+ \mathcal M-1=D_1(1+y)
+ \big(G-\Pi G+F_*-\Pi F_*\big).
+\]
+For real $|y|\le1/4$ the quotient by $Q$ of the expression in parentheses
+is positive by \eqref{eq:invpositive}. On the remaining real points
+of the specified interval, $Q\ge(1/4-1/(4n))^n$ and
+$F_*-\Pi F_*\ge-e^{-70n}$, so positivity holds there too.
+This proves strict excess except at the prescribed double contacts.
+Indeed the nodes lie in the real interval for large $n$ since
+$p=(1+y)/(1-y)$ there tends uniformly to one on the node set.
+The quotient by $Q$ is strictly positive at each node as well.
+As the nodes are distinct and the coordinate change has positive
+derivative there, the minima are nondegenerate.
+
+\paragraph{High rates.}
+For $p>A_0 n$ we have $r\ge 3A_0^2\gamma$ for large $n$ since
+$a\le1/6$. The factor $1+(1+y)U$ lies between $1-2D_0\gamma$ and
+$1+2D_0\gamma$. With $U=0$ the ideal expression has
+$A\ge1+r/12$, $S\ge1$, $V/c\ge1$, and
+$(\lambda-1)/(\lambda+1)\ge1/2$ in this range.
+By positivity of each term in the transfer formula,
+\[
+ \mathcal M_\infty\ge(1-2D_0\gamma)(1+r/24).
+\]
+Choose $A_0^2\ge32(D_0+1)$ and then take $\gamma$ so small that
+$2D_0\gamma\le1/2$. The resulting surplus is at least $\gamma$
+and survives termination and smoothing for $r\le B/b$.
+For $r\ge B/b$, the actual finite tree satisfies
+$M/m\ge P/m\ge b r^2/(960B)\ge B/(960b)>1$
+by the positive series for $P$. At every node $\mathcal M=1$,
+giving minimum mean $m=4B/(3b)$.
+
+\paragraph{Conversion to a contrast budget.}
+Choose the largest even $n\le \delta N(K,L)$ for a small fixed
+absolute $\delta>0$. Assume $N(K,L)$ sufficiently large so that
+$n\ge n_0$ and $n\ge\delta N(K,L)/2$.
+If $L\le1$, then $D(K,L)=L$, $b=L/2$ and $H_X=\log 2$.
+Consequently
+\[
+ 1024B/b^2\le4096 C_*\delta^4 K/(\log2)^2 .
+\]
+If $L\ge1$, then $b=1/2$, $D(K,L)\ge1$ and $K$ is sufficiently
+large for $n\ge K^{1/5}$, since $D(K,L)\le1+\log(1+\sqrt K)$.
+Thus $H_X=\log(1+\min(n,L))\ge c_0 D(K,L)$ for an absolute
+$c_0>0$. Indeed $\log(1+n)\ge(\log K)/5$ and
+$\log(1+L)\ge\log 2$.
+Hence $1024B/b^2\le4096 C_*\delta^4 K/c_0^2$.
+Fix $\delta$ small enough that both bounds are at most $K$.
+This proves the assertion for large $N(K,L)$. For bounded $N(K,L)$
+the unit density gives a continuous mean with $M(r)\ge P(r)\to\infty$
+as $r\to\infty$, so at least one global minimum exists.
+\end{proof}
