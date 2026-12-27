@@ -20,9 +20,8 @@ the entire underlying search fixed and increase $C$. Count a cost
 at which $q$ distinct rates tie for the optimum with weight $q-1$.
 For an absorbing Markov chain with $N$ transient states the total
 over positive costs is at most $\lfloor(N-1)/2\rfloor$.
-For Brownian search on the half-line with $n$ possible launch
-distances it is at most $n-1$. Both bounds are sharp with every
-switching cost prescribed in advance, including repetitions.
+The bound is sharp with every switching cost prescribed in
+advance, including repetitions.
 A reversible path needs exactly $2k+1$ states for $k$ copies,
 or $2k+2$ if all tied rates must be positive. A second construction
 achieves these counts with a fixed starting state and positive
@@ -31,11 +30,16 @@ all the desired tied rates as well. Across distinct costs we
 characterize which pairs of optimal rates are compatible and
 determine the minimum state count for two observations. Three
 Brownian sites suffice for every compatible pair and can be
-necessary. The prescribed switching costs can also be attained
-with smooth Brownian launch densities. We prove the upper
-bounds by controlling inflections of the reciprocal mean via
-Newton's inequalities for a conservative generator and a
-Laplace-transform identity for Brownian motion.
+necessary. We use Newton's inequalities for a conservative
+generator to bound inflections of the reciprocal mean. For
+comparison we give alternative proofs of the known sharp
+$n-1$ bound for $n$ Brownian launch distances and the
+corresponding prescription of waits, including a direct
+extension to repetitions.
+In a renewal model of enzyme turnover, these switches correspond
+to ties in the optimal unbinding rate as substrate concentration
+varies. Detailed balance of binding and internal motion rules
+them out for a common unbinding rate.
 \end{abstract}
 
 \section{The question}
@@ -69,9 +73,21 @@ work proves ordering of global optima, finiteness of the set of
 tie costs and eventual uniqueness, and constructs a smooth law
 with one positive switching cost. The supporting-line argument
 and the use of curvature between contacts also appear there.
-We ask for the maximum total number of switches as a function
-of the number of states or of launch sites, and whether the
-costs of those switches can be fixed in advance. This is a
+He and Bai \cite{hebai} report a switch between two strictly
+positive rates in an absorbing interval with distinct initial
+and reset positions. Here the initial and reset laws coincide.
+
+For half-line Brownian search, the earlier distributed-resetting
+manuscript \cite{distributed} gives a stronger count than the
+one needed here. Its Theorem~1 includes zero cost and weights
+each optimal contact of order $2h$ by $h$ before subtracting
+one per cost. Its Theorem~3 prescribes all distinct positive
+switching costs for atomic and smooth launch laws. As explained
+below, its proof also gives repeated costs. We include this case
+for comparison and to give another construction.
+
+Our main question is how many switches are possible on a finite
+chain and whether their costs can be fixed in advance. This is a
 different prescription from fixing optimal \emph{rates} at
 a single cost as in the tree construction of Cao and Xiao
 \cite{cao}.
@@ -89,7 +105,8 @@ path of $2k+1$ transient states with reversible internal
 transitions, killing at one end and a strictly positive starting law.
 If every rate in every tie must be positive, the minimum number
 of transient states is $2k+2$, again attainable on such a path.
-\item For Brownian motion of generator $\partial_{xx}$ on
+\item \emph{Brownian comparison \cite{distributed}.}
+For Brownian motion of generator $\partial_{xx}$ on
 $(0,\infty)$ killed at zero, with a launch law on $n$ distinct
 positive sites, the multiset has size at most $n-1$.
 Any nonempty multiset of $k$ positive real numbers occurs
@@ -149,6 +166,62 @@ those counts provides a second observable for a simulation or
 controlled experiment. This prediction assumes that the waiting
 period suspends the reset clock and leaves the next launch law
 unchanged.
+
+\paragraph{Optimal unbinding in a renewal model.}
+The correspondence between restart and enzyme turnover is established
+in \cite{reuveni,rotbart}. Let $T$ denote the catalytic time in the
+absence of unbinding. Assume independent unbinding at a common
+rate $r$ in all bound conformations and a fresh start after each
+binding. At fixed substrate concentration $s>0$ take a mean binding
+time $C=1/(k_{\rm on}s)$, with $k_{\rm on}>0$. A turnover cycle starts
+free, so it includes one additional binding wait. In the notation
+of \cite[Eq.~(2)]{rotbart} the turnover rate satisfies
+\[
+ k_{\rm turn}^{-1}
+ =\frac{C+(1-F(r))/r}{F(r)}=C+M_C(r).
+\]
+Thus maximizing turnover gives exactly the same set of rates.
+For $N$ transient bound conformations the first part of
+Theorem~\ref{thm:main} bounds the total multiplicity of ties as
+$s$ varies, excluding the free state from $N$. It also prescribes
+any desired positive concentrations $s_j$ by taking costs
+$1/(k_{\rm on}s_j)$ in the unrestricted renewal model.
+This concerns global ties across concentrations. The stationarity
+equation of \cite[Eq.~(3)]{rotbart} concerns extrema at a given
+mean binding time.
+
+\paragraph{A restriction imposed by detailed balance.}
+The distinction between reversible internal motion and reversible
+binding matters here \cite{berezhkovskii}. Suppose the transitions
+between a single free state and bound states have rates $p_i/C$
+out and $r$ back, where $p$ is a positive probability vector.
+If these transitions and the internal motion together satisfy
+detailed balance with product formation suppressed at some $r>0$,
+then the equilibrium weights of the bound states are proportional
+to $p_i$, by balance with the free state. Thus the internal
+generator is reversible for $p$. Adding diagonal killing for product
+formation gives a transient generator $Q$ still self-adjoint in
+$L^2(p)$. By spectral decomposition,
+\[
+ \Pr(T>t)=\langle\mathbf 1,e^{tQ}\mathbf 1\rangle_p
+ =\sum_j w_j e^{-\lambda_j t},
+ \qquad w_j>0,\quad \sum_j w_j=1,\quad\lambda_j>0,
+\]
+where equal modes are combined and zero weights omitted.
+Put $D_m=\sum_j w_j(r+\lambda_j)^{-m}$. Integration gives
+$(1-F(r))/r=D_1$, so $U=1/D_1-r$ and
+\[
+ U''=\frac{2(D_2^2-D_1D_3)}{D_1^3}.
+\]
+With two or more modes this is strictly negative by Cauchy--Schwarz.
+Two distinct maximizers of $U/(1+Cr)$ would then give a strictly
+larger value between them. With one mode $U$ is constant and
+zero is uniquely optimal for $C>0$. Hence no tie is possible.
+In particular, the three-state example has symmetric internal
+motion but a nonuniform launch law. Its sharp behavior cannot
+be inferred for an equilibrium binding system of this kind.
+The calculation assumes that varying $s$ or $r$ leaves the
+catalytic dynamics and binding probabilities fixed.
 
 \section{Inflections and supporting lines}
 
@@ -258,6 +331,10 @@ not automatically preserve coefficient log-concavity.
 \input{dimension}
 
 \section{The Brownian bound}
+
+For an alternative proof of the counting consequence of
+\cite[Theorem~1]{distributed}, we study the curvature of the
+reciprocal mean directly in the rate coordinate.
 
 Put $s=\sqrt r$, $f(s)=F(s^2)=\int e^{-s x}\dd\mu(x)$ for the
 launch law $\mu$. This is the standard hitting transform from
@@ -488,6 +565,28 @@ additional ties. This proves the positive-rate assertion.
 
 \subsection{A Brownian launch law with one new site per switch}
 
+\paragraph{Repeated costs in the earlier construction.}
+In \cite[Section~4, Eq.~(12)]{distributed} the equations for
+adjacent branch values have a nonsingular parameter Jacobian
+at the vector of zero costs, together with the zero-cost
+stationarity equations. The implicit function theorem therefore
+allows all small ordered costs $0<d_1\le\cdots\le d_{m-1}$,
+including coincidences. Label the $m$ persisting minima in
+decreasing rate order and write $V_i$ for their values.
+Each $V_i-V_{i+1}$ increases strictly with cost, by the reset
+counts, and vanishes at $d_i$. For a maximal block
+$d_i=\cdots=d_j$, preceding differences are positive and
+following differences negative at that cost. Precisely branches
+$i,\ldots,j+1$ are therefore globally minimal there.
+They use $j-i+1$ units of the bound, saturating it after summing
+over blocks. The smoothing argument there uses persistence of
+the same branches, nondegeneracy and uniqueness outside the
+small-cost interval, and uniform large-cost control. None
+requires strict separation of the entries within a block.
+Rescaling then gives arbitrary waits. Thus repetitions follow
+directly from that proof.
+
+\paragraph{An alternative construction with separated sites.}
 Use a large $R$ and $a_i=R^{i-k-1}$ for $0\le i\le k$.
 Place the sites at $x_i=1/\sqrt{a_i}$. Let
 \[
@@ -646,6 +745,17 @@ checks. The internal reviews are AI-assisted. Human peer review
 and priority remain unconfirmed.
 
 \begin{thebibliography}{99}
+\bibitem{reuveni} S. Reuveni, M. Urbakh and J. Klafter,
+Role of substrate unbinding in Michaelis--Menten enzymatic reactions,
+\href{https://doi.org/10.1073/pnas.1318122111}{Proc.\ Natl.\ Acad.\ Sci.\ USA \textbf{111}, 4391--4396 (2014)}.
+\bibitem{rotbart} T. Rotbart, S. Reuveni and M. Urbakh,
+Michaelis--Menten reaction scheme as a unified approach towards
+the optimal restart problem,
+\href{https://doi.org/10.1103/PhysRevE.92.060101}{Phys.\ Rev.\ E \textbf{92}, 060101 (2015)}.
+\bibitem{berezhkovskii} A. M. Berezhkovskii, A. Szabo, T. Rotbart,
+M. Urbakh and A. B. Kolomeisky,
+Dependence of the enzymatic velocity on the substrate dissociation rate,
+\href{https://doi.org/10.1021/acs.jpcb.6b09055}{J.\ Phys.\ Chem.\ B \textbf{121}, 3437--3442 (2017)}.
 \bibitem{pal} A. Pal and S. Reuveni, First Passage under Restart,
 \href{https://doi.org/10.1103/PhysRevLett.118.030603}{Phys.\ Rev.\ Lett.\ \textbf{118}, 030603 (2017)}.
 \bibitem{evans} M. R. Evans and S. N. Majumdar, Effects of refractory period on stochastic resetting,
@@ -663,6 +773,13 @@ Minimizing the Profligacy of Searches with Reset,
 \href{https://doi.org/10.1103/b15f-47qw}{Phys.\ Rev.\ E (2025)}.
 \bibitem{he} Z. He, Optimal distributed resetting with a refractory cost,
 \href{https://doi.org/10.5281/zenodo.24805510}{Zenodo preprint (2026)}.
+\bibitem{hebai} X. He and C. Bai, Global phase boundaries,
+cube-root criticality, and switching between two positive optimal
+resetting rates in one-dimensional Brownian escape,
+\href{https://github.com/hxttty/brownian-reset-escape/blob/3e92ede7/README.md}{repository summary (2026)}.
+\bibitem{distributed} \emph{Sharp bounds and inverse design for
+optimal rates in distributed resetting}, unsigned manuscript,
+\href{https://github.com/fancy13513/distributed-resetting/blob/b62dc3c258be0ce8ee1016e0d08ea2fa18cfe31e/paper/en.typ}{GitHub, fancy13513/distributed-resetting (12 December 2026)}.
 \bibitem{cao} X. Cao and W. Xiao, One Junction Suffices for Arbitrarily Many Optimal Resetting Rates,
 \href{https://doi.org/10.5281/zenodo.25275331}{Zenodo preprint (2026)}.
 \bibitem{holtz} O. Holtz, $M$-matrices satisfy Newton's inequalities,

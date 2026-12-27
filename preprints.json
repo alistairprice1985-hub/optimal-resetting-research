@@ -1,0 +1,27 @@
+[
+  {
+    "pdf": "junction/junction.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.optimal-resetting-rates-y-shaped-diffusion",
+    "sha256": "852580c6087178564032668ac0dea64636f2a85e430059861820e11859a18d18"
+  },
+  {
+    "pdf": "restart/physics.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.poisson-restart-fixed-generator",
+    "sha256": "2c14ff4c5ea1bb543cee1eeccdd6272414bc85c697c95fc84fb6fb6257528342"
+  },
+  {
+    "pdf": "switches/switches.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.optimal-restart-waiting-cost-switches",
+    "sha256": "50d52e88a78915eec13a2622ed262d47f491d0d26433ce81379b0b3bf80fbdca"
+  },
+  {
+    "pdf": "interval/interval.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.reset-locations-optimal-rates-first-passage",
+    "sha256": "0c7925bb4e97e3953e2989f562f45c238948163407f97922fade54abe9c31c05"
+  },
+  {
+    "pdf": "infinite/domains.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.brownian-exit-resetting-rates",
+    "sha256": "4f62b2e35cd2655ffe7d4b7bbe5c6fd4f7a5b688c07da692844360f66dbbfb79"
+  }
+]

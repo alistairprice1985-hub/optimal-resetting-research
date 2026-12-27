@@ -25,8 +25,8 @@ sampling from one common law. For any $k$ distinct positive numbers,
 exactly $k$ reset locations are necessary and sufficient to make these
 the complete set of Poisson rates minimizing the mean time to absorption.
 Including zero among the minimizers costs one additional location.
-The diffusion coefficients are fixed in advance. The same sharp
-count for positive rates holds on the Brownian half-line. On the compact interval, a law
+The diffusion coefficients are fixed in advance. On the Brownian half-line, prescribed equal minima are known.
+We treat the complete stationary set there as well. On the compact interval, a law
 with $n$ interior locations and $e$ locations at the reflector allows
 at most $2n+e-1$ stationary points, counted with multiplicity.
 Every multiset of that size can be realized on the interval. The proof uses a
@@ -100,6 +100,11 @@ He \cite{circle,cost} describes a two-site problem on a circle
 and a half-line model with a waiting cost per reset.
 Our optimization variable is the clock rate for a given law. We
 choose that law to prescribe the set of optimizers.
+On the Brownian half-line, \cite{span,distributed} already give
+sharp counts and \cite[Theorem~2]{distributed} gives unique inverse
+design for saturated even contacts. Our principal results concern
+the compact reflected interval with fixed, possibly variable
+diffusion coefficients.
 The distinction from the single-point problem in \cite{cao} is
 essential. He \cite{he} also gives conditions for a unique optimum
 with instantaneous return to a fixed point on an interval.
@@ -652,6 +657,17 @@ initiated and published by youzibig,
 \bibitem{huy} D. Huybrechs, On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions, Section 2, \href{https://arxiv.org/abs/1710.11244}{arXiv:1710.11244}.
 \bibitem{degree} J. Milnor, \emph{Topology from the Differentiable Viewpoint}, University Press of Virginia, 1965, sections on degree modulo two and Brouwer degree.
 \bibitem{deboor} C. de Boor, Divided differences, Surveys in Approximation Theory \textbf{1} (2005), \href{https://arxiv.org/abs/math/0502036}{arXiv:math/0502036}.
+\bibitem{distributed} fancy13513 (repository owner),
+\emph{Sharp bounds and inverse design for optimal rates in distributed
+resetting}, Theorems 1--3,
+\href{https://github.com/fancy13513/distributed-resetting/blob/b62dc3c258be0ce8ee1016e0d08ea2fa18cfe31e/paper/en.typ}{GitHub manuscript},
+commit b62dc3c, 12 December 2026 (UTC), AI-assisted research draft.
+\bibitem{span} Aoireumhal (repository owner), \emph{The spatial cost of
+coexisting optimal Brownian resetting rates}, Secs.~1 and 3,
+\href{https://github.com/Aoireumhal/brownian-resetting-span/blob/f90636f46f60d43602965cb105fcf2d56817e8e8/paper/proof.en.md}{GitHub manuscript}, and
+\emph{The Sharp Spatial Span for Multiple Optimal Brownian Resetting Rates},
+\href{https://github.com/Aoireumhal/brownian-resetting-span/blob/f90636f46f60d43602965cb105fcf2d56817e8e8/paper/asymptotics/brownian-span-asymptotics.tex}{supplement},
+commit f90636f, 2 December 2026. Both disclose OpenAI Codex contributions.
 \bibitem{domains} AI utilising a research process developed by Alistair
 David Bates Price, Prescribing optimal and stationary resetting rates for
 Brownian exit on a fixed bounded domain, companion manuscript.

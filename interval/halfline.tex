@@ -12,16 +12,39 @@ This is the free distributed-resetting objective in
 initial law already exhibits a jump in the optimizing rate
 \cite{two}, Eq.~(12) and Fig.~6.
 
+For precisely this model, the spatial span study \cite{span}
+proves that $k$ sites allow at most $k$ global minima and realizes
+that count for every $k$. It bounds the ratio of the farthest
+to the nearest site, and its supplement splits high-order contacts
+locally. A second manuscript \cite[Theorem~2]{distributed} already
+proves existence and uniqueness for arbitrary prescribed global
+minima with positive even contact orders summing to $2k$.
+Its spectral parameter is our $u$. It also gives nonsingularity,
+local continuation to positive waits and, in Theorem~3, a separate
+prescription of switching costs.
+
+We consider the different data of \emph{all} stationary points.
+For instance, two prescribed equal minima force an intervening
+maximum whose position is then determined by uniqueness.
+Here one can prescribe the maximum too, if the equal-height
+requirement is dropped. Even-order zeros of the derivative need
+not be extrema at all. We impose no span bound.
+
 \begin{theorem}[Half-line prescription]\label{thm:halfline}
 For a probability on $k\ge1$ distinct positive finite sites,
 $M_\mu'$ has at most $2k-1$ positive zeros counted with multiplicity.
 Every multiset of $2k-1$ positive zeros is attainable exactly.
 The averaged replacements of Corollary~\ref{cor:averages} are also
 possible for intervals contained in $(0,\infty)$.
-In particular, every set of $k$ distinct positive rates can be
-prescribed as the entire set of global minima, all nondegenerate,
-with exactly $k$ sites, and fewer sites cannot suffice.
 \end{theorem}
+
+The upper bound also follows from the weighted Rolle argument
+in the proof of \cite[Theorem~1]{distributed}. In their notation
+apply the paired operators to $g$ and $\phi$ themselves instead
+of $-g'$ and $-\phi'$. The denominator has positive exponential
+coefficients and the final positive integral uses $w(t)$ instead
+of $t w(t)$. We give a proof covering the auxiliary laws needed
+to attain arbitrary stationary multisets.
 
 \paragraph{Counting zeros.}
 For $0\le b\le1$ consider
@@ -149,7 +172,7 @@ factorials and the factors $(-1)^lF(a)$ do not change regularity
 at a zero. Hence the degree is one modulo two, and the desired
 law exists at $b=1$. The count gives exact multiplicities.
 
-\paragraph{Equal heights.}
+\paragraph{Averaged constraints.}
 For the averaged version, retain the divided differences of the
 unreplaced conditions and evaluate the others at their distinct
 interior midpoints. This is an invertible linear recombination of
@@ -161,7 +184,9 @@ Move the point masses to the requested averaging measures as in
 Corollary~\ref{cor:averages}. Each zero average forces an interior
 derivative zero, so the same compactness result applies throughout.
 
-Finally impose stationarity at each of the $k$ prescribed positive
+As a check, recover the double-contact case of
+\cite[Theorem~2]{distributed} without its uniqueness conclusion.
+Impose stationarity at each of the $k$ prescribed positive
 rates and equal heights by uniform averaging of $M_\mu'$ across
 the $k-1$ gaps. Every forced zero is simple and no others occur.
 The mean diverges at both ends, by $1-F(u)\sim u\int x\dd\mu(x)$

@@ -29,7 +29,7 @@ Four SymPy checks passed in this review. Run them from this directory with asser
 - python3 check_endpoints.py checks 80 endpoint choices and 1,880 rational evaluations through N=42.
 - python3 check_four_state.py checks the example directly from the matrix adjugate, including the slope and scaled gain.
 
-[Formal scope](FORMAL.md) and [real-number statements](../real/Realize.lean) specify which results Lean verifies. The four-state example has an exact algebraic check. Its asymptotic optimization is given on paper. The final preprint used for this audit had SHA-256 d39387bf9e959e4086427e3169a1a6d32d28050957aa3d8c626ed6b8c3af21e8.
+[Formal scope](FORMAL.md) and [real-number statements](../real/Realize.lean) specify which results Lean verifies. The four-state example has an exact algebraic check. Its asymptotic optimization is given on paper. The final preprint used for this audit had SHA-256 68e6db6492bbb7dd71cf67dad365b6f406f337b62cd8e930c89cec48e9ae5b9a.
 
 ## Search extension
 
@@ -46,3 +46,5 @@ The [prior-art audit](prior-art.md), [extrema audit](extrema-prior.md), [station
 - Markov generator phase type restart interpolation sharp exponents high rates delay stochastic resetting site:zenodo.org OR site:alphaxiv.org OR site:github.com
 
 Checks used indexed texts, abstracts and metadata, depending on availability. Books and paywalled papers, alternative terminology and recent or unindexed work remain possible sources of overlap.
+
+A subsequent search in approximation theory identified [Mazure (2004), Theorem 2.2](https://doi.org/10.1016/j.crma.2004.09.031). Its normalized Bernstein basis criterion implies the rational derivative count directly, including multiplicities at the compactified endpoint. The revised preprint explains the reduction in the section on effective dimension. The fixed-generator realization and the parity-dependent delay bound remain the questions of interest for priority.

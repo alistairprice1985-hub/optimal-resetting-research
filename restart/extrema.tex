@@ -13,7 +13,20 @@ We include the short rational-function argument.
 Suppose $P,C$ have degree at most $d$, and $C$ has degree $d$ with all
 coefficients strictly positive. A nonconstant $P/C$ has at most $d-1$
 zeros of its derivative on $[0,\infty)$, counted with multiplicity.
-For $d=1$ this follows by direct differentiation. For $d\ge2$, $C'>0$
+This count, even including the compactified endpoint at infinity,
+follows from Mazure's Theorem~2.2, (v) to (i).\footnote{M.-L.\ Mazure,
+\emph{Various characterisations of Extended Chebyshev spaces via blossoms},
+C.\ R.\ Acad.\ Sci.\ Paris, Ser.\ I \textbf{339} (2004), 815--820,
+\href{https://doi.org/10.1016/j.crma.2004.09.031}{doi:10.1016/j.crma.2004.09.031}.}
+Indeed, for $x=r/(1+r)$ the transformed denominator
+$(1-x)^d C(x/(1-x))$ has strictly positive Bernstein coefficients
+on $[0,1]$ and hence on all subintervals by subdivision.
+Dividing the weighted Bernstein basis by this denominator gives a
+normalized Bernstein basis for the rational space on each subinterval.
+Its derivative space is therefore an extended Chebyshev space of
+dimension $d$, giving the bound with multiplicities.
+
+For a self-contained proof at finite rates, the case $d=1$ follows by direct differentiation. For $d\ge2$, $C'>0$
 and the derivative has the same zeros with the same multiplicities as
 \[
  U=C(P'/C')-P,\qquad U'=C(P'/C')'.

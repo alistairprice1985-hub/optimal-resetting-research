@@ -8,6 +8,12 @@ The standalone proof branch extends the verification in the original PDF. A clea
 
 **[Assessment of the five resetting papers](literature/assessment.md)** · [Search results](literature/junction-screen.tsv) · [Physical comparison](junction/comparison.pdf)
 
+## Published preprints on the alphaXiv AI Track
+
+[Y-shaped diffusion](https://www.alphaxiv.org/abs/2612.optimal-resetting-rates-y-shaped-diffusion) · [Fixed generator](https://www.alphaxiv.org/abs/2612.poisson-restart-fixed-generator) · [Switching costs](https://www.alphaxiv.org/abs/2612.optimal-restart-waiting-cost-switches) · [Reset locations](https://www.alphaxiv.org/abs/2612.reset-locations-optimal-rates-first-passage) · [Bounded domains](https://www.alphaxiv.org/abs/2612.brownian-exit-resetting-rates)
+
+The [publication manifest](preprints.json) records the PDF hashes. The [priority assessment](literature/assessment.md) identifies earlier work on Brownian resetting.
+
 ## A diffusion with one junction
 
 A particle starts at a fixed point and searches for an absorbing target. A Poisson clock repeatedly returns the particle to the same point. The path has one reflecting extension behind the start and another at a junction before the target. In [their December 2026 preprint](https://doi.org/10.5281/zenodo.25275331), Xu Cao and Wenxuan Xiao construct arbitrarily many competing optimal rates. They ask how many wells are possible with a given speed ratio and available lengths.
@@ -31,7 +37,7 @@ $$
 | Paper | Question and proposed answer |
 |---|---|
 | [Optimal Poisson restart with a fixed generator](restart/physics.pdf) · [source](restart/physics.tex) | How flat can the onset of a positive optimal rate be? The sharp state-count exponents are $1/(N-2)$ without delay, for a nonconstant critical mean, and $1/(N-1)$ with positive delay. The paper also studies fixed transition rates, prescribed optima and a parity effect at high rates. |
-| [How often can optimal restart jump?](switches/switches.pdf) · [source](switches/switches.tex) | For a fixed search, count a waiting cost with $q$ optimizers $q-1$ times. The sharp total is $\lfloor(N-1)/2\rfloor$ for chains and $n-1$ for Brownian search on a half-line with $n$ starting sites. Positive switching costs can be prescribed, including repetitions. |
+| [How often can optimal restart jump?](switches/switches.pdf) · [source](switches/switches.tex) | For a fixed search, count a waiting cost with $q$ optimizers $q-1$ times. The sharp total is $\lfloor(N-1)/2\rfloor$ for chains with prescribed switching costs, including repetitions. The half-line Brownian counterpart follows from [prior work](https://github.com/fancy13513/distributed-resetting/blob/b62dc3c258be0ce8ee1016e0d08ea2fa18cfe31e/paper/en.typ). |
 | [How many reset locations?](interval/interval.pdf) · [source](interval/interval.tex) | On a fixed reflected interval, prescribing exactly $k$ positive global optimizers requires and permits $k$ starting locations. Include zero among the optimizers and one additional location is needed. |
 | [Brownian exit on a bounded domain](infinite/domains.pdf) · [source](infinite/domains.tex) | Which infinite proper sets of positive rates can be optimal when the launch point is redrawn? Exactly those with a finite sum of reciprocal square roots. |
 | [Independent sets in subcubic trees](trees/note.pdf) · [source](trees/note.tex) | A separate mathematics project on Galvin's Question 3.1 gives log-concavity failure a fixed positive fraction below maximum size in trees of maximum degree three. The guaranteed fraction may be extremely small. |
