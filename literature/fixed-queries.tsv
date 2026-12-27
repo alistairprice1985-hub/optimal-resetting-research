@@ -1,0 +1,183 @@
+key	index	query	rows	distinct	reported_total
+fixed-A0	alphaXiv	What determines how many global minimizers a hitting time under resetting can have when a Y junction is fixed and the two reflecting lengths shrink independently at bounded contrast? Search prior quantitative bounds and constructions.	7	7	
+fixed-A1	alphaXiv	Which upper bounds on global level contacts in diffusion, transmission lines or string spectra use a mass and length product, a Blaschke condition for reciprocal frequencies or energy comparison at low frequencies?	8	8	
+fixed-P0	SciSpace	What bounds the number of optimal stochastic resetting rates when both the junction position and the reflecting arm lengths are fixed on an inhomogeneous Y-shaped diffusion? limit:50	50	50	
+fixed-P1	SciSpace	Can equal global minima of the mean first passage time coexist on a star graph when the speed density ratio is bounded and both side branches shrink? limit:50	50	50	
+fixed-P2	SciSpace	What is known on the dependence of the number of wells on a prescribed speed ratio in the one-junction problem for stochastic resetting of diffusions? limit:50	50	50	
+fixed-P3	SciSpace	How does the geometry of a comb or metric tree with short reflecting branches change optimal Poisson resetting rates at a fixed return point? limit:50	50	50	
+fixed-P4	SciSpace	What spectral mode counting estimates for an inhomogeneous vibrating string depend simultaneously on total mass and physical length? limit:50	50	50	
+fixed-P5	SciSpace	What sum bounds for the positive zeros of a transfer function use reciprocal variables, Jensen's formula and impedance or first passage theory? limit:50	50	50	
+fixed-P6	SciSpace	Can one prescribe the degeneracy and locations of competing globally optimal resetting rates, or bound the contrast needed for coexistence? limit:50	50	50	
+fixed-P7	SciSpace	What lower and upper bounds on the number of distinct global minima of a function built from two Stieltjes transforms arise from oscillation and interpolation theory? limit:50	50	50	
+fixed-C0	Consensus	What bounds the number of optimal stochastic resetting rates when both the junction position and the reflecting arm lengths are fixed on an inhomogeneous Y-shaped diffusion? papers:75	75	75	
+fixed-C1	Consensus	Can equal global minima of the mean first passage time coexist on a star graph when the speed density ratio is bounded and both side branches shrink? papers:75	75	75	
+fixed-C4	Consensus	What spectral mode counting estimates for an inhomogeneous vibrating string depend simultaneously on total mass and physical length? papers:75	75	75	
+fixed-C5	Consensus	What sum bounds for the positive zeros of a transfer function use reciprocal variables, Jensen's formula and impedance or first passage theory? papers:75	75	75	
+fixed-C6	Consensus	Can one prescribe the degeneracy and locations of competing globally optimal resetting rates, or bound the contrast needed for coexistence? papers:75	75	75	
+front-A0	alphaXiv	How does moving the branching vertex toward the start of a diffusion on a Y-shaped tree affect the number of equal optimal Poisson reset rates, at fixed diffusivity ratio and branch lengths?	7	7	
+front-A1	alphaXiv	Which eigenvalue counting or oscillation bounds stay uniform for metric graphs with shrinking edges and high contrast?	12	12	
+front-A2	alphaXiv	What rigorous theorems control global optimum counts and local minima in Brownian first-passage resetting near a branching point as a function of position?	10	10	
+front-P0	SciSpace	How does moving the branching vertex toward the start of a diffusion on a Y-shaped tree affect the number of equal optimal Poisson reset rates, at fixed diffusivity ratio and branch lengths? limit:40	40	40	
+front-P1	SciSpace	Which quantitative bounds on multiple global minima in stochastic restart on a branched or comb geometry are uniform as the distance between the reset site and the vertex tends to zero? limit:40	40	40	
+front-P2	SciSpace	Does the optimal resetting transition on an inhomogeneous star graph have a scaling law involving the geometric mean of a shrinking branch length and reset distance? limit:40	40	40	
+front-P3	SciSpace	Is there a sharp bound on the number of coincidences of two first-passage time transfer functions on a graph when one edge shrinks and the other edges have bounded speed measures? limit:40	40	40	
+front-P4	SciSpace	Which eigenvalue counting or oscillation bounds stay uniform for metric graphs with shrinking edges and high contrast? limit:40	40	40	
+front-P5	SciSpace	How does proximity of the restart position to a bifurcation or a small side cavity affect first passage optimization with Poissonian resetting in branched channels? limit:40	40	40	
+jointre-A0	alphaXiv	Are there bounds for how many optimal Poisson resetting rates can be separated by barriers of a prescribed relative height in a tree diffusion with fixed starting point, junction distance and bounded speed density?	7	7	
+jointre-A1	alphaXiv	Can eigenvalue counting or approximation theory bound distinguishable extrema of a product of Stieltjes functions when their representing vibrating strings have bounded lengths and masses?	10	10	
+jointre-A2	alphaXiv	Which exact minimax laws count measurable deviations of a rational or Blaschke product on a positive interval as simultaneous functions of degree, error tolerance and endpoints?	10	10	
+jointre-P0	SciSpace	Are there bounds for how many optimal Poisson resetting rates can be separated by barriers of a prescribed relative height in a tree diffusion with fixed starting point, junction distance and bounded speed density? limit:40	40	40	
+jointre-P1	SciSpace	Can eigenvalue counting or approximation theory bound distinguishable extrema of a product of Stieltjes functions when their representing vibrating strings have bounded lengths and masses? limit:40	40	40	
+jointre-P2	SciSpace	Which bounds on alternating peaks and troughs of positive-real impedance functions or response functions depend on a prescribed amplitude ratio, total mass and optical path length? limit:40	40	40	
+jointre-P3	SciSpace	How many common-level contacts can a two-branch resistor-capacitor transmission line have within a given passband ripple and fixed total capacitance? limit:40	40	40	
+jointre-P4	SciSpace	Which exact minimax laws count measurable deviations of a rational or Blaschke product on a positive interval as simultaneous functions of degree, error tolerance and endpoints? limit:40	40	40	
+jointre-P5	SciSpace	What is the peak-count or oscillation bound under a relative dynamic range constraint in positive sums of exponential functions or scaled Stieltjes transforms? limit:40	40	40	
+jointre-P6	SciSpace	What are the sharp covering numbers for first-passage optimization or optimal stochastic resetting rates using finite precision of mean first-passage time observations? limit:40	40	40	
+jointre-P7	SciSpace	Which quantitative results about resonant impedance passbands of an inhomogeneous string use constraints on the distance between a junction and a fixed output node? limit:40	40	40	
+jointre-P8	SciSpace	Do theorems on the number of essentially different optimal restart strategies distinguish identical mean completion time from a definite worsening at intermediate rates? limit:40	40	40	
+singrev-A0	alphaXiv	Which sum rules specifically bound the number of perfect matching points on the positive real Laplace axis separated by a prescribed return loss given both low- and high-frequency moments?	5	5	
+singrev-A1	alphaXiv	What is known about maximum cardinalities of geometrically separated positive contacts of a passive impedance with a power law, expressed through sums of frequencies and reciprocal frequencies?	8	8	
+singrev-A2	alphaXiv	Can finite Blaschke products have many distinct zeros along a hyperbolic geodesic with prescribed intervening magnitudes and two bounded angular derivatives at its endpoints?	12	12	
+singrev-P0	SciSpace	Which sum rules specifically bound the number of perfect matching points on the positive real Laplace axis separated by a prescribed return loss given both low- and high-frequency moments? limit:40	40	40	
+singrev-P1	SciSpace	What is known about maximum cardinalities of geometrically separated positive contacts of a passive impedance with a power law, expressed through sums of frequencies and reciprocal frequencies? limit:40	40	40	
+singrev-P2	SciSpace	Can finite Blaschke products have many distinct zeros along a hyperbolic geodesic with prescribed intervening magnitudes and two bounded angular derivatives at its endpoints? limit:40	40	40	
+singrev-P3	SciSpace	Which bounds on the number of absorption peaks or reflection zeros count only resonances separated by a dip of specified magnitude under a thickness or bandwidth constraint? limit:40	40	40	
+singrev-P4	SciSpace	Which interpolation or extremal theorems for Pick functions bound the number of tangencies to a fixed positive function in terms of angular derivatives and hyperbolic separation? limit:40	40	40	
+singrev-P5	SciSpace	How do passive matching or sum-rule bounds relate the number of resonances separated by a definite signal variation to static compliance and total mass in a damped vibrating string? limit:40	40	40	
+singrev-P6	SciSpace	What is the maximal oscillation count of an RC network impedance matching a square root or constant phase element under simultaneous capacitance, resistance and error constraints? limit:40	40	40	
+singrev-P7	SciSpace	Do any estimates for sine-type functions or characteristic functions of dissipative canonical systems control resolvable purely imaginary eigenvalues by two moment budgets? limit:40	40	40	
+singrev-P8	SciSpace	Какие результаты для струны с трением на конце связывают число чисто мнимых собственных значений с длиной и массой при заданных отклонениях коэффициента отражения? limit:40	40	40	
+wedge-A0	alphaXiv	How does the spread of prescribed optimal resetting rates affect the required contrast in a Y-shaped metric graph with one fixed reset point? Include inverse design and diffusion on trees.	9	9	
+wedge-A1	alphaXiv	What estimates for rational Hermite interpolation allow arbitrarily close nodes using contours, a finite Blaschke product and bounds in the Laplace transform norm?	7	7	
+wedge-A2	alphaXiv	What are the known costs of interpolating a positive impedance by a finite string with bounded density, controlling the error between nodes including closely clustered interpolation points?	8	7	
+wedge-P0	SciSpace	What bounds on speed contrast permit arbitrary sets of optimal Poisson resetting rates for diffusion on a metric graph or one-junction tree, including widely separated rates? limit:50	50	50	
+wedge-P1	SciSpace	How does the ratio between fastest and slowest optimal resetting rates constrain the resource cost of inverse design in stochastic restart? limit:50	50	50	
+wedge-P2	SciSpace	What is known on exact multipoint interpolation of a string's boundary impedance at positive spectral parameters under bounds on mass density and length? limit:50	50	50	
+wedge-P3	SciSpace	What are separation-independent error estimates for rational Hermite interpolation with a finite Blaschke product and clustered real nodes in a half-plane? limit:50	50	50	
+wedge-P4	SciSpace	How do sums of interpolation points and their reciprocals control norms of rational interpolants in the Wiener algebra of Laplace transforms? limit:50	50	50	
+wedge-P5	SciSpace	What contour integral estimates apply to errors of rational interpolation of a delay and passive transfer functions using model spaces? limit:50	50	50	
+wedge-P6	SciSpace	Which results construct bounded positive smooth media for a prescribed reflection coefficient using a local inverse scattering map in L1 on the half-line? limit:50	50	50	
+wedge-P7	SciSpace	What limits the number of prescribed minima of mean first passage time with resetting in inhomogeneous diffusion or heterogeneous media? limit:50	50	50	
+chebcut-A0	alphaXiv	What sharp extremal bounds on the number or degree of oscillations along a real segment hold for a finite Blaschke product if all real zeros are simple and its nonzero critical values are bounded away from zero?	7	7	
+chebcut-A1	alphaXiv	Are the minimum possible endpoint angular derivatives or their product known for finite Blaschke products with critical points on a diameter and a prescribed range of critical values?	10	10	
+chebcut-P0	SciSpace	What sharp extremal bounds on the number or degree of oscillations along a real segment hold for a finite Blaschke product if all real zeros are simple and its nonzero critical values are bounded away from zero? limit:40	40	40	
+chebcut-P1	SciSpace	Are the minimum possible endpoint angular derivatives or their product known for finite Blaschke products with critical points on a diameter and a prescribed range of critical values? limit:40	40	40	
+chebcut-P2	SciSpace	What extremal interpolation theorems specialize to meromorphic inner functions with real zeros after rotation, two end-derivative bounds, and an equiripple requirement for positive real arguments? limit:40	40	40	
+chebcut-P3	SciSpace	What is known about extremal passive reflection zeros with simultaneous low- and high-frequency derivative constraints from broadband matching or two-sided Bode-Fano theory? limit:40	40	40	
+chebcut-P4	SciSpace	Какие оценки производной или степени произведения Бляшке при ограничениях снизу на модули критических значений сравнивают его с произведением Чебышева — Бляшке на диаметре круга? limit:40	40	40	
+bandp-A0	alphaXiv	Which isoperimetric comparison results give extremal densities for a vibrating string via rearrangements under several moment constraints?	10	10	
+bandp-A1	alphaXiv	What are the nearest bang-bang results in boundary impedance optimization for one dimensional strings or layered media at several frequencies?	10	10	
+bandp-A2	alphaXiv	Which total positivity results apply to the squares of Sturm-Liouville solutions as functions of position and eigenvalue parameter?	8	8	
+bandp-P0	SciSpace	Which isoperimetric comparison results give extremal densities for a vibrating string via rearrangements under several moment constraints? limit:40	40	40	
+bandp-P1	SciSpace	What are the nearest bang-bang results in boundary impedance optimization for one dimensional strings or layered media at several frequencies? limit:40	40	40	
+bandp-P2	SciSpace	Which total positivity results apply to the squares of Sturm-Liouville solutions as functions of position and eigenvalue parameter? limit:40	40	40	
+bandp-P3	SciSpace	Which prior extremal theorems maximize a gap or ratio of frequencies for vibrating strings with upper and lower bounds on mass density? limit:40	40	40	
+bandp-P4	SciSpace	What are the general rearrangement inequalities for Krein string admittances and optimal measures subject to Dirichlet to Neumann data? limit:40	40	40	
+bandp-P5	SciSpace	What bang-bang control characterizations address several response constraints in inverse problems for layered media, strings or heat conduction? limit:40	40	40	
+bandp-P6	SciSpace	Which sharp results on bathtub principles and Chebyshev systems under box constraints force an optimizer to be the indicator of an interval? limit:40	40	40	
+bandp-P7	SciSpace	Какие экстремальные задачи для струны с ограничениями на плотность решаются перестановками и дают оптимальные кусочно постоянные плотности? limit:40	40	40	
+bandp-P8	SciSpace	Which papers optimize search time under stochastic resetting by changing the spatial diffusivity under pointwise bounds? limit:40	40	40	
+mkclass-A0	alphaXiv	Which Markov moment problem results for bounded densities and Chebyshev systems give canonical representations as alternating intervals with the same moments?	10	10	
+mkclass-A1	alphaXiv	What is known on optimizing Weyl Dirichlet to Neumann functions across multiple strictly negative spectral parameters for vibrating strings with upper and lower density bounds?	12	12	
+mkclass-A2	alphaXiv	Which methods in optimal control or rearrangements maximize the minimum over a continuum of parameters while pinning minima on both sides at equal values?	10	10	
+mkclass-P0	SciSpace	Which Markov moment problem results for bounded densities and Chebyshev systems give canonical representations as alternating intervals with the same moments? limit:40	40	40	
+mkclass-P1	SciSpace	What is known on optimizing Weyl Dirichlet to Neumann functions across multiple strictly negative spectral parameters for vibrating strings with upper and lower density bounds? limit:40	40	40	
+mkclass-P2	SciSpace	Which methods in optimal control or rearrangements maximize the minimum over a continuum of parameters while pinning minima on both sides at equal values? limit:40	40	40	
+mkclass-P3	SciSpace	Markov moment problem L-infinity bounded density canonical representations piecewise constant T systems perfect splines principal representation Krein Nudelman limit:40	40	40	
+mkclass-P4	SciSpace	Hobby Rice theorem interval partitions exact matching moments Tchebycheff systems bang-bang bounded control limit:40	40	40	
+mkclass-P5	SciSpace	shape optimization of multilayer diffusion in heterogeneous media under resetting of Brownian searcher two coexisting optimal rates maximum barrier limit:40	40	40	
+mkclass-P6	SciSpace	squares of solutions total positivity of Sturm Liouville kernel negative spectral parameters transformation operators Pólya sign regularity limit:40	40	40	
+mkclass-P7	SciSpace	maximum difference and extremal bounds of admittance or compliance response functions for inhomogeneous strings under density bounds Kac Krein inverse moments limit:40	40	40	
+lewis-P0	SciSpace	Superresolution in the Markov moment problem Lewis solution bounded density on prescribed intervals limit:28	28	28	
+lewis-P1	SciSpace	Norris Optimal solutions to the L infinity moment problem with lattice bounds Markov Chebyshev systems limit:28	28	28	
+lewis-P2	SciSpace	Perfect splines and the canonical solutions of the L-moment problem bounded measurable densities A A Markov Akhiezer Krein linear combinations of Chebyshev functions limit:28	28	28	
+lewis-P3	SciSpace	Which proofs obtain canonical interval solutions of a generalized moment problem by consecutive switching under a lower and upper bound on a control? limit:28	28	28	
+lewis-C0	Consensus	Superresolution in the Markov moment problem Lewis solution bounded density on prescribed intervals papers:50	49	49	
+lewis-C2	Consensus	Perfect splines and the canonical solutions of the L-moment problem bounded measurable densities A A Markov Akhiezer Krein linear combinations of Chebyshev functions papers:50	50	50	
+tailab-A0	alphaXiv	Which results on the number of extrema of the mean first passage time under stochastic resetting distinguish beneficial reset rates from rates that slow down the search?	12	12	
+tailab-A1	alphaXiv	Which mathematical theorems bound critical points of a first passage time curve for diffusion with Poisson restart, particularly after it falls below the no-restart value?	10	10	
+tailab-A2	alphaXiv	What are the classical results controlling radial variation of bounded analytic functions using critical sets, derivative zeros and Blaschke products?	14	14	
+tailab-P0	SciSpace	Which results on the number of extrema of the mean first passage time under stochastic resetting distinguish beneficial reset rates from rates that slow down the search? limit:40	40	40	
+tailab-P1	SciSpace	Which mathematical theorems bound critical points of a first passage time curve for diffusion with Poisson restart, particularly after it falls below the no-restart value? limit:40	40	40	
+tailab-P10	SciSpace	寻找随机重置扩散过程首次通过时间的多个局部极小值、最优重置速率和重置相变的研究 limit:40	40	40	
+tailab-P2	SciSpace	What are the classical results controlling radial variation of bounded analytic functions using critical sets, derivative zeros and Blaschke products? limit:40	40	40	
+tailab-P3	SciSpace	Can multiple local optima of a stochastic restart rate coexist in a phase where no resetting is the globally optimal strategy, and conversely? limit:40	40	40	
+tailab-P4	SciSpace	How many disjoint windows of beneficial resetting are possible for heterogeneous diffusion, resetting transitions and multiple targets? limit:40	40	40	
+tailab-P5	SciSpace	What work on reliability theory and algorithms bounds the number of local minima of expected runtime or completion time for Poisson restart versus no restart? limit:40	40	40	
+tailab-P6	SciSpace	What asymptotic results count arbitrarily many discontinuous resetting transitions and local optimal restart rates in Brownian search on graphs? limit:40	40	40	
+tailab-P7	SciSpace	What inequalities relate the oscillation along a radius of an analytic function to weighted counts of critical points of bounded holomorphic maps in a disk? limit:40	40	40	
+tailab-P8	SciSpace	How are derivative estimates with prescribed zeros used to bound real oscillations for functions with polynomial growth at one boundary point of a disk? limit:40	40	40	
+tailab-P9	SciSpace	Quels travaux traitent de la multiplicité des minima et des fenêtres d'amélioration du temps de premier passage avec réinitialisation stochastique ? limit:40	40	40	
+ratev-A0	alphaXiv	For a fixed task time distribution can restart reduce performance near zero yet be beneficial for several ranges of the Poisson restart rate?	10	10	
+ratev-A1	alphaXiv	What problems and bounds on multiple stationary points and nonmonotone turnover rates have been studied via general Michaelis-Menten kinetics with unbinding?	10	10	
+ratev-A2	alphaXiv	What is known about low rates, positive reset optima and coexistence with no resetting in diffusions on networks including first-order and higher-order transitions?	13	13	
+ratev-P0	SciSpace	For a fixed task time distribution can restart reduce performance near zero yet be beneficial for several ranges of the Poisson restart rate? limit:40	40	40	
+ratev-P1	SciSpace	What problems and bounds on multiple stationary points and nonmonotone turnover rates have been studied via general Michaelis-Menten kinetics with unbinding? limit:40	40	40	
+ratev-P2	SciSpace	What is known about low rates, positive reset optima and coexistence with no resetting in diffusions on networks including first-order and higher-order transitions? limit:40	40	40	
+ratev-P3	SciSpace	For a fixed completion-time law how many intervals of Poisson restart rates beat no restart? Which conditions lead to multiple zeros of the beneficial-restart criterion? limit:40	40	40	
+ratev-P4	SciSpace	What is known about the number, spacing and cost of zeros of derivatives of Stieltjes transforms, Weyl m-functions and viscoelastic compliances of one-dimensional composites? limit:40	40	40	
+ratev-P5	SciSpace	Which reliability and restart results use convex ordering or sign changes of survival probabilities to count beneficial ranges of exponential or geometric resetting rates? limit:40	40	40	
+ratev-P6	SciSpace	What results in the theory of enzymatic unbinding and turnover show multiple crossings with the mean turnover time in the absence of unbinding? limit:40	40	40	
+ratev-P7	SciSpace	Which bounds on zeros via the Jensen formula control critical radii or variation of rational functions with poles on the negative real axis? limit:40	40	40	
+hbound-A0	alphaXiv	Which inequalities for the mean first passage time of a resetting process hold at every stationary restart rate, including local maxima? Include upper bounds as a factor of the unperturbed completion time.	11	11	
+hbound-A1	alphaXiv	What earlier results constrain the height of a barrier between two local optima for diffusion with Poisson resetting at a single site? Include tradeoffs between robust speedup, spatial heterogeneity and graph topology.	15	15	
+hbound-A2	alphaXiv	In what circumstances does a monotone change in reset rate amplify completion time by a bounded factor? Include Dirichlet to Neumann techniques for Brownian motion with restart on finite metric trees.	9	9	
+hbound-P0	SciSpace	What upper bounds on turnover time and restart-induced slowdown hold at a stationary unbinding or restart rate? limit:38	38	38	
+hbound-P1	SciSpace	Can the same completion-time law have arbitrarily many speedup intervals as an exponential failure or restart rate varies? limit:38	38	38	
+hbound-P2	SciSpace	What inequalities bound the height of maxima or level crossings of the mean first passage time curve with resetting on compact metric trees? limit:38	38	38	
+hbound-P3	SciSpace	Which criteria based on hazard functions or mean residual life bound the number of switches between regimes of beneficial and detrimental restarting for one fixed task? limit:38	38	38	
+hbound-P4	SciSpace	How many rate intervals ensure a prescribed speedup factor in Brownian search with resetting? Are there uniform upper bounds on slowdown before a minimum? limit:38	38	38	
+hbound-P5	SciSpace	Which past papers bound the rise between adjacent minima of a first passage time under stochastic restart via Laplace transforms or root-counting methods? limit:38	38	38	
+hbound-P6	SciSpace	What sharp inequalities on extrema of the reciprocal Laplace transform of a positive random variable follow from its mean and variance? limit:38	38	38	
+hbound-P7	SciSpace	What comparison inequalities on critical values of diffusion impedance functions follow from the Stieltjes representation and Cauchy-Schwarz? limit:38	38	38	
+hbound-P8	SciSpace	What is known about degeneracy and inverse design in bounded-media problems with multiple equivalent operating points in reaction kinetics or target search with resetting? limit:38	38	38	
+inverse-AX0	alphaXiv	Which results can prescribe all contact points and multiplicities without a separation condition under a density or length bound, from optimal resetting on trees to reflection zeros of finite passive media and inverse transmission spectra?	9	9	
+inverse-SS0	SciSpace	Which synthesis theorems for lossless or RC matching networks prescribe arbitrary reflection zeros and their multiplicities in the open right half plane with constraints on their sum and reciprocal sum? limit:40	40	40	
+inverse-SS1	SciSpace	How does one prescribe invisibility or non-scattering energies for a one dimensional positive layered medium under bounds on thickness and refractive index, with high order contacts allowed? limit:40	40	40	
+inverse-SS2	SciSpace	Can inverse transmission eigenvalue theory on an interval prescribe a finite set of imaginary wavenumbers including algebraic multiplicities when the coefficient is positive and bounded? limit:40	40	40	
+inverse-SS3	SciSpace	Which Gel'fand-Levitan or inverse resonance results prescribe common Weyl function values and derivatives at arbitrarily close negative energies by compactly supported perturbations? limit:40	40	40	
+inverse-SS4	SciSpace	Which interpolation theorems for Laplace transforms of phase-type distributions or first passage times impose an exact global upper bound by an exponential law with prescribed points of equality? limit:40	40	40	
+inverse-SS5	SciSpace	Can birth-death Markov chains or reversible chains with reset to a fixed state realize any finite set of optimal restart rates under constraints on all transition rates and path lengths? limit:40	40	40	
+inverse-SS6	SciSpace	Under what quantitative conditions can zeros of a passive string response be assigned using multipoint Padé approximation and bounded masses on a fixed grid? limit:40	40	40	
+inverse-SS7	SciSpace	Which estimates for model-space interpolation on a half-plane control the inverse Laplace L1 norm solely by sums of poles, even for repeated interpolation points? limit:40	40	40	
+inverse-SS8	SciSpace	Which sharp growth inequalities for finite strings constrain the count of real roots of energy-dependent boundary conditions when total mass and lengths are prescribed? limit:40	40	40	
+inverse-SS9	SciSpace	What is known on prescribing all quasi-eigenvalues of a nonhomogeneous string with a dissipative boundary condition in terms of masses, lengths and multiplicities? limit:40	40	40	
+inverse-SS10	SciSpace	Can one prescribe multiple resonances for a vibrating string or lossless transmission line with pointwise upper and lower bounds on its density? limit:40	40	40	
+inverse-SS11	SciSpace	Which sharp bounds are determined by the imaginary zeros of a string's reflection coefficient when its mass density lies between two strictly positive constants? limit:40	40	40	
+inverse-SS12	SciSpace	Can the spectrum of a dissipative string or a Jacobi matrix with a rank one imaginary part be realized explicitly using the continued fraction of a Blaschke product? limit:40	40	40	
+inverse-SS13	SciSpace	How do trace formulas for inverse eigenvalues or the statical moment bound sums of imaginary resonances for an inhomogeneous damped string or canonical system with a bounded density? limit:40	40	40	
+inverse-SS14	SciSpace	Can the total multiplicity of purely imaginary quasi-eigenvalues of a dissipative string be bounded in terms of its density contrast, length, and total mass? limit:40	40	40	
+inverse-SS15	SciSpace	Which sharp inequalities on the number of spectral points with purely imaginary frequency are known for one-dimensional Regge problems or graphs of strings with a damped endpoint? limit:40	40	40	
+inverse-SS16	SciSpace	Which inverse results allow arbitrarily close imaginary resonances in a smooth string with one endpoint damped without a terminal mass? limit:40	40	40	
+inverse-SS17	SciSpace	Как оцениваются сумма обратных мнимых собственных частот неоднородной струны с диссипативным граничным условием, кратность и статический момент струны? limit:40	40	40	
+local-S1	SciSpace	How many distinct local minima or stationary points can the mean first-passage time have as a function of Poisson resetting rate, even when some minima are not globally optimal?	20	20	
+local-S2	SciSpace	Do bounded diffusivity contrast and shortest arm lengths control the number of coexisting optimal rates for stochastic resetting in a Y-shaped metric graph?	20	20	
+local-S3	SciSpace	What metastable, discontinuous or reentrant transitions involve several local minima of the mean search time under Poisson restart?	20	20	
+local-C1	Consensus	Multiple local minima and global optima of mean first-passage time versus stochastic resetting rate, nonglobal stationary rates and competing wells, exponential restart. papers:60	60	60	
+local-C2	Consensus	Poisson resetting returning to a fixed point on a Y junction, diffusion on metric graphs or trees. How many optimal resetting rates coexist and how are they bounded by speed contrast or length? papers:60	60	60	
+local-C3	Consensus	Metastable minima, several locally optimal restart rates, local and global minimum coexistence and discontinuous transitions in mean first passage time of diffusion with random resetting. papers:80	80	80	
+local-A0	alphaXiv	How many distinct nonglobal local minima and stationary points of mean first-passage time can coexist as a function of a Poisson resetting rate, compared to the number of global minima? In particular, can bounded speed contrast and short arms force different orders for local wells and globally optimal rates on a Y-shaped diffusion?	12	12	
+strip-A0	alphaXiv	Which weighted Hardy-space, sinc approximation and interpolation results estimate finite products of tanh functions on equally spaced grids in a strip, particularly lower bounds at half grid points?	8	8	
+strip-A1	alphaXiv	Which rigorous lower bounds on quadrature of analytic functions use the squared strip Blaschke product at the mesh points of a trapezoidal rule with step h and a factor exp(-2πd/h)?	6	6	
+benefit-A0	alphaXiv	In stochastic resetting and restart, what is known about useful or near-optimal restart rates compared with no resetting, multiple local and global minima of the mean first passage time, transitions and tolerance to errors in reset rate, especially for diffusion on networks, metric graphs and heterogeneous media? Include bounds on stationary points and beneficial intervals.	13	13	
+benefit-S1	SciSpace	What is known about multiple local minima and discontinuous transitions of the mean first passage time as a function of the stochastic resetting rate? limit:20	20	20	
+benefit-S2	SciSpace	Which studies identify intervals of beneficial restart rates that reduce the mean completion time relative to no resetting, and who derived mathematical conditions for such intervals? limit:20	20	20	
+benefit-S3	SciSpace	How sensitive is the optimal restart rate to errors and suboptimality in stochastic resetting, and what is known about near-optimal restart rates and performance loss? limit:20	20	20	
+benefit-S4	SciSpace	What are mathematical bounds on the number of extrema of a mean first passage time under Poisson resetting on graphs, trees, networks or one-dimensional diffusion with inhomogeneous diffusivity? limit:20	20	20	
+benefit-S5	SciSpace	How do heterogeneity and piecewise diffusivity in diffusion with resetting affect optimal resetting rates, the number of local minima and reentrant transitions? limit:20	20	20	
+benefit-S6	SciSpace	Can bounded analytic functions and Blaschke product estimates control derivative zeros and total variation of analytic or Stieltjes functions on an interval? limit:20	20	20	
+benefit-S7	SciSpace	Which works use Chebyshev systems or variation diminishing properties to count extrema of ratios of Laplace transforms or Stieltjes transforms? limit:20	20	20	
+benefit-S8	SciSpace	How does the choice of threshold relative to the optimal mean completion time affect the number of near-optimal restart strategies in random search or randomized algorithms? limit:20	20	20	
+benefit-S9	SciSpace	Which analytical results link the coefficient of variation to the usefulness of restart beyond infinitesimal reset rates and compare local to global optima? limit:20	20	20	
+benefit-S10	SciSpace	What is known about counting local minima below a given energy level or sublevel-set complexity for one-dimensional analytic and spectral optimization problems? limit:20	20	20	
+benefit-S11	SciSpace	Which works use Volterra transfer matrices, inverse scattering or optical admittance to design optimal first passage times for diffusion on networks? limit:20	20	20	
+benefit-S12	SciSpace	Are there results on the number of optimal resetting rates and arbitrarily many first passage time minima in bounded domains or on a star graph? limit:20	20	20	
+benefit-S13	SciSpace	Can reset rates improve mean first passage time even when the coefficient of variation is below one, and can beneficial restart occur on disconnected intervals of rates? limit:20	20	20	
+benefit-S14	SciSpace	What limits are known for the number and the range of useful restart frequencies in stochastic resetting, including sufficient conditions for beneficial Poisson restart? limit:20	20	20	
+benefit-S15	SciSpace	How robust are gains from stochastic restart when the restart rate or the mean first passage time is constrained by a tolerance? limit:20	20	20	
+benefit-S16	SciSpace	Which quantitative bounds on diffusion with heterogeneous resetting come from admissible uncertainty, efficiency, or the cost of imperfect tuning to an optimal resetting rate? limit:20	20	20	
+benefit-S17	SciSpace	What has been proved about ranges of restart times for which sharp restart is beneficial, including multiple transitions between beneficial and detrimental restart? limit:20	20	20	
+benefit-S18	SciSpace	Which first-passage processes exhibit multiple windows or disjoint intervals of beneficial Poisson resetting and reentrant transitions of the mean first-passage time? limit:20	20	20	
+benefit-S19	SciSpace	Which bounds on restart rate intervals improving mean completion time are known for random restart strategies with overhead? limit:20	20	20	
+benefit-S20	SciSpace	Do heterogeneous stochastic search models exhibit reentrant regimes in which varying the resetting rate alternately improves and worsens first passage relative to no resetting? limit:20	20	20	
+benefit-S21	SciSpace	What sufficient and necessary conditions identify favorable ranges of unbinding rates in the Michaelis Menten reaction as an optimal restart problem? limit:20	20	20	

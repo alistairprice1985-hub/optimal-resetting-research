@@ -1,0 +1,123 @@
+\section{Counting only the low spectral poles}\label{sec:gap}
+For $u>0$, let $N(u)$ count the Dirichlet--Neumann eigenvalues
+$\mu\le u^2$ of the two reflecting segments together, repeated
+according to multiplicity. Write $n$ for the total number of
+positive zeros of $M'$, again with multiplicities.
+
+\begin{lemma}\label{lem:fewpoles}
+For $Z=\sqrt R$ and $0<\tau\le Z/4$ we have
+\[
+ n\le C\big(Z/\tau+N(10\tau)\big)
+\]
+with an absolute constant. No lower spectral bound is required.
+\end{lemma}
+\begin{proof}
+Use $H(z)=RM'(z^2)/M(R)$, as in
+Lemma~\ref{lem:disk}. On the circle $z=Z+(Z-\tau/2)e^{i\theta}$
+the mean of $\log^+|H|$ is bounded by an absolute constant.
+Since $H(Z)\ge1/2$, Jensen's formula bounds the mean of
+$\log^-|H|$ by an absolute constant as well and counts
+$O(Z/\tau)$ zeros on $[\tau,Z]$, as in that lemma.
+On $|\theta-\pi|\le\tau/(4Z)$ one has $\Rea z\ge\tau/2$,
+$|\Im z|\le\tau/4$ and $|z|\le\tau$ by the triangle inequality.
+Thus there is a point $z_*$ on this arc with
+\[
+ \Rea(z_*^2)\ge0,\qquad \tau/2\le |z_*|\le\tau,\qquad
+ \log |H(z_*)|\ge-C Z/\tau .
+\]
+
+For each segment let
+\[
+ Q_i(r)=\prod_{\mu\le100\tau^2}
+ \frac{\mu+r}{\mu+\tau^2},\qquad Q=Q_1 Q_2,\qquad
+ m_i=\deg Q_i,\quad m=m_1+m_2.
+\]
+The spectral expansion for $\rho_i$ is a positive mixture of
+$\mu/(\mu+r)$, since the positive eigenvalues of the Green operator
+are $1/\mu$ and it has trivial kernel. On $|r|\le90\tau^2$,
+$|Q_i|\le90^{m_i}$ and the holomorphic extension satisfies
+\[
+ |Q_i(r)\rho_i(r)|\le C90^{m_i}(R/\tau^2)\rho_i(R).
+\]
+Indeed, for each included eigenvalue cancel its factor before
+estimating, using $(\mu+R)/(\mu+\tau^2)\le R/\tau^2$.
+For every omitted eigenvalue $|\mu+r|\ge\mu/10$, which yields
+the same comparison and uniform convergence.
+
+Put $J=QM$. The fixed-factor growth following \eqref{eq:growth}
+bounds each path coefficient at $|r|\le90\tau^2\le 9R$ by a
+constant times its value at $R$. In \eqref{eq:transfer} the product
+term has the additional factor $|r|/R\le90\tau^2/R$, so
+\[
+ |J(r)|\le C90^m(R/\tau^2) M(R).
+\]
+Cauchy's derivative estimates on $|r|\le64\tau^2$ now give
+\[
+ |G(z)|\le C90^{2m}(R/\tau^2)^2,\qquad
+ G(z)=Q(z^2)^2H(z)=\frac{R}{M(R)}(QJ'-Q'J)(z^2),
+ \quad |z|\le8\tau .
+\]
+Every factor of $Q(z_*^2)$ has modulus at least $1/(4\sqrt2)$
+because $\Rea(z_*^2)\ge0$ and $|z_*|^2\ge\tau^2/4$.
+Consequently $\log |G(z_*)|\ge-C(m+Z/\tau)$, even for eigenvalues
+arbitrarily close to zero. Jensen's formula centered at $z_*$
+with outer radius $5\tau$ counts $O(m+Z/\tau)$ zeros within
+$3\tau$, covering $[0,\tau]$. The clearing polynomial has no
+positive roots and \eqref{eq:anchor} excludes rates above $R$.
+\end{proof}
+
+\begin{theorem}\label{thm:gapu}
+Fix $\eta>0$. Suppose each nonempty reflecting segment has first
+Dirichlet--Neumann eigenvalue at least $\eta/K$. With
+$L=\max(\ell_1,\ell_2)$ one has
+\[
+ n\le C_\eta (KR)^{1/4}\sqrt{1+\log(1+L)}
+ \le C'_\eta K^{1/4}\sqrt{\log(2K)} .
+\]
+For $L$ bounded by an absolute constant the bound is $O(K^{1/4})$
+without any additional hypothesis.
+\end{theorem}
+\begin{proof}
+On a reflecting segment of length $\ell$ the Rayleigh quotient
+of $\min(t,x)$ gives
+\[
+ x\int_x^\ell w(t)\dd t\le K/\eta,\qquad 0<x<\ell.
+\]
+Taking $x=\ell/2$ yields $\ell\le 2\sqrt{K/\eta}$.
+Split $[0,\ell]$ at the points $1,2,4,\ldots$ inside the segment.
+Every resulting interval $I$ satisfies $|I|\int_I w\le C_\eta K$
+by the tail bound, or by $w\le K$ for the initial interval.
+
+For any $u>0$ split each $I$ into $p$ cells of equal measure for
+$\dd x/|I|+w\dd x/\int_I w$, where
+$p=1+\lfloor u\sqrt{|I|\int_I w}\rfloor$.
+Each cell $D$ satisfies $|D|\int_D w\le |I|\int_I w/p^2<u^{-2}$
+by the arithmetic--geometric mean inequality.
+A nonzero $H^1$ function vanishing at all left endpoints of the cells
+has Rayleigh quotient greater than $u^2$, by integrating
+$|f(x)|^2\le |D|\int_D |f'|^2$ over each cell against $w\dd x$.
+Thus the spectral subspace through $u^2$ has dimension at most
+the number of cells, by injectivity of left-endpoint evaluation.
+For $u<\sqrt{\eta/K}$ there are no eigenvalues to count,
+and otherwise $1+u\sqrt K\le C_\eta u\sqrt K$. It follows that
+\[
+ N(u)\le C_\eta u\sqrt K\,D_L,\qquad D_L=1+\log(1+L).
+\]
+This last spectral estimate also follows directly from
+\cite[Theorem 3.3, (3.4)]{solomyak}. Extend $w$ by zero beyond $\ell$
+and the trial functions by constants in the homogeneous Dirichlet
+energy space on the half-line. A subspace of Rayleigh quotients
+at most $u^2$ contributes to the strict count at $1/(2u^2)$ for the
+mass form relative to that energy. In (1.11) of that reference,
+$\sqrt{2^j\int_{2^{j-1}}^{2^j} w}$ is at most $2^j\sqrt K$ for
+$j\le0$ and $O_\eta(\sqrt K)$ for each of the $O(D_L)$ remaining
+nonzero terms. We included the elementary partition argument to
+make the dependence on the gap explicit.
+
+Apply Lemma~\ref{lem:fewpoles} with
+$\tau=\tfrac14\sqrt{Z/(\sqrt K D_L)}$, which is at most $Z/4$
+by \eqref{eq:R}. This proves both bounds. Finally, for bounded
+lengths, $\int w|f|^2\le K\ell^2\int |f'|^2$ whenever $f(0)=0$,
+so the gap hypothesis holds automatically for fixed $\eta$
+sufficiently small.
+\end{proof}

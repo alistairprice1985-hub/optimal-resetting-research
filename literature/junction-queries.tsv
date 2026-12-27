@@ -1,0 +1,98 @@
+key	index	query	rows	distinct	reported_total
+R01	Exa	"""One Junction Suffices for Arbitrarily Many Optimal Resetting Rates"" bound length speed contrast Cao Xiao solution after December 16 2026"	18	18	
+R02	Exa	"""10.5281/zenodo.25275331"" or ""Cao"" ""Xiao"" ""reflecting arms"" resetting multiple global optima quantitative answer"	18	18	
+R03	Exa	"""competing optimal"" ""resetting rates"" wells contrast sharp bound Brownian graph speed density 2026"	18	18	
+R04	Exa	"""speed ratio"" ""resetting rates"" bounds number of wells metric tree Cao Xiao graph diffusion"	18	18	
+R05	Exa	"""resetting"" ""speed contrast"" ""rates"" density length growth bound Y graph open problem stationary first passage quantitative"	18	18	
+R06	Exa	"""reflecting arms"" stochastic restarting optimal rates minimizers bounded diffusivity phase diagram Y graph rate coexistence number modes"	18	18	
+R07	Exa	"stochastic restart ""arbitrarily many"" ""optimal"" minima rate bound # contacts derivative Y graph Brownian stopping"	18	18	
+R08	Exa	global minimizers mean first passage time resetting density number stationary rates upper bound local extrema on metric graph reset phase	18	18	
+R09	Exa	site:zenodo.org stochastic restart mean first passage rates optimal resetting finite contrast number of competing optima uniqueness multiple critical points	18	18	
+R10	Exa	"site:github.com ""optimal resetting rates"" ""Cao"" or ""Y-shaped"" tree uniform speed contrast restart bounds"	18	18	
+R11	Exa	site:arxiv.org number of optimal Poisson reset rates metric graph arbitrary many phase transitions competition Brownian restart	18	18	
+R12	Exa	site:synapsesocial.com rate resetting Brownian optimal reset bounds wells uniform branching contrast diffusion restart	18	18	
+R13	Exa	site:alphaxiv.org optimal resetting bounds number Y graph arbitrary many mean first passage time	18	18	
+R14	Exa	"site:research.luminaryoddities.org metric graph Brownian ""resetting"" ""rates"" optimal multiple Cao speed length"	18	18	
+R15	Exa	site:figshare.com OR site:osf.io OR site:preprints.org competing multiple coexisting optimal resetting rates metric tree	18	18	
+R16	Exa	"site:zenodo.org ""One Junction"" resetting solutions length speed contrasts stationary points"	18	18	
+R17	Exa	随机重置 扩散 图 最优重置速率 多个全局最小值 一阶相变 非均匀	18	18	
+R18	Exa	оптимальная интенсивность рестарта число минимумов среднего времени первого достижения диффузия на графе стохастический сброс	18	18	
+R19	Exa	diffusion réinitialisation stochastique graphe taux optimal temps de premier passage minimums arbres diffusion inhomogène	18	18	
+R20	Exa	optimal stochastic resetting graph resetting rates first return stationary points Laplace hitting time nonuniform medium layers with pendants	18	18	
+B01	Exa	"""optimal restart"" ""relative"" penalty separated minima number optimal Poisson rates ratio of first passage times between optima"	16	16	
+B02	Exa	"""resetting"" ""barriers"" ""competing"" two or more separated minima average completion time number of optimal restart rates"	16	16	
+B03	Exa	"""stochastic resetting"" detectability optimizer landscape multiple minima relative separation gap Laplace transform robustness"	16	16	
+B04	Exa	"""resetting rates"" separated competing degenerate ""number of minima"" first-order transitions reset rate distributed"	16	16	
+B05	Exa	"Poisson restart ""local minima"" optimal global frequency radius number extrema finite passage Laplace transform search distribution realization"	16	16	
+B06	Exa	"""first passage"" ""number of extrema"" stochastic resetting mean hitting time zeros arbitrary number stationary points restart rate"	16	16	
+B07	Exa	upper bound shape variation of optimal resetting rate multiple minima search diffusion heterogeneity non-monotonic resetting metastable wells	16	16	
+B08	Exa	"phase transitions ""number of optimal"" Poisson restart rates sharp bound coexisting waiting times first passage target logarithmic"	16	16	
+B09	Exa	quantitative version arbitrary prescribed global minimizers mean time rate cost function Poisson renewal resetting restart derivatives ratio	16	16	
+B10	Exa	optimal reset rates robust competition relative barrier Laplace transforms completely monotone weights geometric spacing existence inverse problem	16	16	
+B11	Exa	mean first passage restarting bounds number shallow minima depth accuracy optimal Laplace transform metric graphs log epsilon	16	16	
+B12	Exa	"""rate of resetting"" logarithmic spacing infinitely many coexisting optimal reset rates Brownian discrete launch distribution inverse Laplace"	16	16	
+B13	Exa	Krein string density bounds number oscillations zeros impedance positive real Stieltjes functions bound poles critical points Laplace transform extrema	16	16	
+B14	Exa	oscillations of a Stieltjes transform relative error products two Stieltjes transforms logarithmic grids zero count completely monotone analytic continuation	16	16	
+B15	Exa	Zolotarev number of oscillations bounded positive rational functions ratio logarithmic scales optimal approximation Blaschke products sharp relative error log	16	16	
+B16	Exa	approximation positive real frequency response inverse string impedance controlled oscillations rational functions Blaschke separation multiscale logarithmic bounds	16	16	
+B17	Exa	Laplace transform completely monotone relative oscillations moments lower bound on number of nodes logarithmic accuracy quadrature Zolotarev	16	16	
+B18	Exa	relative error quadrature exponential sum approximations completely monotone number of terms log epsilon log range lower bound Carleman	16	16	
+B19	Exa	sharp bounds poles Stieltjes quadrature near-optimal approximation of Laplace transform scale invariant positive exponential sums optimal order degree	16	16	
+B20	Exa	Krein strings counting function eigenvalue bounds bounded density sublevel Wiener interpolation asymptotic zeros one dimensional weighted Dirichlet Neumann	16	16	
+T01	Exa	number eigenvalues string density first eigenvalue weighted Hardy inequality Kac Krein Birman Solomyak dyadic intervals eigenvalue estimates	14	14	
+T02	Exa	"""Krein string"" dyadic eigenvalue counting function upper bounds weights monotone Muckenhoupt weighted Laplacian compact spectral distribution"	14	14	
+T03	Exa	"optimal estimates counting function eigenvalues weighted strings ""dyadic"" weighted Hardy operator singular numbers one-dimensional Sobolev embedding"	14	14	
+T04	Exa	Birman Solomyak interval eigenvalue count string weight one dimensional Schrödinger logarithmic bound mass tail Muckenhoupt product	14	14	
+T05	Exa	number of real critical points Stieltjes function linear combination polynomial derivative bound generalized Nevanlinna function sign changes	14	14	
+T06	Exa	zeros derivatives linear combination Stieltjes function Petrov trick Markov system positive measure Nikishin number real zeros multiply by polynomial	14	14	
+T07	Exa	Chebyshev AT system derivatives of Stieltjes transform polynomial zeros on real axis Markov functions Nikishin rational approximation Markov index	14	14	
+T08	Exa	number of zeros linear forms Abelian integrals Cauchy transform method complex zero Bernstein index Stieltjes function multiplicities	14	14	
+T09	Exa	critical point interpolation derivative zeros Cauchy matrix Borchardt identity permanent finite Blaschke products Dale Cauchy kernel	14	14	
+T10	Exa	positive rational interpolation prescribed critical points finite Blaschke products with positive residues Cauchy permanent identities omitted columns	14	14	
+T11	Exa	holomorphic multiplier derivative Cauchy transform Jensen bound number oscillation zero counting Stieltjes ratio negative axis positive pole	14	14	
+T12	Exa	weighted distribution zeros Blaschke condition Laplace transform both zero and infinity logarithmic density bound analytic sector function sign variation	14	14	
+T13	Exa	Sturm Liouville number of critical points on positive real axis Laplace transforms hitting time derivative roots Stieltjes derivative complete Bernstein function	14	14	
+T14	Exa	number of local minima passive RC ladder Bode gain extrema oscillations finite band positive impedance approximating square root by Stieltjes	14	14	
+T15	Exa	zero count eigenvalues Y graph Weyl m functions products resolvents nonreal zeros polynomial estimates 2026	14	14	
+S01	Scite	"{""term"": ""\""stochastic resetting\"" AND (\""Y-shaped\"" OR \""metric tree\"" OR \""Kirchhoff\"" OR \""metric graph\"")""}"	8	8	8
+S02	Scite	"{""term"": ""\""Poisson resetting\"" AND (\""metric graph\"" OR \""metric tree\"" OR \""branch point\"" OR \""graph diffusion\"")""}"	2	2	2
+S03	Scite	"{""term"": ""(\""optimal resetting rate\"" OR \""optimal restart rate\"") AND (\""two minima\"" OR \""multiple minima\"" OR \""local minima\"" OR \""coexisting minima\"" OR \""coexistence\"")""}"	19	19	19
+S04	Scite	"{""term"": ""(\""optimal resetting rates\"" OR \""optimal restart rates\"") AND (\""speed density\"" OR \""contrast\"" OR \""global minimum\"" OR \""global minimizers\"")""}"	192	122	132
+S05	Scite	"{""term"": ""\""stochastic resetting\"" AND (\""inhomogeneous diffusivity\"" OR \""heterogeneous diffusivity\"" OR \""heterogeneous diffusion\"" OR \""variable diffusivity\"") AND \""first passage\""""}"	33	33	43
+S06	Scite	"{""term"": ""(\""Poisson restart\"" OR \""stochastic resetting\"") AND (\""relative barrier\"" OR \""number of minima\"" OR \""stationary points\"" OR \""wells\"")"", ""abstract"": ""resetting OR restart""}"	160	160	407
+S07	Scite	"{""term"": ""\""first passage\"" AND (\""resetting rates\"" OR \""restart rates\"") AND (\""upper bound\"" OR \""sharp bound\"")"", ""title"": ""restart OR resetting""}"	20	20	25
+S08	Scite	"{""term"": ""\""first passage\"" AND \""stochastic resetting\"" AND (\""Laplace transform\"" AND \""uniqueness\"" AND \""optimal rate\"")""}"	20	20	28
+S09	Scite	"{""term"": ""\""Arbitrarily Many Optimal Resetting Rates\"" OR \""One Junction Suffices\"" OR \""10.5281/zenodo.25275331\""""}"	2	2	2
+S10	Scite	"{""term"": ""\""stochastic resetting\"" AND (\""coefficient of variation\"" OR \""resetting transition\"") AND (\""stationary point\"" OR \""strict convexity\"" OR \""unique minimum\"" OR \""unique global\"")""}"	14	14	14
+A01	alphaXiv	"{""question"":""What has been proved about the number of optimal resetting rates as a function of speed contrast and available reflecting lengths on a Y-shaped tree with one fixed reset point?"",""keywords"":[""optimal resetting rates"",""speed contrast"",""reflecting arms"",""Y-shaped metric tree""],""prioritize"":""recency""}"	11	11	
+A02	alphaXiv	"{""question"":""Do any papers bound how many distinct minima of a Poisson restart mean can be separated by a prescribed relative barrier?"",""keywords"":[""Poisson restart"",""mean first passage time"",""barrier"",""global minima""],""prioritize"":""default""}"	6	6	
+A03	alphaXiv	"{""question"":""Can the number of critical points or optima of diffusion mean first passage time under Poisson resetting be bounded using Dirichlet–Neumann eigenvalues, including multiplicities?"",""keywords"":[""Poisson resetting"",""Dirichlet–Neumann eigenvalues"",""critical points"",""diffusion""],""prioritize"":""historical""}"	10	10	
+A04	alphaXiv	"{""question"":""What earlier results characterize the number of stationary rates or a uniqueness threshold when diffusion constants are bounded on a finite star graph or metric graph?"",""keywords"":[""stochastic resetting"",""metric graph"",""uniqueness"",""stationary rates""],""prioritize"":""default""}"	9	9	
+A05	alphaXiv	"{""question"":""What earlier methods synthesize a bounded string density by positive-real functions with prescribed derivative contacts, especially quantitative bounds for finite lengths?"",""keywords"":[""Weyl functions"",""impedance"",""inverse scattering"",""vibrating string""],""prioritize"":""historical""}"	7	7	
+A06	alphaXiv	"{""question"":""What is known about the sharp uniqueness threshold for an optimal Poisson restart rate with two reflecting branches, especially a threshold in the product of diffusivity contrast and the squared shorter length?"",""keywords"":[""resetting transition"",""uniqueness"",""reflecting boundary"",""first passage""],""prioritize"":""default""}"	10	10	
+A07	alphaXiv	"{""question"":""Are there results on reducing the design of two coexisting optimal restart rates to one bang-bang speed-density interval per branch by variation of a Sturm–Liouville impedance?"",""keywords"":[""extremal density"",""bang bang"",""Sturm Liouville"",""vibrating string""],""prioritize"":""default""}"	8	8	
+A08	alphaXiv	"{""question"":""What classical comparison results for squares or products of Sturm-Liouville solutions, Chebyshev systems and Markov moment spaces give sharp bang-bang profiles under two moment constraints?"",""keywords"":[""Chebyshev system"",""Sturm-Liouville"",""total positivity"",""moment space""],""prioritize"":""default""}"	8	8	
+A09	alphaXiv	"{""question"":""What results count the zeros of the derivative of ratios of Laplace transforms or power series with a fixed number of sign changes, especially with a sum of hyperbolic cosines as denominator?"",""keywords"":[""monotonicity rules"",""ratio of power series"",""critical points"",""Laplace transforms""],""prioritize"":""default""}"	8	8	
+A10	alphaXiv	"{""question"":""What explicit examples in fixed-point stochastic resetting show multiple optima at small density contrast, a sharp barrier threshold or a critical contrast for two positive optima?"",""keywords"":[""resetting rate"",""multiple optima"",""discontinuous transition"",""tricritical""],""prioritize"":""default""}"	8	8	
+C01	Consensus	How many distinct optimal rates or competing local minima of the mean first passage time can a diffusion with stochastic resetting to a fixed point have on a Y shaped metric graph or tree with bounded diffusivity contrast? papers:50	50	50	
+C02	Consensus	Are there sharp bounds on the number of coexisting optimal stochastic restart rates if a specified relative cost barrier separates the minima, or if the rates are geometrically spaced? papers:50	50	50	
+C03	Consensus	How does varying diffusion speed along a reflecting interval or a branch of a graph change the number of stationary rates and discontinuous transitions under Poisson resetting? papers:50	50	50	
+C04	Consensus	What bounds the number of positive critical points of products and sums of Stieltjes transforms or string impedances in terms of their pole measures? papers:50	50	50	
+C05	Consensus	In acoustic transmission lines with bounded impedance contrast, what estimates control interpolation of reflection zeros over many frequency scales and the number of resolvable minima? papers:50	50	50	
+C06	Consensus	Can one maximize the cost between two optimal resetting rates using bang bang diffusivity or single layer density profiles on a branching domain? papers:50	50	50	
+C07	Consensus	Which extremal moment theorems for the Markov moment problem or Chebyshev systems with a bounded density give an indicator of one interval with the same first two prescribed generalized moments? papers:50	49	49	
+C08	Consensus	Are the squares of normalized solutions to the Sturm-Liouville equation or the derivatives of the Weyl function with respect to the string density totally positive kernels in space and spectral parameter? papers:50	50	50	
+C09	Consensus	What sharp bounds apply to the number of positive zeros of the derivative of a ratio of two power series when the coefficient ratios change monotonicity three or more times? papers:50	50	50	
+C10	Consensus	Which weighted spectral estimates for the eigenvalue counting function of an inhomogeneous vibrating string or a weighted one-dimensional Laplacian use dyadic intervals and integrals of its mass density? papers:50	50	50	
+C11	Consensus	Have optimal matching networks with bounded impedance contrast or Bode Fano limits on reflection coefficients been used to bound the number of distinct separated extrema of a passive network input admittance? papers:50	50	50	
+P01	SciSpace	How many distinct optimal rates or competing local minima of the mean first passage time can a diffusion with stochastic resetting to a fixed point have on a Y shaped metric graph or tree with bounded diffusivity contrast?	20	20	
+P02	SciSpace	Are there sharp bounds on the number of coexisting optimal stochastic restart rates if a specified relative cost barrier separates the minima, or if the rates are geometrically spaced?	20	20	
+P03	SciSpace	How does varying diffusion speed along a reflecting interval or a branch of a graph change the number of stationary rates and discontinuous transitions under Poisson resetting?	20	20	
+P04	SciSpace	What bounds the number of positive critical points of products and sums of Stieltjes transforms or string impedances in terms of their pole measures?	20	20	
+P05	SciSpace	In acoustic transmission lines with bounded impedance contrast, what estimates control interpolation of reflection zeros over many frequency scales and the number of resolvable minima?	20	20	
+P06	SciSpace	Can one maximize the cost between two optimal resetting rates using bang bang diffusivity or single layer density profiles on a branching domain?	20	20	
+P07	SciSpace	What is known about the sharp uniqueness threshold for an optimal Poisson restart rate with two reflecting branches, especially a threshold in the product of diffusivity contrast and the squared shorter length?	20	20	
+P08	SciSpace	Are there results on reducing the design of two coexisting optimal restart rates to one bang-bang speed-density interval per branch by variation of a Sturm–Liouville impedance?	20	20	
+P09	SciSpace	What classical comparison results for squares or products of Sturm-Liouville solutions, Chebyshev systems and Markov moment spaces give sharp bang-bang profiles under two moment constraints?	20	20	
+P10	SciSpace	What results count the zeros of the derivative of ratios of Laplace transforms or power series with a fixed number of sign changes, especially with a sum of hyperbolic cosines as denominator?	20	20	
+P11	SciSpace	What explicit examples in fixed-point stochastic resetting show multiple optima at small density contrast, a sharp barrier threshold or a critical contrast for two positive optima?	20	20	

@@ -1,0 +1,176 @@
+\paragraph{Relation to prior work.}
+The renewal formula used here is standard \cite{renew}.
+First-order transitions with two competing rates occur in models
+including distributed resetting \cite{julian}. Resetting on
+trees and on metric graphs has been studied for drift-diffusion
+and localization on a semi-infinite Cayley tree \cite{bressloff}
+and for the density and matching conditions on star and loop
+graphs \cite{fazli}. Critical and tricritical transitions on a ring
+are studied in \cite{ring}. The issue here is how many different rates
+can minimize the same objective for one fixed return point.
+Cao and Xiao \cite{cao} prescribe arbitrary finite lists of
+positive rates on a Y-shaped tree, with a choice about coexistence
+at zero, without a uniform bound on density contrast.
+We impose simultaneous bounds on contrast and the lengths
+relative to the route to absorption. The lower construction
+uses a restricted interval of rates to attain the same order as
+the upper bound.
+
+Two half-line comparisons help distinguish the resources.
+An earlier manuscript \cite{spanrepo} studies the ratio of the
+most distant and nearest Brownian launch sites required for a
+given number of equal minima. Another \cite{distributedrepo}
+prescribes zero-cost minima and waiting-cost switches with
+independently redrawn launch distances. In those models the
+distribution of the reset point is a design variable. Here
+the return point stays fixed, and the controlled quantities
+are speed contrast and the lengths of the two reflecting segments.
+There is also overlap in technique. Section 2 of \cite{spanrepo}
+bounds a sum of square roots of minimizing rates with a tangent disk.
+Theorem 1 of \cite{distributedrepo} uses paired first-order operators
+in a Rolle argument for a quotient. Here we must control all stationary
+rates of a transfer function, including the effect of two families
+of spectral poles. The dyadic spectral estimate used in the gapped
+case follows from \cite[Theorem 3.3]{solomyak}. See also \cite{lrw}
+for spectral counting in canonical systems.
+
+For a fixed starting point, He \cite{he} also reports the
+one-reflector uniqueness and slope criterion for a class of
+regular finite-interval diffusions. The separation into a positive
+Volterra equation and a returning spectral flux, and positive
+curvature where the slope is nonpositive, are explicit in that
+work. We use related structure. Our uniqueness result concerns
+two reflecting segments, where the product term in
+\eqref{eq:transfer} can destroy the single-minimum property.
+
+Several restart criteria already identify rates which beat no
+restart. Rotbart, Reuveni and Urbakh \cite{rotbart} express the
+stationarity equation in terms of the underlying completion law.
+Nikitin and Belan \cite[Eq.~(17)]{nikitin} and
+Belan \cite[after Eq.~(11)]{belan} give sufficient intervals
+for improvement under Poisson restart. For deterministic timers
+see \cite{eliazar}. Even arbitrarily many separate intervals of
+improvement on a Y follow from \cite{cao}. In their Theorem 1.2
+take a sufficiently small positive tilt $\tau$. The minima have
+value $m$, the no-reset mean is $m+\tau$, and in each intervening
+gap a point of value greater than $m+\tau$ persists by
+Lemma 4.2 and the final retuning. Our question concerns the count
+under fixed resources. In \eqref{eq:earlier} we count every
+stationary rate at or after any positive rate that matches or
+improves on the no-reset mean, including subsequent slowdowns.
+The use of critical zeros and their multiplicities has a long
+history in complex analysis, for example \cite{kraus}.
+The estimates here use two physical rate scales as well as the
+amount of variation before the chosen stationary points.
+
+Changing a spatial density to optimize a spectral gap or eigenvalue
+ratio on a string \cite{qilixie}, or a mean first-passage time
+at fixed volume-averaged diffusivity \cite{menon}, leads to
+related extremal problems. In Section~\ref{sec:oneband} we
+preserve the common level of two global minimizers while dominating
+the original objective at every intervening rate.
+The linear comparison uses the classical geometry of generalized
+moments and Chebyshev systems \cite{pinelis}. Matching moments of
+bounded densities by unions of intervals is an old Markov moment
+problem \cite[eqs.~(1)--(2)]{gosse}. Optimization of decay at fixed
+frequency already leads to profiles taking just the extreme
+values in layered resonators \cite[Theorems~2.4--2.6]{karalayers},
+\cite[Theorem~9.1]{klv}. Here both minimum values of a nonlinear
+objective must be maintained exactly and the density is high on
+at most one interval per reflecting segment. The argument uses
+positive reflecting solutions at three nonnegative rates. For
+general oscillatory eigenfunctions even the independence of their
+squares on subintervals can fail \cite{mahar}.
+
+Reflection data and impedance recovery have a substantial history.
+In particular, the inversion of rational reflection functions
+appears in the transmission-line work of Alpay, Gohberg and
+Sakhnovich \cite{alpay}, and its connection to Weyl functions
+is developed for Dirac systems by Sakhnovich \cite{sakhnovich}.
+See also Gibson \cite{gibson} for acoustic impedance reconstruction.
+We give a local proof here to control the range of the realized
+density uniformly in the number and spacing of interpolation
+conditions and then to pass to finite reflecting segments.
+For a related interpolation problem Borcea and Druskin
+\cite[Eq.~(2.29)]{borceadruskin} match an impedance at $2k$
+distinct points by a rational function with $k$ negative simple
+poles and positive residues. In this paper the design must give
+bounded continuous densities and a global lower bound for the mean
+at all rates outside the interpolation set.
+
+\paragraph{Prescribing contacts.}
+Several qualitative features of the lower bounds have close
+precedents. In Theorem 1.2 of Cao and Xiao \cite{cao}, taking
+their parameter $\tau<0$ gives equal local minima at any
+prescribed positive rates with zero uniquely optimal. Their proof
+already uses rational interpolation followed by exact retuning
+after smoothing. In that construction prescribing higher even
+orders is closely related to replacing value and slope data by
+Hermite data. We make no priority claim for qualitative placement,
+multiplicities or the absence of a minimum spacing in isolation.
+The estimates in Sections~\ref{sec:fixedjunction}
+and~\ref{sec:local-separation} quantify the required contrast
+at prescribed lengths. In Theorem~\ref{thm:wedge} the rates are
+specified in the time units in which $1\le w\le K$.
+A common rescaling of all rates would change that problem.
+
+At the level of rational functions, Neumaier \cite{neumaier}
+prescribes minima and interpolation data. Related classical
+problems include prescribing critical points of finite Blaschke
+products \cite{semmler} and interpolation at multiple nodes by
+rational projection \cite[Theorem 2.2, attributed to Eisner and Pap]{pap}.
+The inverse-scattering step has antecedents in the theory of
+first-order systems and Miura potentials
+\cite[Theorem 1.1 and Corollary 1.2]{frayer}. In the present
+construction one needs estimates for the density after conversion
+back to physical distance, with constants independent of the
+number of nodes and their separation. The last requirement is
+essential even when every prescribed extremum is nondegenerate.
+
+\paragraph{A scalar analogue of the fourth-root bound.}
+The inverse resonance problem for a damped string gives an
+especially close comparison
+\cite{hruscev,kreinnudelman,karabash,pivovarchik}.
+Orient a single interval $[0,L_0]$ from the reflecting end
+and write $h(x)$ for the logarithmic derivative at $L_0$ of
+the solution at rate $x^2$, $x>0$. Allow a nonnegative mass
+measure $\mathrm{d}\mu$. For a finite multiset of imaginary
+resonances $i x_j$ of multiplicities $2m_j$, the reduced-string
+realization and characteristic product in
+\cite[Theorem 3.1]{kreinnudelman},
+as stated in \cite[Theorem 3.1 and proof of Proposition 3.2]{karabash},
+give
+\[
+ \frac{x-h(x)}{x+h(x)}
+   =\prod_j\left(\frac{x-x_j}{x+x_j}\right)^{2m_j}
+\]
+if the multiset is the whole spectrum. This follows by taking
+the ratio of the characteristic determinants at $ix$ and $-ix$.
+Thus even contacts and the two sums associated with the product
+are classical. The product tends to one for $x\to\infty$.
+For $w\ge1$ on an interval of positive length the
+energy comparison gives $h(x)\ge x\tanh(xL_0)$, ruling out
+this exact rational response.
+
+There is also a quantitative implication. If the contacts are
+only part of the spectrum, put $S_-=\sum_jm_j/x_j$.
+By \cite[(3.1), Proposition 3.2]{karabash},
+\[
+ \int \mathrm{d}\mu\ge 2S_-,\qquad
+ \int_0^{L_0}(L_0-y)\,\mathrm{d}\mu(y)
+ \ \ge\ 2S_-^2-\sum_j m_j/x_j^2
+ \ \ge\ S_-^2 .
+\]
+Indeed, in the characteristic product at $-it$ the selected
+factors contribute $\prod_j(1+t/x_j)^{2m_j}$. The remaining
+terms have nonnegative coefficients after pairing the
+off-axis zeros. Comparing the quadratic coefficient gives the
+moment estimate. Thus, if $\mathrm{d}\mu\le K\,\mathrm{d}y$
+and one \emph{also assumes} a bound $\sum m_jx_j\le A_0$,
+Cauchy--Schwarz gives $(\sum m_j)^4\le A_0^2 K L_0^2/2$.
+For the Y tree neither branch individually has to satisfy
+$h(x_j)=x_j$. The bound on the forward sum must be proved
+for the coupled objective. For equal \emph{global} minimizing
+values one further needs the upper bound involving both
+lengths in Theorem~\ref{thm:fixedposition}.
+

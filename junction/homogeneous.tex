@@ -1,0 +1,138 @@
+\section{At most two wells for homogeneous reflecting segments}
+\label{sec:homogeneous}
+Monotonicity rules for ratios of power series bound the number
+of changes of direction given corresponding hypotheses on
+coefficient ratios \cite[Rule 2.6]{maotian}. See also \cite{karp}
+for sign-regular transforms. In our setting we can count stationary
+points even without a change of direction and include multiplicity
+at the endpoint. We verify positivity after applying a differential
+operator specific to the two reflecting lengths.
+
+\begin{theorem}\label{thm:homogeneous}
+Suppose $w$ is constant on each of the two reflecting segments
+of lengths $\ell_1,\ell_2$. Their constants may differ and $w$ may
+vary arbitrarily within the model on the path from start to target.
+There are at most three zeros of $M'(r)$ on $[0,\infty)$, counted with
+multiplicity, using the analytic extension at zero. Consequently there
+are at most two local minima, including a possible minimum at zero.
+If one reflecting segment is absent, there is at most one such zero
+of $M'$.
+\end{theorem}
+\begin{proof}
+Write $h^2,j^2$ for the two constant densities (arbitrary if absent),
+$A=h\ell_1$, $B=j\ell_2$, $q=A+B$, $p=|A-B|$, and
+$c_v=\cosh(vz)$, $s_v=\sinh(vz)$.
+Then $0\le p\le q$. Put $Q=c_q+c_p=2c_Ac_B$ and
+$N=2Q M(z^2)$. Substitution of
+$\rho_1=h\tanh(Az)/z$, $\rho_2=j\tanh(Bz)/z$ into
+\eqref{eq:transfer} gives
+\[
+ N/4=P c_A c_B+h S (s_A/z)c_B+j V (s_B/z)c_A+hj W s_A s_B ,
+\]
+where $P,S,V,W$ are evaluated at $z^2$. They are even entire
+functions of $z$ with nonnegative Taylor coefficients, and all even
+coefficients of $P$ are strictly positive.
+
+\paragraph{Positivity after differentiation.}
+Let $D=d/dz$ and
+\[
+ L(t)=\prod_{v\in\{p,q\}}(t^2-v^2)^2 ,
+\]
+taking just one factor when $p=q$. We claim that $L(D)N>0$ on
+$[0,\infty)$. In fact the coefficients of $L(q+x)$ dominate the
+absolute values of the corresponding coefficients of $L(p+x)$.
+When $p<q$, compare
+\[
+ x^2(2q+x)^2(q-p+x)^2(q+p+x)^2,\qquad
+ x^2(2p+x)^2(p-q+x)^2(p+q+x)^2 .
+\]
+The case $p=q$ is immediate. Consequently for $f_v=c_v$ or
+$f_v=s_v$ and any entire $a(z)$ with nonnegative Taylor coefficients,
+\[
+ L(D)\big[a(z)(f_q\pm f_p)\big]
+ =\sum_{k=0}^{\deg L}\frac{a^{(k)}(z)}{k!}
+ \big[L^{(k)}(q) g_q\pm L^{(k)}(p) g_p\big]\ge0,
+\]
+where $g_v=f_v$ for even $k$ and the other hyperbolic function
+for odd $k$. This follows by applying the product rule to the
+exponentials and using the evenness of $L$.
+
+This handles $P c_A c_B$ and $W s_A s_B$ by the product formulas.
+The former gives strict positivity through $k=\deg L$. In the term
+with $S$ split off $S(0)$. The remainder is covered by the same rule
+because $(S(z^2)-S(0))/z$ has nonnegative Taylor coefficients and
+$2s_A c_B=s_q+s_{A-B}$. The constant part is covered by
+\[
+ (s_A/z)c_B=\frac12\int_0^A (c_{u+B}+c_{u-B})\,du ,
+ \qquad L(D)c_v=L(v)c_v\ge0.
+\]
+Interchanging $A,B$ gives the argument for $V$. This proves the claim.
+
+\paragraph{Counting zeros of a transform.}
+All functions below are real analytic on the open positive axis.
+For a nonzero even analytic function $T$, write $\nu(T)$ for its
+number of positive zeros counted with multiplicity plus half its
+order at zero. The counting arguments can always be applied to any
+finite initial set of its zeros. For $v\ge0$ define
+$\mathcal L_v T=T''-v^2T$, with primes here and below taken in $z$.
+If $\mathcal L_v T$ is not identically zero, then
+\[
+ \nu(T)\le 1+\nu(\mathcal L_v T).
+\]
+Indeed $(c_v^2(T/c_v)')'=c_v\mathcal L_v T$. If $T$ has $m$ positive
+zeros counted with multiplicity and $T(0)\ne0$, the first differentiation
+gives at least $m-1$ positive zeros by Rolle's theorem. The odd function
+$c_v^2(T/c_v)'$ also vanishes at zero, so its derivative retains at
+least this many positive zeros. If $T$ has order $2j>0$ at zero, the
+first differentiation gives at least $m$ positive zeros using the gap
+from zero, and the second retains these and leaves order $2j-2$ at zero.
+Here and throughout, a zero of order $k$ contributes $k-1$ zeros under
+differentiation in addition to zeros supplied by intervening gaps.
+
+When $p<q$, set $T=\mathcal L_q\mathcal L_p N$. Since
+$\mathcal L_q\mathcal L_p T=L(D)N>0$, we have $\nu(T)\le2$.
+
+\paragraph{Returning to the quotient.}
+If $p=q$, then $Q=2c_q$. In this case $\nu(\mathcal L_qN)\le1$
+by the positivity of $\mathcal L_q^2N$ and the preceding Rolle bound.
+Also $(QN'-Q'N)'=Q\mathcal L_q N$, so the odd function
+$QN'-Q'N=4z Q^2 M'(z^2)$ has at most one positive zero when counting
+each order at zero beyond the initial factor $z$ with weight one half.
+Indeed, differentiation retains at least the number of positive zeros
+by the gap from zero and removes exactly one order at zero.
+Thus $M'$ has at most one nonnegative zero in this case.
+
+Suppose henceforth $p<q$. Let $N_1=\mathcal L_pN$, $Q_1=\mathcal L_pQ=(q^2-p^2)c_q>0$,
+$H=N_1/Q_1$, and set
+\[
+ J=QN'-Q'N,\qquad \phi=c_p Q'-c_p' Q .
+\]
+Since $\phi'=c_p Q_1>0$ and $\phi(0)=0$, the ratio $G=J/\phi$
+extends as an even analytic function at zero. Direct differentiation gives
+\[
+ (Q_1^2 H')'=Q_1T,\qquad
+ \left(\frac{\phi^2}{Q_1 Q}G'\right)'=\phi H'.
+\]
+For the second identity, $J'/(Q_1Q)=H-N/Q$ and
+$\phi'/(Q_1Q)=c_p/Q$. Differentiate
+$\phi J'/(Q_1Q)-J\phi'/(Q_1Q)$ to obtain the formula.
+In particular neither derivative chain vanishes identically.
+
+The second identity shows that if $G$ has $m$ positive zeros, $H'$
+has at least $m-1$ positive zeros. Indeed the odd function
+$\phi^2 G'/(Q_1Q)$ vanishes at zero, and $\phi>0$ on the positive axis.
+The first identity then gives at least $m-1$ positive zeros of $T$
+because $Q_1^2 H'$ is also odd. If $G$ has order $2j>0$ at zero,
+these two applications instead give at least $m$ positive zeros of
+$T$, and the order of $T$ at zero is $2j-2$. To see the latter,
+$\phi$ has a simple zero, so $\phi^2G'/(Q_1Q)$ has order $2j+1$,
+and $H'$ has order $2j-1$. Hence $\nu(G)\le1+\nu(T)\le3$.
+
+Finally $J=4z Q^2 M'(z^2)$. Dividing by $\phi$ preserves positive
+multiplicities and gives precisely twice the multiplicity in $r$ at
+zero. This proves the derivative count. The nonconstant analytic
+objective has strict local minima, with an intervening maximum between
+each selected pair. Three local minima would require at least four
+positive derivative zeros even if one minimum were at zero.
+\end{proof}
+

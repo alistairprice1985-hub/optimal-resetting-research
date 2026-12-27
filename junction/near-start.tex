@@ -1,0 +1,65 @@
+\subsection{Uniformity as the junction approaches the start}\label{sec:shortfront}
+
+The constants for a fixed interior junction need qualification as
+$b$ tends to zero. One regime admits an absolute comparison.
+
+\begin{theorem}\label{thm:front}
+Suppose $0<L\le b\le1/2$ and write
+$T_0=\min\{L^2,LU^2/b\}$. With absolute constants,
+\[
+ N_b\asymp 1+J_b\asymp 1+T_b\asymp 1+(K T_0)^{1/4}.
+\]
+This holds for exact lengths and for length caps. The two
+regimes meet at $U=\sqrt{bL}$. Moreover the prescription conclusion
+of Theorem~\ref{thm:wedge} holds under the sufficient conditions
+\[
+ \sum_i m_i\sqrt{r_i}\le\gamma,\qquad
+ K T_0\ge C\left(\sum_i m_i/\sqrt{r_i}\right)^2,
+\]
+with absolute $\gamma>0$ and $C<\infty$.
+\end{theorem}
+
+\begin{proof}
+The shorter-arm bound gives $O(1+(K L^2)^{1/4})$.
+For $H=m$, \eqref{eq:fixedmass} gives the other bound since
+$D_m\le4KLU^2/b$. These bounds are monotone in the two lengths.
+
+For the lower bound set $d=L/b$, $H=E=\min(U/b,\sqrt d)$,
+$q=E/d$, and $B=\beta K b^2d$. Thus $q\ge1$, $q^2d\le1$ and
+$BH^2=\beta K T_0$. Use the definitions of $\alpha_i,\kappa_i$
+in Theorem~\ref{thm:wedge}. We have
+\[
+  2q\le b\kappa_j\le4q,\qquad
+  1/2\le b\kappa_k\le2.
+\]
+Consequently $\kappa_j L\ge2E$, $\kappa_k U\ge E/2$, and
+$B\kappa_i^2\le16\beta K$. Retain $X_i=\omega E/\kappa_i$
+on each arm. Taking $\omega$ sufficiently small gives
+$X_i\le\ell_i/2$. The density lower bound follows from $B\gg1$
+and $\kappa_i\ge1$. The prescribed costs imply
+$\sum m_i/(E\lambda_i)\le(\beta C)^{-1/2}$, hence all of
+\eqref{eq:wedgeass} after decreasing $\gamma$ and increasing $C$.
+
+We detail why the rest of the construction has no loss as
+$b\downarrow0$. In the normalized transfer factors $A,F_1,F_2$,
+the functions $\sinh y/y$ and $\cosh y$ extend regularly to zero.
+The coefficients of $r$ are respectively
+$(b^2+c^2)/6,1/6,b^2/2+c^2/6$, all at least $1/12$.
+The small complex disk estimates are uniform, including that for
+$P/M_*$ since $M_*=B/(b\alpha_1\alpha_2)\ge B$.
+The load on the terminal part now reads
+\[
+ p_i=\frac{z}{b\kappa_i\sqrt{\beta d}}
+ \tanh\left(\frac{z(\ell_i-X_i)}{b\sqrt{\beta d}}\right).
+\]
+The same two lower estimates follow from the bounds on $b\kappa_i$
+and from $(\ell_j-X_j)/b\ge d/2$, $(\ell_k-X_k)/b\ge E/2$.
+The Wronskian estimate for $Y_i$ remains uniform, and the factors
+in \eqref{eq:rescaled-sector} stay bounded. The smoothing width
+may be chosen separately for each fixed problem. This proves
+the prescription assertion in either orientation.
+Applying it to $n$ distinct rates in
+$[\gamma^2/(4n^2),\gamma^2/n^2]$ gives the three lower bounds as in
+Theorem~\ref{thm:fixedposition}.
+\end{proof}
+

@@ -1,0 +1,117 @@
+\section{Resolution at a prescribed junction}\label{sec:fixedresolution}
+
+For $0<b<1$ let $N_{b,q}$ denote the maximum in
+Section~\ref{sec:barrier} with the junction held at $b$. A list
+may contain the rate zero. To keep track of position, put
+\[
+ X=1+\left(K\min\left\{\log^2(1+\min(K,L)),
+                \frac{LU^2}{bc}\right\}\right)^{1/4},\quad
+ h_D(x)=\min\{x,D(1+\log^+(x/D))\}.
+\]
+Here and below $L>0$. If one arm is missing the answer is one.
+
+\begin{theorem}\label{thm:fixedresolution}
+For exact lengths or length caps,
+\begin{align*}
+ N_{b,1+\varepsilon}&\asymp_b h_D(X),
+       &&D=1+\log(1/\varepsilon),\quad 0<\varepsilon\le1,\\
+ N_{b,q}&\asymp_b 1+\frac{\log X}{\log q},
+       &&q\ge2.
+\end{align*}
+All upper constants are absolute. All lower constants are
+uniform on compact subintervals of $0<b<1$, and also on
+$0<L\le b\le1/2$. The lower bounds permit smooth profiles,
+unit on the route and near both attachments, and strict
+inequalities at the separating points.
+\end{theorem}
+
+The distinction between a local minimum and a global minimum
+matters even at finite resolution. The comparison with $M(0)$
+controls the lowest rates, and the common minimum level permits
+an additional estimate when the required rise is small.
+For example, when $L=U=K^{-1/3}$ with fixed $b$, the bound
+is $O_b(1)$ uniformly in $K$ and in the resolution.
+
+\subsection{Upper bounds}
+
+We give a bound for an individual medium. Use the actual lengths
+in this paragraph. With $m=\mu_1+c\mu_2$ as in
+\eqref{eq:fixedmass}, set
+\[
+ d_0=\min_i\mu_i\ell_i,\quad
+ D_1'=\frac{m\ell_1\ell_2}{bc},\quad
+ D_0=\min(d_0,D_1'),\quad X_0=1+(R D_0)^{1/4}.
+\]
+We prove both upper estimates with $X_0$ in place of $X$.
+For any two successive listed minima separated by $v$, renewal
+gives
+\[
+ q\le M(v)/M(r_{j+1})\le r_{j+1}/v
+\]
+since $rM(r)$ is nondecreasing. Thus each positive rate on
+the list is followed, if at all, by one larger than $q$ times
+that rate.
+
+Suppose first $d_0\le32D_1'$. On the minimizing arm of $d_0$,
+the eigenvalue count through $100\tau^2$ is at most
+$1+10\tau\sqrt{d_0}$ by Section~\ref{sec:fixedjunction}.
+Using $\tau=\sqrt R/(10X_0)$ in Lemma~\ref{lem:asymcount}
+gives $O(X_0)$ stationary points, since $d_0\le32D_0$.
+For $q\ge2$ freeze this arm at its zero-rate response. Then
+$M(r)\le\widehat M(r)\le(1+r d_0)M(r)$ by the convexity
+estimate preceding \eqref{eq:anchorpath}. As in
+Section~\ref{sec:barrier}, $\widehat M$ has no interior peak
+above its endpoint values. This forces $r_2\ge(q-1)/d_0$ if
+a second minimum is listed. Since $r_j<R$, geometric spacing
+gives $O(1+\log X_0/\log q)$ points. For $q=1+\varepsilon$
+and $1\le D\le X_0$, put
+$\tau=\sqrt R D/X_0^2$. Lemma~\ref{lem:preciselow} now
+bounds the count below $\tau^2$ by
+$O(D+1+\tau\sqrt{d_0})=O(D)$.
+
+Suppose next $d_0>32D_1'$. Then
+\[
+ \ell_2+c\ell_2\mu_2/\mu_1<bc/32,\qquad
+ \ell_1\mu_1/\mu_2+c\ell_1<bc/32,
+\]
+by dividing $bcD_1'$ by the two mass--length products.
+Thus the comparison with zero and the second disk in
+Section~\ref{sec:fixedjunction} apply with $s=1/(8D_1')$
+without any separate restriction on the lengths. Each positive
+global minimum lies in $(s,R)$, giving the large-barrier bound
+by spacing. If $s<R$, the two weighted sums give $O(X_0)$
+global minima in total, and at most $O(1+\tau/\sqrt s)=O(D)$
+points at or below $\tau^2$ for the same $\tau$ as above.
+
+For $D\ge X_0$ use the total counts. Otherwise the high-rate
+disk bounds the count above $R/D^2$ by $O(D)$.
+The remaining rate interval has endpoint ratio $(X_0/D)^4$.
+Cover it by $O(1+\log(X_0/D))$ intervals $[u,5u/4]$,
+each containing $O(D)$ points by Section~\ref{sec:barrier}.
+This proves the estimates with $X_0$.
+Now $D_1'\le 2KLU^2/(bc)$ and $R\le384$. Take the smaller
+of these bounds and those of Theorems~\ref{thm:barrier}
+and~\ref{thm:precision}, using
+$\min(1,L)\le2\log(1+\min(K,L))$.
+For $a\ge1$ the function $h_D$ is nondecreasing and satisfies $h_D(ax)\le a h_D(x)$.
+All resulting estimates are monotone in the length caps.
+
+\subsection{Constructing separated global minima}
+
+Set $T=10^{-10} K b^2\min(1,L/b)
+\min(U/b,\sqrt{\min(1,L/b)})^2$.
+In both regimes of uniformity in the theorem,
+\begin{equation}\label{eq:pricecompare}
+ 1+\log(1+T)\asymp 1+\log X.
+\end{equation}
+Indeed for $L\le b$ we have
+$10^{10}T=K\min(L^2,LU^2/b)$, and for $L\ge b$
+we have $10^{10}T=Kb^2$. In the latter case with $b$ in a
+compact interior interval, $X-1$ lies between a constant
+times $K^{1/4}$ and a constant times $K^{1/4}\sqrt{\log(1+K)}$.
+For bounded $X$ one optimum suffices. We may therefore take
+$T$ sufficiently large within the stated regimes.
+
+\input{fixed-resolution-band}
+\input{fixed-resolution-fine}
+

@@ -1,0 +1,46 @@
+import FixedLocalInterval
+import FixedRange
+
+noncomputable section
+namespace RealRestart
+open Optical.Taper
+variable {K u L₁ L₂ x y t : ℝ} {k : ℕ}
+
+namespace Junction
+open Arbor Prism.JunctionLink Short.RI Short.Vol
+variable {b c d e a z X Y q : ℝ} {m n : ℕ}
+set_option maxHeartbeats 1600000
+
+open Optical.Taper.Fixed Set Filter Topology
+variable {B Z A r:ℝ} {f w v:ℝ→ℝ} {qs:List ℝ}
+
+/-- One common height and interval, with a request for any m entries. -/
+def LocalDesign (b c K L₁ L₂ X:ℝ) (m:ℕ):=
+  ∃ x y Z B, 0<x ∧ x<y ∧ 0<Z ∧ Z≤1 ∧ 0<B ∧ K*(b*c)^2≤10^42*B ∧
+    B*X^2=64*10^96*((2*m:ℕ):ℝ)^4 ∧ 2≤10^44*((2*m:ℕ):ℝ)^3*(y-x) ∧
+    ∀ qs:List ℝ,qs.length=m → (∀r∈qs,x<r ∧ r<y) →
+      ∀mode:Boundary.Design ℝ,Region mode complete b c L₁ L₂ K Z B x y qs
+
+theorem shortLocal (kp:1≤K) (bp:0<b) (cp:0<c) (unit:b+c=1)
+    (xp:0<X) (x1:X≤1) (l:X≤L₁) (r:X≤L₂)
+    (big:10^210<K*(b*c)^2*X^2) :
+    ∃ m:ℕ,1≤m ∧ K*(b*c)^2*X^2≤10^138*(m:ℝ)^4 ∧ LocalDesign b c K L₁ L₂ X m:=by
+  letI : Bridge.Euclidean ℝ:=Classical.choice (Bridge.metric complete)
+  obtain ⟨m,i,_,ub,lb⟩:=Harvest.choice complete
+    (show 10^160<K*(b*c)^2*X^2/10^50 by linarith)
+  have u:0≤(m:ℝ)^4:=by positivity
+  have h:10^120*((2*m:ℕ):ℝ)^4≤K*(b*c)^2*X^2:=by
+    push_cast;linarith
+  have f:=localFrame Switches.Brownian.exponential bp cp unit xp x1 l r
+    (show 2≤2*m by omega) h
+  obtain ⟨x,y,Z,B,px,xy,zp,zq,bp,cost,width,t⟩:=
+    localInterval complete Switches.Brownian.exponential kp cp unit f rfl i
+  refine ⟨m,i,by linarith,x,y,Z,B,px,xy,zp,zq,bp,?_,cost,width,t⟩
+  apply (mul_le_mul_iff_left₀ (show 0<X^2 by positivity)).mp
+  push_cast at cost
+  linarith
+
+#print axioms shortLocal
+
+end Junction
+end RealRestart

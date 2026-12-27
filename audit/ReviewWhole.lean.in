@@ -1,0 +1,32 @@
+import AngleCenter
+import Blocks
+import Brouwer
+import CauchyScore
+import CoexistSanity
+import ContrastReal
+import FineUnified
+import FixedLocalSplit
+import FixedStationary
+import JunctionAudit
+import LatticeCriterion
+import LatticeStrip
+import LaunchBudget
+import LaunchHeight
+import LaunchLocalCurve
+import Main
+import MixFinite
+import PaidKnotsOrder
+import PaidKnotsSharp
+import RegEndpoint
+import Restart
+import ShapeTest
+import SwitchBMThree
+import TaylorCriterion
+import UniversalAffine
+import WitnessStar
+
+#print axioms RealRestart.Launch.allFixedOrders
+#print axioms RealRestart.Launch.regularCurve
+#print axioms RealRestart.Launch.beneficial
+#print axioms RealRestart.Launch.free
+#print axioms RealRestart.Launch.fixed

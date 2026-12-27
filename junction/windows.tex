@@ -1,0 +1,113 @@
+\subsection{Two separate ranges of beneficial rates on unit arms}
+\label{sec:windows}
+Here is a small example for interpreting $\mathcal W_1$.
+Arbitrarily many separate ranges are implicit in Cao and Xiao
+\cite{cao}, as discussed above. The point here is that the entire
+curve can be classified for a short list of layer lengths.
+
+Take $b=c=1/2$, unit path density and two identical reflecting
+segments of length one. Starting at each attachment, let the
+density be $256$ between distances $0.02$ and $0.09$ and between
+$0.95$ and $1$. It is one elsewhere. Then $m=M(0)=47.9$.
+There are exactly two intervals on which resetting helps,
+\[
+               (0,z_1^2)\ \cup\ (z_2^2,z_3^2),
+\qquad
+\begin{aligned}
+ 0.651413 &< z_1 < 0.651414,\\
+ 1.488416 &< z_2 < 1.488417,\\
+ 2.912810 &< z_3 < 2.912811 .
+\end{aligned}
+\]
+The slow and fast local optima save about $4.76\%$ and
+$4.27\%$ of the mean time respectively. A rate of one
+\emph{increases} the mean by more than $3\%$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{windows.pdf}
+\caption{Both reflecting segments have the profile on the left,
+measured in distance from their respective attachments. On the
+right the horizontal axis is logarithmic. Shaded regions below
+zero indicate a shorter mean time than without resetting. Points
+are the three test rates in the text, not fitted extrema.}
+\label{fig:windows}
+\end{figure}
+
+\begin{proof}[Verification]
+The checks below use integers and fractions in
+\texttt{junction/windows.py}. Write $z=\sqrt r$, $u=z/100$,
+$X=e^u$ and $\Delta=M/m-1$. A layer of length $n/100$ with
+density $p^2$ gives the following update, working from the leaf
+inwards and starting with $(a,d)=(1,0)$:
+\[
+ \begin{pmatrix}a\\d\end{pmatrix}
+ \longleftarrow
+ \begin{pmatrix}pP&T\\p^2T&pP\end{pmatrix}
+ \begin{pmatrix}a\\d\end{pmatrix},
+ \qquad P=X^{np}+X^{-np},\quad T=X^{np}-X^{-np}.
+\]
+This is the constant layer solution with the common scalar
+factor $1/(2p)$ dropped. The load is $z d/a$. Consequently
+$M=C/(4z^2 D)$, where
+\[
+ D=a^2,\qquad
+ C=(X^{100}+X^{-100}-2)(2a^2+d^2)+3(X^{100}-X^{-100})ad .
+\]
+For $r=0.09,1,5.76$, the values of $10^5\Delta$ belong respectively
+to $(-4700,-4699)$, $(3198,3199)$ and $(-4025,-4024)$.
+At the two ends of each displayed bracket for $z_i$ the signs
+alternate, starting negative. For all these evaluations, replace
+$P,T$ by twice the respective hyperbolic functions. Use the first
+16 terms of $\sum_{i\ge0} x^{2i+j}/(2i+j)!$, $j=0,1$,
+with errors between zero and $2\cdot4^{32+j}/(32+j)!$.
+All arguments lie in $[0,4]$ and the omitted terms have successive
+ratios below one half.
+
+It remains to exclude extra oscillations. Differentiate with respect
+to $u$, using $\dot X^i=iX^i$. The sign and zero multiplicities
+of $M'$ on $r>0$ are those of
+\[
+       u F-2G,\qquad F=\dot C D-C\dot D,\qquad G=CD .
+\]
+Write $f_i,g_i$ for their Laurent coefficients in $F,G$.
+The first array is odd and the second even, with highest index
+$k=1220$ and $f_k=100 g_k>0$. The constant term of the Taylor
+series in $u$ vanishes, as do all odd terms. For even $j\ge2$
+its coefficient times $j!/2$ is
+\[
+                 Q_j=\sum_{i=1}^k(j f_i-2i g_i)i^{j-1}.
+\]
+Direct summation gives $Q_2=0$, followed by the signs
+\[
+\begin{array}{c|cccc}
+j &4,\ldots,8&10,\ldots,14&16,\ldots,30&32,\ldots,398\\ \hline
+\operatorname{sign}Q_j&-&+&-&+
+\end{array}
+\]
+At $j=400$ the last summand exceeds
+$1.30\sum_{i=1}^{k-1}(j |f_i|+2i |g_i|)i^{j-1}$.
+After division by $jk^{j-1}$ the leading contribution increases
+and this bound decreases with $j$. This proves positivity thereafter.
+
+The three sign changes allow at most three positive zeros counted
+with multiplicity. Indeed, for a power series converging everywhere,
+divide by the monomial at the last index of the first block of
+like signs and differentiate. This removes one sign change.
+Multiplying by a power to clear negative exponents and applying
+Rolle's theorem gives the assertion by induction.
+The three sample values, $M(0)=m$ and $M(r)\to\infty$ force
+three turns. All are therefore simple and the three positive
+crossings exhaust the list.
+
+For completeness take $\xi=10^{-6}$ and $z/\xi$ successively
+equal to $326659,1004372,2235419$. At each centre compare the
+mean with both neighbours $z\pm2\xi$ using the same series.
+The centres give smaller, larger and smaller values respectively
+than either neighbour. Thus each interval brackets one turn.
+Since $rM(r)=1/F(r)-1$ in the renewal notation of Section~1
+is increasing, the mean inside a bracket $(x,y)$ in $z$ lies
+between $(x/y)^2M(x^2)$ and $(y/x)^2M(y^2)$. These bounds place
+$10^5\Delta$ at the two minima in $(-4765,-4757)$ and
+$(-4275,-4267)$, proving also which is globally optimal.
+\end{proof}

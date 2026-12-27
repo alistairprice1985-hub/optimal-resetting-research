@@ -1,0 +1,73 @@
+
+\paragraph{Passing between the lower bounds.}
+For any fixed $C_1$, if $D\le C_1\log(2+X)$, the preceding
+argument suffices. Use the stronger barrier with
+$\varepsilon'=\max(\varepsilon,T^{-1/10})$.
+By \eqref{eq:pricecompare},
+$1+\log(1/\varepsilon')\gtrsim_{C_1} D$ for large $X$,
+with the same dependence on the position as in that comparison.
+The resulting count dominates a constant times $h_D(X)$.
+For $q\ge2$ the stated conclusion already follows from the
+first construction and \eqref{eq:pricecompare}.
+
+\paragraph{Fine resolution.}
+Suppose $D>C_1\log(2+X)$, for a sufficiently large $C_1$.
+Use the setup of Theorem~\ref{thm:wedge} in a compact interior
+range of $b$, or the rescaled setup of Theorem~\ref{thm:front}
+when $L\le b\le1/2$. Write $Y=B^{1/4}\sqrt H$. Then
+$Y\asymp X$ for large $X$, and $H_0=\max(1,H)\lesssim\log(2+X)$.
+Only this last bound and the size of $Y$ will enter the choice
+of the grid. In particular we need no upper bound on $B$ in
+terms of $X$ alone.
+
+Take a large constant $A_0$ and a small $\gamma_0>0$. For an
+integer $p$ in the range
+\[
+ C_2\log(2+X)\le p\le c_2Y
+\]
+choose the positive nodes
+\[
+ x_j=A_0p\,e^{j/p}\le\gamma_0Y^2/p,\qquad
+ \lambda_j=x_j/H,\qquad r_j=(\lambda_j^2-1)/B,\quad j=0,1,\ldots .
+\]
+Choose $C_2$ large enough for $p\ge H_0$, and
+$c_2\le\gamma_0/(eA_0)$. There are at least
+$p(1+\log(Y/p))$ nodes. Take all $m_j=1$.
+The two geometric sums give
+\[
+ 4\sum_j\lambda_j\le8\gamma_0\sqrt B,\qquad
+ \sum_j 1/x_j\le2/A_0,
+\]
+using $(1-e^{-1/p})^{-1}\le2p$.
+Thus \eqref{eq:wedgeass} holds, and we use the full construction
+of that proof, including its positive term $w_0 Q(\nu+I_\Gamma)$.
+
+For consecutive nodes take $\widehat x=\sqrt{x_jx_{j+1}}$
+and the corresponding intervening rate $\widehat r$.
+This point is in the central interval, and
+$w_0(\widehat x)\ge1/(4\widehat x)\ge p/(4\gamma_0Y^2)$.
+For $f(t)=\log\coth(t/2)$, $t>0$, convexity gives
+\begin{equation}\label{eq:midgrid}
+ -\log Q(\widehat x)
+ \le4\sum_{k\ge0}f((k+1/2)/p)
+ \le4p\int_0^\infty f(t)\dd t=\pi^2p .
+\end{equation}
+Here the first inequality extends the finite geometric grid
+in both directions. Each factor in logarithmic coordinates is
+a squared hyperbolic tangent. The second follows by integrating
+over intervals of length $1/p$, and the integral follows by
+expanding $f(t)=2\sum_{j\ {\rm odd},\,j\ge1}e^{-jt}/j$.
+Compare the products for integration on a strip in \cite{goda}.
+At this point $D_1\ge3/4$ and $\nu+I_\Gamma\ge3\nu/4$. Hence
+\[
+ \frac{M(\widehat r)}{M_*}-1
+ \ge\frac{9\nu p}{64\gamma_0Y^2}e^{-\pi^2p}
+ \ge e^{-C_3p}.
+\]
+The last bound uses $p\ge C_2\log(2+X)$.
+Take $p=\lfloor\min\{(D-1)/(2C_3),c_2Y\}\rfloor$.
+For sufficiently large $C_1$ and $X$ it lies in the required
+range. The rise strictly exceeds $\varepsilon$, and
+$p\asymp\min(D,X)$ gives the required order. This completes
+the proof of Theorem~\ref{thm:fixedresolution}.
+

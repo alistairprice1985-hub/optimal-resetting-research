@@ -1,0 +1,300 @@
+\section{A separation between local and global counts}
+\label{sec:local-separation}
+
+Let $b$ be fixed in $(0,1)$, put $c=1-b$ and
+$L=\min(\ell_1,\ell_2)$. Constants may be chosen uniformly when
+$b$ ranges over a compact subinterval of $(0,1)$.
+
+\begin{theorem}\label{thm:local-separation}
+The maximum number of local minima, including a possible minimum
+at zero, is comparable to
+\[
+ \Phi(K,L)=1+K^{1/4}\sqrt{\log(1+\min(K,L))}.
+\]
+So is one plus the maximum number of positive stationary rates,
+whether counted with multiplicity or without. These statements
+apply to exact lengths and to length caps. The lower bound uses
+smooth densities equal to one on the route and near the attachments.
+In particular for $\ell_1=\ell_2=K^{-1/3}$ the maximum global count
+is bounded while at least $c_bK^{1/12}$ nondegenerate strictly
+nonglobal local minima can coexist at a common height with zero
+as the unique global minimum as $K\to\infty$.
+\end{theorem}
+
+Only the lower bound for $L\le1$ requires a new argument. We give
+a local construction using the unshifted inverse from
+Section~\ref{sec:optical}. No tail comparison at small rates is needed.
+In the following proof $n$ is the total contact order.
+
+\begin{lemma}\label{prop:local-flats}
+Suppose $0<L\le1$. There are constants $\gamma>0$ and $C_b$
+such that for all sufficiently large even $n$ and $K L^2\ge C_b n^4$
+the following is possible. Choose distinct
+$y_i\in[-1/(4n),1/(4n)]$ and positive integers $m_i$ with
+$2\sum_i m_i=n$. For
+\[
+ r(y)=\frac{\gamma}{n^2}\left(\frac{1+y}{1-y}\right)^2
+\]
+one can make $M(r(y))$ attain a common minimum on $|y|\le1/8$
+exactly at the specified nodes. The excess vanishes to order $2m_i$
+at $y_i$. Between successive nodes there is exactly one stationary
+point, a nondegenerate maximum. There are no other stationary points
+on that interval. If the arms are equally short, $L\le L_b$
+for some $L_b>0$, then zero can simultaneously be made the
+unique global minimum.
+\end{lemma}
+
+\begin{proof}
+Fix a small $\gamma>0$, then choose $\varepsilon>0$ sufficiently
+small compared with $\gamma$. Put
+\[
+ d=\varepsilon L/n,\quad B=\frac{n^2}{\gamma d^2},\quad
+ p=\frac{1+y}{1-y},\quad z=p/d,\quad r=z^2/B,\quad m=Bbc .
+\]
+Use the unit path. Set $A=W/(bc)$,
+$a=(b^2+c^2)/6$, $\alpha=1/(bc)$ and $\eta=1/z$.
+For ideal half-line loads $h_1=z(1+T(y)),\ h_2=z$,
+the transfer identity gives
+\begin{align*}
+ M_\infty/m &=1+D_1(D+T),\qquad
+ D_1=A+\alpha S\eta,\\
+ D&=\frac{A-1+\alpha(S+V)\eta+P/m}{D_1}.
+\end{align*}
+In particular the first arm enters linearly. The rational function
+\[
+ Z(y)=\frac{\alpha(1+c)\eta}{1+\alpha\eta}
+     =\frac{\alpha(1+c)d}{1-\alpha d}\frac{1-y}{s+y},
+ \qquad s=\frac{1+\alpha d}{1-\alpha d}>1,
+\]
+captures its small-frequency correction without a singularity at $-1$.
+
+\paragraph{Projection at arbitrarily close or repeated nodes.}
+Let $Q(y)=\prod_i(y-y_i)^{2m_i}$ and $\Pi$ be Hermite projection
+to degree less than $n$ modulo $Q$. On $|y|=R=1-1/(4n)$,
+$|Q(y)|\ge(1-1/(2n))^n\ge1/2$, while the sum of the absolute
+coefficients of $Q$ is at most $e^{1/4}$. The quantities
+$Q(1)$ and $Q(-s)$ are both positive and bounded below by an
+absolute constant. Also $Q(1)\lesssim1$ and
+$Q'(1)/Q(1)\asymp n$.
+
+On $|y|\le R$ one has $|r|\le64\gamma$ and
+$|\eta|\le8\varepsilon$. Thus $D_1$ is bounded away from zero,
+since $A=1+ar+O(r^2)$, $S=1+O(r)$, $V=c+O(r)$,
+$P=O(1)$. Subtracting $Z$ before expanding gives
+\begin{align*}
+ D&=\frac{a\gamma}{n^2}J+Z+E,\qquad J=p^2,\\
+ |E|&\lesssim |r|^2+|\eta r|+1/B\\
+ &\lesssim \frac{\gamma^2}{n^4|1-y|^4}
+         +\frac{\gamma d}{n^2|1-y|}+\frac{\gamma d^2}{n^2}.
+\end{align*}
+In fact $D_1-(1+\alpha\eta)=O(r)$ and $Z=O(\eta)$,
+which bounds the error in the term containing $1/z$.
+
+For these two rational terms, cancellation of their principal
+parts and decay of the quotients at infinity yield
+\begin{align*}
+ \frac{J-\Pi J}{Q}
+ &= \frac4{Q(1)}
+ \left(\frac1{(1-y)^2}+\frac{Q'(1)/Q(1)-1}{1-y}\right),\\
+ \frac{Z-\Pi Z}{Q}
+ &= \frac{\alpha(1+c)d}{1-\alpha d}
+       \frac{1+s}{Q(-s)(s+y)} .
+\end{align*}
+On $|y|\le1/4$ these are $O(n)$ and $O(d)$ respectively.
+For real $|y|\le1/4$ the first is at least a positive constant
+times $n$ and the second is positive.
+In the notation $V_n(F)=\sum_{j<n}|[y^j](1-y^2)F|$,
+\[
+ V_n(\Pi J)\lesssim n,\qquad V_n(\Pi Z)\lesssim d .
+\]
+Indeed multiplication by $1-y^2$ leaves at most a simple pole
+in the $J$ formula, with bounded residue, and polynomial terms
+of coefficient sum $O(n)$ before multiplication by $Q$.
+For $Z$ use
+$(1-y^2)/(s+y)=s-y+(1-s^2)/(s+y)$.
+The last term has absolute coefficient sum $(s^2-1)/(s-1)=s+1$.
+
+For the error the Cauchy remainder formula gives
+\[
+ \frac{E(y)-\Pi E(y)}{Q(y)}
+  =\frac1{2\pi i}\int_{|u|=R}\frac{E(u)}{Q(u)(u-y)}\,du .
+\]
+The formula holds for arbitrary multiplicities, since subtracting
+$Q(y)$ times the integral from $E(y)$ leaves the polynomial
+obtained by integrating the divided difference of $Q$.
+Writing $\|\cdot\|_1$ for arc length integration on this circle,
+\[
+ \|E\|_1+n\|(1-y^2)E\|_1
+ \lesssim \frac{\gamma^2}{n}+\frac{\gamma d}{n}
+                    +\frac{\gamma d^2}{n}.
+\]
+Here the integrals of $|1-y|^{-4}$ and $|1-y|^{-3}$ are
+$O(n^3)$ and $O(n^2)$, and the integral of $|1-y|^{-1}$ is
+$O(\log n)$. The left side times an absolute constant bounds
+$V_n(\Pi E)$. To see this, multiply the remainder formula by
+$1-y^2=(1-u^2)+(u-y)(u+y)$. For the integral containing $1-u^2$
+the first $n$ coefficients are each bounded by
+$C\|(1-y^2)E\|_1$, since $R^{-n}=O(1)$. The other integral
+is linear with coefficients bounded by $C\|E\|_1$. Use the
+coefficient sum bound for $Q$ and the same Cauchy estimate on
+$(1-y^2)E$ itself. The remainder quotient on $|y|\le1/4$
+is $O(\|E\|_1)$.
+Thus for sufficiently small $\gamma$, then $\varepsilon\le\gamma$,
+\begin{equation}\label{eq:local-proj}
+ V_n(\Pi D)\le C\gamma/n,\qquad
+ \left|\frac{D-\Pi D}{Q}\right|\le C\gamma/n
+ \quad (|y|\le1/4),\qquad
+ \frac{D-\Pi D}{Q}\ge c_0\gamma/n
+ \quad (-1/4\le y\le1/4)
+\end{equation}
+with $c_0>0$. All estimates are independent of the spacings.
+
+\paragraph{Unshifted finite-arm construction.}
+Take the compact convex ball of real polynomials of degree below
+$n$ with $V_n(T)\le 2C\gamma/n$, increasing $C$ if needed.
+By Section~\ref{sec:optical} the admittance $z(1+T(y))$ is
+realized on a half-line by a density $B\sigma^2$, with
+$1/2\le\sigma\le2$ and optical coordinate $s_{\rm opt}$ satisfying
+$d s_{\rm opt}/dx=\sigma$. Indeed \eqref{eq:opticalnorm} costs
+at most $2C_1C\gamma$ and $z$ itself is the spectral variable.
+Use $\sigma=1$ on the other arm. We restrict each profile to
+its full given physical length and impose reflection at its end.
+The density is between $B/4$ and $4B$, hence between one and
+$K$ once $C_b\ge4/(\gamma\varepsilon^2)$ and $n$ is large.
+
+On $|y|\le1/3$, $\Re z\ge1/(2d)$ and
+$|\arg z|\le2\arctan(1/3)<\pi/4$, so $\Re r>0$.
+Normalize both solutions to one at the attachment. By the
+amplitude estimates in \eqref{eq:opticalamp} the ideal solution
+satisfies
+\[
+ |f_I'(\ell_i)|\le C|z|\exp(-(\Re z)\ell_i/2).
+\]
+The finite one has modulus at most one since
+$(|f_F|^2)''=2|f_F'|^2+2w\Re(r)|f_F|^2\ge0$
+and $f_F'(\ell_i)=0$. The Wronskian at the reflecting endpoint
+therefore gives
+\[
+ |h_{i,F}-h_{i,I}|/|z|\le C e^{-n/(4\varepsilon)}.
+\]
+In particular no loss involving $1/L$ appears even when the
+lengths are extremely unequal. Here $r m=bc z^2$ and
+$|h_{i,I}|=O(|z|)$. The normalized mean on this disk changes
+by at most $C e^{-n/(4\varepsilon)}$.
+
+Smooth the finite profiles, setting them to one near the attachments,
+continuously over the polynomial ball. For each fixed choice of
+parameters the inverse in Section~\ref{sec:optical} is continuous
+in $L^1$ for the logarithmic derivative and hence uniform on compact
+optical intervals for $\sigma$. Its coordinates have derivatives
+bounded above and away from zero. Physical densities therefore
+form a compact family in $L^1$ on each finite arm. Extension by one,
+a common smooth approximate identity and a cutoff to one near zero
+preserve the bounds $1\le w\le4B$ and approximate uniformly in the
+$L^1$ metric. Transfer entries depend continuously on $w$ there
+by the Volterra equation, and reflecting denominators stay nonzero
+on the disk by $\Re r>0$ and the energy identity. By compactness,
+the normalized smoothed mean $M_T/m$ can be kept within
+$e^{-100n}$ of the finite one uniformly on that disk. This choice
+does not impose a fixed derivative bound on $w$.
+
+\paragraph{Exact correction in the interior.}
+The function
+\[
+ F_T=\frac{M_T-M_\infty}{mD_1}
+\]
+is continuous in $T$ and holomorphic with modulus at most
+$e^{-80n}$ on $|y|\le1/3$, after reducing $\varepsilon$.
+Take the circle of radius $1/3$ in the Cauchy remainder formula.
+Since $|Q|\ge(1/3-1/(4n))^n$, both
+$V_n(\Pi F_T)$ and $\sup_{|y|\le1/4}|(F_T-\Pi F_T)/Q|$
+are at most $e^{-60n}$. For the coefficient estimate use the
+contour for $\Pi F_T$ with kernel $(Q(u)-Q(y))/(u-y)$,
+whose coefficient sum in $y$ is at most $n e^{1/4}$.
+Thus the map $T\mapsto-\Pi(D+F_T)$ preserves the ball by
+\eqref{eq:local-proj}. It has a fixed point by Brouwer's theorem.
+At that point
+\[
+ \frac{M_T(r(y))}{m}-1=Q(y)G(y),\qquad
+ G=D_1\left(\frac{D-\Pi D}{Q}+\frac{F_T-\Pi F_T}{Q}\right).
+\]
+The function $G$ is holomorphic and bounded in modulus by
+$C\gamma/n$ on $|y|\le1/4$, and is at least
+$c_1\gamma/n>0$ for real $|y|\le1/4$.
+Thus the prescribed orders are exact. The derivative $r'(y)$
+is strictly positive on the real interval $[-1/8,1/8]$.
+
+Cauchy estimates give $|(\log G)'|+|(\log G)''|\le C$ on
+the real interval $[-1/8,1/8]$. Away from the nodes the
+logarithmic derivative of the excess is
+\[
+ \sum_i \frac{2m_i}{y-y_i}+(\log G)' .
+\]
+Its derivative is at most $-c_2 n+C<0$. It decreases from
+$+\infty$ to $-\infty$ between successive nodes, giving precisely
+one simple maximum in each gap. Outside the extreme nodes
+the sum alone has absolute value at least $c_3n$, so there are
+no additional critical points on the stated interval.
+
+\paragraph{The global level on equal short arms.}
+If $\ell_1=\ell_2=L$ is sufficiently small, zero can be kept as
+the unique global minimum throughout the construction. To see this,
+write $\mu_i=\rho_i(0)$ and $r_0=1/(BL^2)$.
+Choose the smoothing also to preserve
+$BL/8\le\mu_i\le4BL$. For $0<r\le r_0$,
+$\mu_i-\rho_i(r)\le rL\mu_i\rho_i(r)$ by convexity of the
+normalized reflecting solution. Thus $\rho_i(r)\ge BL/40$.
+Replacing the path factors by their initial values gives
+\[
+ M(r)-M(0)\ge r\rho_1(r)\rho_2(r)
+ \left(bc-\frac{L\mu_1}{\rho_2(r)}
+           -\frac{cL\mu_2}{\rho_1(r)}\right)>0
+\]
+when $320L<bc$. Before smoothing, the density is at least $B/4$
+on both arms. For $r\ge r_0$ comparison with the constant
+profile $B/4$ gives
+\[
+ M(r)\ge bc\,r\rho_1(r)\rho_2(r)
+ \ge (bc B/4)\tanh^2(1/2).
+\]
+This exceeds $M(0)\le1/2+4(1+c)BL$ by a positive uniform
+margin for sufficiently small $L$ and large $n$. Preserve this
+strict comparison with $M(0)$ through $r=384$ by the same
+compactness argument when smoothing. At larger rates
+\eqref{eq:anchor} gives $M'>0$. The smoothing can be chosen
+to meet all these requirements before the fixed point is taken.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:local-separation}]
+For $L\le1$ and large $KL^2$ take the largest even $n$ with
+$C_b n^4\le KL^2$ and all $m_i=1$ in
+Lemma~\ref{prop:local-flats}. It yields $n/2$ strict local
+minima and $n-1$ distinct positive stationary points in the
+construction interval. When both lengths are $K^{-1/3}$ we have
+\[
+ M(0)\le\tfrac12+4B(1+c)K^{-1/3}=o(Bbc)=o(m),
+\]
+so each of the displayed minima is strictly nonglobal. The
+preceding comparison gives uniqueness at zero for that construction.
+Independently,
+Theorem~\ref{thm:fixedposition} bounds the global count by a
+constant. For $L\ge1$ the fixed-position global construction
+already attains order $\Phi(K,L)$. For bounded $\Phi$ use
+existence of a minimum and the additive one for stationary points.
+The upper bounds follow from Theorem~\ref{thm:asymlength}.
+Monotonicity gives the comparison under caps, taking both
+lengths equal to their respective caps for the lower bound.
+\end{proof}
+
+\paragraph{Independent finite-layer check.}
+The supplement \texttt{junction/local-finite.md} gives a second,
+elementary construction with $b=c=1/2$, $KL^3=1$ and uniquely
+optimal zero. It uses one layered and one homogeneous reflector.
+The script
+\texttt{junction/local\_certificate.py} certifies alternating derivative
+signs at 32 ordered rates for $K=10^{816}$ and $L=10^{-272}$.
+Each of the 16 disjoint intervals with signs $-,+$ contains a
+strict local minimum by analyticity. This test uses very large
+contrast and does not force the local minima to have the same
+height. The equal-height and sharp-order statements use the
+preceding construction.

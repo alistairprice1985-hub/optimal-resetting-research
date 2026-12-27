@@ -1,0 +1,5 @@
+Loaded 2124 project modules
+Theorems roots 41724, reached 95766 declarations
+Theorems axiom union #[Classical.choice, propext, Quot.sound]
+All constants roots 49341, reached 98339 declarations
+All constants axiom union #[Classical.choice, propext, Quot.sound]

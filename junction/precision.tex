@@ -1,0 +1,371 @@
+
+\subsection{Interpolation on many scales}\label{sec:scaleinterp}
+
+The lower bound requires many more rates per logarithmic interval
+than the small-amplitude construction of Section~\ref{sec:barrier}
+can supply when $E$ is large. We now prove a rational interpolation
+estimate in the variable $\lambda=\sqrt{1+Br}$ from
+Section~\ref{sec:invsquare}. The key bound is in terms of the
+\emph{sum} of the nodes. It has no separate factor depending on
+their number.
+
+Use the unit path with $0<b\le1/2$, $c=1-b$. Keep the choices of
+$\kappa_i$ and the common level $m=4B/(3b)$ from
+Section~\ref{sec:invsquare}, and allow the first ideal admittance to be
+$\kappa_1(\lambda-1)(1+U(\lambda))$, with the second unchanged.
+Write $A=W/(bc)$ and $a=(b^2+c^2)/6$. With $r=(\lambda^2-1)/B$
+put
+\[
+ D_1=\frac{A(\lambda-1)+3S/2}{\lambda+1},\qquad
+ D=\frac{(\lambda+1)P/m+(A-1)(\lambda-1)+3(S-1)/2+(V/c-1)/2}
+          {A(\lambda-1)+3S/2}.
+\]
+The normalized ideal mean is $1+D_1(D+U)$. For real $\lambda\ge1$,
+$D_1\ge3/4$, and
+\begin{equation}\label{eq:precisedefect}
+ D(\lambda)\ge \frac{r}{12+r}
+\end{equation}
+since $A,S\ge1+r/12$ and the remaining terms in the numerator
+are nonnegative. For $2\le|\lambda|\le c_1\sqrt B$, the path series give
+\begin{equation}\label{eq:preciseapprox}
+ D(\lambda)=a\lambda^2/B+
+ O\big(|\lambda|/B+|\lambda|^4/B^2\big).
+\end{equation}
+Indeed the denominator differs from $\lambda+1/2$ by
+$O((1+|\lambda|)|r|)$, and $A=1+ar+O(|r|^2)$,
+$S,V/c=1+O(|r|)$, $P/m=O(1/B)$. Take $c_1$ small absolutely.
+In this disk the only possible pole of $D$ is simple, real and
+within $1/4$ of $-1/2$, by the same denominator estimate and
+Rouch\'e's theorem. On the imaginary axis with $|\lambda|\le2$,
+$D$ and its first two derivatives are $O(1/B)$, by the same
+series on a fixed neighborhood. All these bounds are uniform in $b$.
+
+For a strictly proper rational function $T$ with all poles in the
+open left half-plane, let $\|T\|_{\rm L}$ denote the $L^1$ norm of
+its inverse Laplace transform, a finite sum of exponential polynomials.
+For this norm the local inverse in Section~\ref{sec:optical} applies
+directly with transform variable $\lambda$. The condition
+\begin{equation}\label{eq:preciseT}
+ T(\lambda)=\frac{\lambda-1}{\lambda}U(\lambda)
+\end{equation}
+ensures the required form of the admittance by the shift at
+$\lambda=1$. In this application $U$ vanishes at zero and is regular
+at one, so $T$ is regular at zero and $T(1)=0$. Its limit at infinity
+is zero. The initial factor $1+T(1)$ in the notation of
+Section~\ref{sec:optical}, where the argument was a disk variable,
+is therefore one here.
+
+\begin{lemma}\label{lem:scaleinterp}
+Let $\lambda_i\ge2$ be distinct, and set
+\[
+ J=4\sum_i\lambda_i,\quad H_-=\sum_i 1/\lambda_i,\qquad
+ Q(\lambda)=\prod_i\left(\frac{\lambda-\lambda_i}
+                                  {\lambda+\lambda_i}\right)^2 .
+\]
+Suppose $J$ is sufficiently large, $H_-\le\sqrt J$ and
+$J\le\delta_1\sqrt B$ for an absolute $\delta_1>0$ sufficiently small.
+There is a real strictly proper rational $U$, with poles in the
+open left half-plane and $U(0)=0$, satisfying
+\[
+ \|T\|_{\rm L}\le C J^2/B,\qquad
+ D+U\ge c_2 Q(\lambda)\min(\lambda^2/B,1),\qquad \lambda\ge1.
+\]
+At every node $D+U$ has a zero of order exactly two.
+\end{lemma}
+
+\begin{proof}
+On a circle $|z|=R_0$ with $2J\le R_0\le c_1\sqrt B$ the reciprocal
+of $Q$ is bounded absolutely. In fact each logarithm of an absolute
+factor is bounded by $C\lambda_i/R_0$. For $|\lambda|<R_0$ put
+\[
+ F(\lambda)=\frac1{2\pi i}\int_{|z|=R_0}
+              \frac{D(z)}{Q(z)(z-\lambda)}\,\dd z .
+\]
+This is the nonnegative-power part of the Laurent expansion of
+$D/Q$ on the annulus, independent of the chosen circle.
+The function $U_0=QF-D$ extends to a strictly proper rational
+function. Indeed $D/Q-F$ inside the disk is the sum of its
+principal parts, by subtracting the poles before applying Cauchy's
+formula. Multiplication by $Q$ removes the poles at the positive
+nodes. For $|\lambda|>R_0$ one can compute the extension as $Q$
+times the same contour integral, with $\lambda$ now exterior.
+Consequently, using $R_0=2J$, for $|\lambda|\ge4J$ in the closed
+right half-plane,
+\begin{equation}\label{eq:precisetail}
+ |U_0(\lambda)|\le C J^3/(B|\lambda|),\qquad
+ |U_0'(\lambda)|\le C J^3/(B|\lambda|^2).
+\end{equation}
+Here $|Q|\le1$ and $|Q'|\le J/|\lambda|^2$ follow by the product rule.
+
+Write $F_0=F(0)$ and $F_1=F'(0)$. Replacing $D(z)$ by $az^2/B$
+gives exactly $a(\lambda^2+J\lambda+J^2/2)/B$ in this integral,
+because $1/Q(z)=1+J/z+J^2/(2z^2)+O(z^{-3})$ at infinity.
+For any fixed $A_*>4$, use $R_0=2A_*J$ and
+\eqref{eq:preciseapprox}. By Cauchy's estimates, for
+$|\lambda|\le A_*J$ we have
+\begin{align*}
+ F_0&=(a/2+O_{A_*}(\eta))J^2/B,\quad
+ F_1=(a+O_{A_*}(\eta))J/B,\\
+ F(\lambda)-F_0-F_1\lambda&=
+       (a+O_{A_*}(\eta))\lambda^2/B,\qquad
+ \eta=1/J+J^2/B.
+\end{align*}
+For bounds only through $4J$ one can take $A_*=5$ here, giving
+absolute constants. The derivative of the Taylor remainder on
+$|\lambda|\le4J$ is $O(|\lambda|/B)$ by its convergent series.
+
+We adjust the constant and linear parts. Choose a fixed $C_0$ with
+$C_0\ge2B|D(0)|$ and put
+\[
+\begin{split}
+ F_*(\lambda)={}& F(\lambda)-F_0-F_1\lambda+
+       F_1\frac{\lambda^2}{\lambda+J}
+       +(F_0+JF_1)\frac{\lambda^2}{(\lambda+J)^2}\\
+ &+\frac{D(0)}{1+\lambda}+\frac{C_0\lambda}{B(1+\lambda)^2},
+ \qquad U=U_0+Q(F_*-F).
+\end{split}
+\]
+The correction $F_*-F$ is strictly proper rational. Thus
+\eqref{eq:precisetail} holds for $U$ as well, by direct expansion
+of the correction and the bounds on $F_0,F_1$ with $A_*=5$.
+Since $Q(0)=1$, $U(0)=0$. On the real interval $[1,A_*J]$ the
+sum of the last two terms of $F_*$ is nonnegative. The preceding
+three terms, counting the Taylor remainder as one, give
+$F_*\ge a\lambda^2/(2B)$ for sufficiently small $\eta$ depending
+on $A_*$. On this interval $D+U=QF_*$. This includes all the nodes.
+To fix the constants, first take $A_*$ sufficiently large that
+\eqref{eq:precisetail} for $U$ is less than half the lower bound
+\eqref{eq:precisedefect} for $\lambda\ge A_*J$ when $J^2/B$ is
+small. Then decrease $\delta_1$ and increase the lower bound on
+$J$ to justify the contour and Taylor estimates. This proves
+the assertions on the real axis.
+
+
+\paragraph{Cost of the rational correction.}
+On the imaginary axis, for $1\le|\lambda|\le4J$ we have
+$|F_*|\le C|\lambda|^2/B$, $|F_*'|\le C|\lambda|/B$ by construction.
+Both bounds hold for $D$ as well, by \eqref{eq:preciseapprox} and
+Cauchy on disks of radius a fixed small multiple of $|\lambda|$
+away from the possible pole. Hence $|T|\le C|\lambda|^2/B$ and
+$|T'|\le CJ/B$ there, since $|Q|\le1$ and $|Q'|\le J/|\lambda|^2$.
+When $|\lambda|\le1$ on this axis,
+$|Q'|\le C H_-$, $|Q''|\le C(H_-+H_-^2)$ by differentiating the
+factors directly. The function $F_*$ and its first two derivatives
+are $O(1/B)$ there. Thus $U,U',U''$ are $O(J/B)$. Since $U(0)=0$,
+\[
+ \frac{U(\lambda)}{\lambda}=\int_0^1 U'(v\lambda)\,\dd v,\qquad
+ \left(\frac{U(\lambda)}{\lambda}\right)'=
+    \int_0^1 vU''(v\lambda)\,\dd v .
+\]
+In particular the singularity in $T=U-U/\lambda$ is removable
+and both $T$ and $T'$ are $O(J/B)$. On the remaining tails use
+\eqref{eq:precisetail} for $U$.
+
+These estimates give $\|T\|_2\le CJ^{5/2}/B$ and
+$\|T'\|_2\le CJ^{3/2}/B$ on the imaginary axis. For the inverse
+Laplace density $g$, Plancherel gives the corresponding estimates
+for $\|g\|_2$ and $\|s g(s)\|_2$, extending $g$ by zero for $s<0$.
+Therefore
+\[
+ \|g\|_1\le J^{-1/2}\|g\|_2+J^{1/2}\|s g(s)\|_2\le C J^2/B
+\]
+by splitting at $s=1/J$. This proves the lemma.
+\end{proof}
+
+\subsection{Separated contacts on finite arms}
+
+Choose $b=\min(1,L)/2$, $c=1-b$, and put
+\[
+ B=Kb^2/1024,\qquad X=b\min(B^{1/4},L/(2b)),\qquad
+ H=\log(1+X/b),\qquad W_*=B^{1/4}\sqrt H .
+\]
+For $B$ sufficiently large, $W_*\asymp\Phi$.
+For $L\le1$ this uses $H=\log 2$ and $\log(1+L)\asymp L$.
+For $L>1$ it follows from $B=K/4096$ and
+$H\asymp\log(1+\min(K,L))$. In particular
+$\log 2\le H\le\log(1+B^{1/4})$.
+
+\begin{lemma}\label{lem:precisiongrid}
+There exist absolute constants $c_3>0$, $C_3<\infty$ such that
+for every integer
+$\log B\le p\le c_3W_*$ and all sufficiently large $B$ one can
+realize at least
+\[
+ c_3 p(1+\log(W_*/p))
+\]
+distinct positive nondegenerate global minima. Between every
+consecutive pair, the mean rises by a fraction at least
+$e^{-C_3p}$ of the minimum. The density is smooth, lies in $[1,K]$
+and equals one on the path and near both attachments.
+\end{lemma}
+\begin{proof}
+Choose a small fixed $\gamma>0$ and a large fixed $A_0$. Take
+the geometric list
+\[
+ l=A_0p/H,\qquad u=\gamma\sqrt B/p,\qquad
+ \lambda_j=l\exp(j/p)\le u,\quad j=0,1,\ldots .
+\]
+We take $c_3$ sufficiently small depending on $\gamma,A_0$, so
+$u/l=(\gamma/A_0)(W_*/p)^2\ge 4$ and
+$\log(u/l)\ge\log(W_*/p)$. The list size is at least the
+required number, and $l\ge2$.
+With the notation of Lemma~\ref{lem:scaleinterp},
+$J\asymp p u\asymp \gamma\sqrt B$ and $H_-\le C p/l\le C H$ by
+geometric summation. In particular $H_-\le\sqrt J$ for large $B$.
+Fix $\gamma$ small enough that the lemma applies and $\|T\|_{\rm L}$
+is inside half the radius allowed by the optical inverse.
+The ideal profiles from \eqref{eq:preciseT} have exactly the
+required contacts. We show how to keep them after terminating
+and smoothing.
+
+\paragraph{Cost of separated interpolation.}
+Let $L_j(\lambda)=(\lambda-\lambda_j)/(\lambda+\lambda_j)$,
+$Q_j=Q/L_j^2$, and let $\mathcal D_j$ be the closed complex disk
+of center $\lambda_j$ and radius $\lambda_j/(20p)$. The disks are
+disjoint. For an absolute constant $C$,
+\begin{equation}\label{eq:preciseproduct}
+ \begin{aligned}
+ |Q_j|&\ge e^{-Cp} &&\text{on }\mathcal D_j,\\
+ |Q|&\ge e^{-Cp} &&\text{on each }\partial\mathcal D_j
+ \text{ and on the positive axis outside the disks}.
+ \end{aligned}
+\end{equation}
+Indeed for $\Rea\lambda\ge0$ each $|L_i|$ is at least
+$\tanh(|\log|\lambda|-\log\lambda_i|/2)$ by the triangle
+inequality and the reverse triangle inequality. On the disk about
+$j$, omitting $j$, the distances of these logarithms are at
+least $|i-j|/(2p)$. On its boundary the omitted factor is at
+least $1/(50p)$. Outside the disks on the positive axis the
+nearest factor is at least $1/(50p)$, and all other logarithmic
+distances, in increasing order, are bounded below by a constant
+times their index divided by $p$. The sum of the negative logarithms
+is $O(p)$ since the decreasing function $-\log\tanh(t/2)$
+is integrable on $(0,\infty)$.
+
+For the variation in $U$ use the $2k$ real basis functions
+\[
+ V_j=Q_j\frac{4\lambda\lambda_j}{(\lambda+\lambda_j)^2},
+ \quad V_j L_j,\qquad 0\le j<k ,
+\]
+where $k$ is the number of nodes. Each has a double zero at
+every other node. At $\lambda_j$ the first value is $Q_j(\lambda_j)$,
+and the second function has value zero and scaled derivative
+$\lambda_j(V_j L_j)'=Q_j(\lambda_j)/2$.
+The first scaled derivative is bounded by an absolute constant
+by Cauchy on $|\lambda-\lambda_j|=\lambda_j/2$, since the factors
+are uniformly bounded there. Thus any list of values and
+$\lambda_j$ times first derivatives of maximum modulus $d$ can
+be interpolated with coefficient maximum at most $e^{Cp}d$.
+The same bound, after increasing $C$, holds for the supremum of
+the resulting correction in the closed right half-plane and for
+its cost in the norm of \eqref{eq:preciseT}.
+
+For the last assertion, there are only polynomially many nodes
+in $B$, and all $2\le\lambda_j\le\sqrt B$. The rational factor
+multiplying $Q_j$ in $(1-1/\lambda)V_j$ is
+$4\lambda_j(\lambda-1)/(\lambda+\lambda_j)^2$.
+Its absolute value and that of its derivative on the imaginary
+axis are bounded by $C\sqrt B/(1+|\lambda|)$. The other factors
+have modulus one there and their product has derivative bounded
+by $Ck$. Plancherel and the split at $s=1$ thus bound the
+Laplace cost by a fixed polynomial in $B$, absorbed since
+$p\ge\log B$. This reasoning also bounds the cost and supremum for
+arbitrary coefficients of modulus at most $d$ by $e^{Cp}d$.
+
+
+\paragraph{Removing the finite-length error.}
+Use coefficients in the closed cube of radius $e^{-A_1p}$
+for these basis functions. Denote their sum with coefficients
+by $V_*$, so the input is now $U+V_*$. Choose $A_1$ sufficiently
+large compared with the absolute constants above. The cost stays
+inside the radius of the optical inverse. The ideal normalized
+mean changes by $D_1 V_*$.
+
+Use the shifted construction of Section~\ref{sec:invsquare}
+through physical distance $X$ and the terminal density $1024B/b^2$
+after that. The lower bound in \eqref{eq:invdensity} exceeds one
+in physical density throughout the retained part, since
+$X/b\le B^{1/4}$. Also $\ell_i-X\ge b$.
+By the terminal comparison in that section, this change can only
+increase the real objective. On the doubled disks $2\mathcal D_j$
+(the radius is doubled about the same center), write $\mathcal E$
+for the difference of the finite and modified ideal normalized means.
+There $\Rea(\lambda^2-1)>0$, $|r|\le1$ for large $B$,
+$\Rea\lambda-1\ge\lambda_j/3$ and $s(X)\ge H/2$.
+Here $\Rea\sqrt{\lambda^2-1}\ge1$ since
+$\Rea\lambda\ge0.9\lambda_j$, $|\Im\lambda|\le0.1\lambda_j$
+and $\lambda_j\ge2$. Thus the terminal hyperbolic tangent has
+modulus at most two even for the first nodes.
+The Wronskian estimate in Section~\ref{sec:invsquare} gives
+\[
+ |\mathcal E|\le C B^C\exp(-A_0 p/6).
+\]
+Indeed it bounds the change in $b h_i$ by a fixed polynomial
+in $|\lambda|$ times $\exp(-(\Rea\lambda-1)s(X))$.
+The ideal $b h_i$ are $O(1+|\lambda|)$, and in the normalized
+formula one divides by $\lambda^2-1$ and by $b\kappa_i$ bounded
+away from zero. No inverse power of the possibly small $b$ is lost.
+The same estimate, with a larger constant, holds after smoothing,
+choosing the smoothing accuracy $e^{-A_0p}$ on the doubled disks
+and on $0\le r\le B/b$. The compact-family argument there applies
+because the finite-dimensional inputs depend continuously in
+Laplace norm on the coefficients. We use $\mathcal E$ for the
+error after smoothing as well. In particular on this real interval
+$\mathcal E\ge-e^{-A_0p}$.
+
+On the doubled disks $D_1$ is bounded and bounded away from zero
+by its formula, since $|r|=O(\gamma^2/p^2)$.
+Map the coefficients to those interpolating $-\mathcal E/D_1$
+in value and scaled derivative at each node. The error is
+holomorphic there. Cauchy's estimate costs only a factor $20p$
+for the scaled derivatives. The map is continuous by continuous
+dependence of the transfer equations and the Cauchy formula.
+By \eqref{eq:preciseproduct} and the interpolation estimate it
+maps the cube into itself if $A_0$ is chosen sufficiently large
+after $A_1$. All previous exponential costs used absolute constants
+independent of $A_0$ once $A_0\ge 2$, and $c_3$ can be decreased
+last. Brouwer's theorem gives a fixed point.
+
+\paragraph{Excluding extra global minima.}
+At the fixed point the excess over one, divided by $D_1$, is
+\[
+ D+U+V_*+\mathcal E/D_1.
+\]
+On real $\lambda\ge1$ outside the disks and with $r\le B/b$,
+the first two terms sum to at least $c e^{-Cp}/B$.
+This dominates both $|V_*|$ and the possible negative part of
+$\mathcal E/D_1$, by the choices above. Inside $\mathcal D_j$,
+$(V_*+\mathcal E/D_1)/Q$ is analytic, since the numerator vanishes
+to order at least two at the node. By \eqref{eq:preciseproduct}
+and the maximum principle its modulus is at most $e^{-2p}$,
+by increasing $A_1$ and then $A_0$ if necessary. Throughout
+the real diameter the unperturbed quotient $F_*$ is bounded
+below by $c/B$, also at the node. This proves strict excess
+away from the contacts and positive curvature there.
+For $r\ge B/b$ the path contribution alone is at least
+$B/(960b)>1$ as in Section~\ref{sec:invsquare}.
+The geometric midpoints in $\lambda$ lie outside the disks,
+giving the required barriers. This finishes the proof.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:precision}]
+For bounded $B$ one minimum suffices up to constants. For
+sufficiently large $B$, consider first $E\ge C_4\log B$.
+Choose
+\[
+ p=\left\lfloor c_4\min(E,W_*)\right\rfloor
+\]
+with $0<c_4<\min(c_3,1/(2C_3),1/2)$, then take $C_4$ sufficiently
+large. We have $p\ge\log B$ since $W_*/\log B\to\infty$ uniformly.
+The preceding lemma gives a barrier at least $\varepsilon$ and
+a count of the asserted order, since $W_*\asymp\Phi$.
+
+For $E<C_4\log B$ use Theorem~\ref{thm:barrier} at the larger
+of $\varepsilon$ and $T_{\rm bar}^{-1/10}$, where
+$T_{\rm bar}=4096 B$. It gives at least a constant times
+$E\log B$ wells, including when $E$ is within a fixed factor
+of $\log B$. Here $\log\Phi\asymp\log B$ so this suffices.
+Finally the displayed bound in Theorem~\ref{thm:precision}
+is nondecreasing in $\Phi$, giving the claim for length caps.
+\end{proof}
+

@@ -1,0 +1,180 @@
+\section{Two estimates for prescribing the admittance}\label{sec:optical}
+For the lower bound we need to realize many interpolation conditions
+without paying a large price in the range of the speed density.
+We give the estimates explicitly. We use the optical coordinate
+for a one-dimensional wave equation and its reflection amplitudes.
+These are standard inverse scattering tools. The estimates below
+keep track of the cost as the degree of interpolation grows.
+
+Let $d>0$, $\Rea z>0$, $p=dz$ and $y=(p-1)/(p+1)$.
+\paragraph{A Laplace norm estimate.}
+Let $T(y)=\sum_{j<n}\beta_j y^j$ have real coefficients.
+For any analytic germ $U$ at zero define
+\[
+ V_n(U)=\sum_{j=0}^{n-1}|[y^j](1-y^2)U(y)|.
+\]
+This quantity bounds each $|\beta_j|$ when $U=T$ and controls
+the variation of the coefficients within each parity class.
+Write
+\[
+ T((p-1)/(p+1))=T(1)+\int_0^\infty e^{-p x}g(x)\,dx.
+\]
+We claim that
+\begin{equation}\label{eq:opticalnorm}
+ |T(1)|+\|g\|_1\le C_1 n V_n(T).
+\end{equation}
+Indeed it suffices to prove an $O(m)$ estimate for
+$\sum_{0\le j<m}(\pm y)^j$, $1\le m\le n$.
+A parity prefix is a half-sum or half-difference of these.
+Each truncated series $y^j/(1-y^2)$ through degree $n-1$
+is a difference of two parity prefixes. Expanding $T$ in
+these truncated series proves the reduction.
+
+Use $L_i=L_i^{(0)}$ for the Laguerre polynomials. Integration
+of the generating function below gives
+$\int_0^\infty e^{-(1+p)x}L_i(2x)\dd x=(p-1)^i/(1+p)^{i+1}$.
+For either choice of sign put $b_i=\sum_{i<j<m}(\pm1)^j$
+for $i\ge0$. Since $1-y=2/(1+p)$, the Laguerre integral gives
+$g(x)=-2e^{-x}\sum b_i L_i(2x)$.
+For the alternating sum, $|b_i|\le1$, so that
+$\int g^2=2\sum b_i^2=O(m)$ by orthogonality.
+The recurrence
+\[
+ XL_i=(2i+1)L_i-(i+1)L_{i+1}-i L_{i-1}
+\]
+also gives $\int x^2g^2=O(m^3)$, since every coefficient
+of $X\sum b_i L_i(X)$ is $O(m)$ and there are at most $m$ such
+coefficients. Cauchy--Schwarz on $[0,m]$ and $[m,\infty)$,
+with the latter integral using the weight $x^2$, gives the result.
+
+For the positive sum take $m\ge2$. Now
+$\sum b_i L_i(X)=L_{m-2}^{(2)}(X)$, using the generating function
+\[
+ \sum_{j\ge0}L_j^{(\alpha)}(X)t^j
+ =(1-t)^{-1-\alpha}\exp(-Xt/(1-t)).
+\]
+In particular $\int g^2=O(m^3)$, enough on $[0,1/m]$.
+For $\alpha=5/4$ the same generating function gives
+\[
+ L_{m-2}^{(2)}=\sum_{j=0}^{m-2}c_{m-2-j} L_j^{(\alpha)},
+ \qquad c_l=[t^l](1-t)^{\alpha-2}=O((l+1)^{1-\alpha}).
+\]
+Orthogonality for $X^\alpha e^{-X}$ gives
+\[
+ \int_0^\infty x^\alpha g(x)^2\,dx
+ =2^{1-\alpha}\sum_{j=0}^{m-2} c_{m-2-j}^2
+ \frac{\Gamma(j+1+\alpha)}{j!}
+ =O(m^{3-\alpha}).
+\]
+Here the orthogonality and norms follow by integrating the product
+of two generating functions against the weight, giving
+$\Gamma(1+\alpha)(1-tu)^{-1-\alpha}$ in variables $t,u$.
+The coefficient estimates follow from Stirling's formula, and
+$2-2\alpha>-1$ ensures the stated sum bound.
+Cauchy--Schwarz on $[1/m,\infty)$ now bounds the integral of
+$|g|$ by $O(m^{(3-\alpha)/2}m^{(\alpha-1)/2})=O(m)$.
+This proves \eqref{eq:opticalnorm}.
+
+\paragraph{Local inverse on a half-line.}
+For an integrable real function $k$ on $[0,\infty)$ with small
+$L^1$ norm and for $\sigma_0$ close to one, define
+\[
+ \sigma(s)=\sigma_0\exp\left(2\int_0^s k(v)\,dv\right),\quad
+ x(s)=\int_0^s\sigma(v)^{-1}\,dv,\qquad q(x(s))=\sigma(s)^2.
+\]
+Here $s$ is an optical coordinate. For
+$f_{xx}=z^2 q f$, introduce the amplitudes
+\[
+ a=\tfrac12 e^{zs}\sqrt\sigma(f-f_s/z),\qquad
+ b_*=\tfrac12 e^{zs}\sqrt\sigma(f+f_s/z).
+\]
+Direct differentiation yields $a'=kb_*$ and $b_*'=2zb_*+ka$,
+where the derivatives use $s$. Consider the integral equations
+\begin{equation}\label{eq:opticalamp}
+ a(s)=1-\int_s^\infty k(v)b_*(v)\,dv,\qquad
+ b_*(s)=-\int_s^\infty e^{-2z(v-s)}k(v)a(v)\,dv .
+\end{equation}
+The integral operator on the pair with maximum supremum norm
+has norm at most $\|k\|_1$. Hence the solution exists by iteration
+and depends Lipschitz continuously on $k$ on a small ball, uniformly
+for $\Rea z>0$. The normalized response at $x=0$ is
+\[
+ H_\infty(z)=\sigma_0\frac{a(0)-b_*(0)}{a(0)+b_*(0)}.
+\]
+
+For completeness, the reflection quotient $b_*(0)/a(0)$ can be
+prescribed as $\mathcal L R(z)=\int_0^\infty e^{-2zs}R(s)\,ds$
+for any sufficiently small real $R\in L^1$.
+Indeed
+\[
+ a(0)=1+\mathcal L A(k),\qquad b_*(0)=-\mathcal L k+\mathcal L E(k)
+\]
+where $A$ starts at degree two and $E$ at degree three.
+To verify this, expand \eqref{eq:opticalamp} by substitution.
+Each nonconstant term of order $j$ integrates, up to sign,
+$\prod_i k(v_i)$ over $0\le v_1\le\cdots\le v_j$, with exponential
+$e^{-2z\lambda}$, where $\lambda$ is a nonempty sum of alternating
+gaps $v_i-v_{i-1}$, $v_0=0$. The linear form $\lambda$ is nonnegative
+on that simplex and has final coefficient one. Integrating in
+$v_j$ first therefore gives a Laplace density with norm at most
+$\|k\|_1^j$. There is at most one term of each degree per component.
+On the ball $\|k\|_1\le h<1$, the corresponding Lipschitz bound is
+$j h^{j-1}$ by telescoping the products. Thus
+\[
+ k=-R+E(k)-R*A(k)
+\]
+is a contraction of the closed ball for small fixed $h$ and
+$\|R\|_1\le h/2$, where $*$ denotes convolution on the positive
+half-line. Its solution depends continuously on $R$ and has norm
+$O(\|R\|_1)$.
+
+Take $\sigma_0=1+T(1)$, and rewrite the integral defining $g$
+as $\mathcal L G$ with $G(s)=(2/d)g(2s/d)$.
+For $|T(1)|+\|G\|_1$ sufficiently small the identity
+\[
+ \mathcal L R=-\frac{\mathcal L G}{2\sigma_0+\mathcal L G}
+\]
+defines $R$ by the convergent geometric series of convolution powers
+in $L^1$. The preceding inversion gives $H_\infty(z)=1+T(y)$.
+The construction depends continuously on $T$ in each fixed
+degree, with $\|k\|_1\le C n V_n(T)$. The amplitudes depend
+holomorphically on $z$ in the right half-plane by their convergent
+integral series. Only the smallness of $n V_n(T)$ is required.
+
+\paragraph{A bound for Hermite interpolation.}
+Let $n$ be even and $y_j$, $1\le j\le n/2$, distinct real points
+in $[-1/(4n),1/(4n)]$. Write $Q(y)=\prod_j(y-y_j)^2$.
+Its coefficients have sum of absolute values at most $e^{1/4}$.
+Let $\Pi E$ denote the polynomial of degree less than $n$ matching
+the values and first derivatives of $E$ at the points $y_j$.
+For $R_n=1-\alpha/n$ with $0<\alpha\le1/4$ and $E$ holomorphic
+on the closed disk of this radius, we have
+\begin{equation}\label{eq:projection}
+ V_n(\Pi E)\le C\left(\|E\|_1+\sqrt n\|(1-y^2)E\|_2\right)
+\end{equation}
+with the norms taken in arc length on the circle of radius $R_n$.
+On any circle enclosing the nodes
+within the domain of holomorphy we have
+\[
+ \Pi E(y)=\frac{1}{2\pi i}\int
+ \frac{E(s)}{Q(s)}\frac{Q(s)-Q(y)}{s-y}\,ds.
+\]
+Indeed this is a polynomial of degree less than $n$, with
+difference from $E$ divisible by $Q$ inside the circle by Cauchy's
+formula. For $|y|<R_n$ this gives
+\begin{align*}
+ (1-y^2)\Pi E(y)&=(1-y^2)E(y)-Q(y)
+ \frac{1}{2\pi i}\int_{|s|=R_n}
+ \frac{(1-s^2)E(s)}{Q(s)(s-y)}\,ds\\
+ &\quad -Q(y)\frac{1}{2\pi i}\int_{|s|=R_n}
+ \frac{(s+y)E(s)}{Q(s)}\,ds .
+\end{align*}
+Before multiplication by $Q$, the first two terms have first $n$
+coefficients of $\ell^2$ norm at most $C\|(1-y^2)E\|_2$ by
+Bessel's inequality for Fourier coefficients, since
+$R_n^{-n}=O(1)$ and $|Q|\ge1/2$ on this circle. Their $\ell^1$
+norm through degree $n-1$ is at most $\sqrt{n}$ times their
+$\ell^2$ norm. The last integral has coefficients bounded by
+$C\|E\|_1$. The coefficient sum bound for $Q$ gives
+\eqref{eq:projection}. No inverse distance between nodes occurs.
+

@@ -1,0 +1,572 @@
+\section{A fixed interior junction}\label{sec:fixedjunction}
+
+Let $L=\min(\ell_1,\ell_2)>0$ and $U=\max(\ell_1,\ell_2)$.
+For a prescribed $0<b<1$, let $N_b$ be the largest possible
+number of distinct \emph{global} minimizers when the junction
+stays at $b$. Put
+\[
+ \Psi(K,L,U)=1+\left(K\min\Big\{
+     \log^2(1+\min(K,L)),\ L U^2\Big\}\right)^{1/4}.
+\]
+
+Let $J_b$ be the largest possible number of distinct positive
+strict local minima with $M(r)<M(0)$. Also let $T_b$ be the largest
+possible count of positive stationary rates $r$, with multiplicity,
+for which
+\begin{equation}\label{eq:earlier}
+ \text{some } h\in(0,r]\text{ satisfies } M(h)\le M(0).
+\end{equation}
+One qualifying $h$ suffices for the entire remaining curve, even
+if the mean later exceeds $M(0)$. Both counts can vanish.
+
+\begin{theorem}\label{thm:fixedposition}
+For every fixed interior junction position,
+\[
+ N_b\asymp_b 1+J_b\asymp_b 1+T_b\asymp_b\Psi(K,L,U).
+\]
+The constants can be chosen uniformly for $b$ in any compact
+subinterval of $(0,1)$. The same estimates hold for length caps.
+The lower bounds permit smooth densities equal to one on the
+route and near both attachments. The upper bound for $N_b$ also
+holds counting each positive global minimum with its multiplicity
+as a zero of $M'$.
+\end{theorem}
+
+Two equal short arms give $1+(K L^3)^{1/4}$. More generally, when
+$0<L\le U\le1$, the transition occurs at $U\asymp\sqrt L$.
+The shorter length alone determines the order above that transition.
+Below it both lengths enter. In particular, a positive rate matching
+the mean without resetting limits how often the curve can still
+turn. Section~\ref{sec:local-separation} shows why the requirement
+$h>0$ matters. There can be many more local minima if the whole
+positive curve lies above $M(0)$.
+
+\subsection{The upper bound at fixed position}
+We prove an estimate using the actual masses and lengths.
+Write $\mu_i=\rho_i(0)$, $m=\mu_1+c\mu_2=M(0)-P(0)$.
+For $H\ge m$ put
+\[
+ d_0=\min_i\mu_i\ell_i,\qquad D_H=\frac{H\ell_1\ell_2}{bc}.
+\]
+Let $N$ count positive stationary rates with multiplicity at or
+after $h>0$. Suppose either
+\[
+  H=m,\quad M(h)\le M(0),\qquad\text{or}\qquad
+  M'(h)\le0,\quad M(h)\le P(0)+H.
+\]
+Then, with an absolute constant,
+\begin{equation}\label{eq:fixedmass}
+ N\le C\left(1+\big[R\min(d_0,D_H)\big]^{1/4}\right).
+\end{equation}
+This also bounds the count satisfying \eqref{eq:earlier} when
+$H=m$. For any finite nonempty selection use a witness $h$
+for its smallest member. This avoids taking a first strictly
+positive witness, which need not exist.
+
+\paragraph{An unbalanced pair.}
+For either arm, the Dirichlet--Neumann count through $100\tau^2$
+is at most $1+10\tau\sqrt{\mu_i\ell_i}$.
+Split it into $1+\lfloor10\tau\sqrt{\mu_i\ell_i}\rfloor$
+cells of equal mass for $\dd x/\ell_i+w\dd x/\mu_i$. Use the
+vanishing-at-left-endpoints argument of Section~\ref{sec:gap}.
+The product of the length and the $w$-mass on each cell is
+strictly below $1/(100\tau^2)$.
+This elementary estimate is sufficient here. Theorem 7.1 of
+Naderi and Nicolussi \cite{naderi} gives the stronger count
+$1+5\tau\sqrt{\mu_i\ell_i}$ by rescaling to an interval of
+unit length and unit mass and restricting the Neumann form
+domain at the Dirichlet end.
+If $d_0\le32 D_H$, take
+$\tau=\sqrt R/(10(1+[R\min(d_0,D_H)]^{1/4}))$ on the arm
+realizing $d_0$. Lemma~\ref{lem:asymcount} then proves
+\eqref{eq:fixedmass} for all positive stationary rates.
+
+\paragraph{The comparison at small rates.}
+Assume henceforth $d_0>32 D_H$. For $t>0$ the positive normalized
+solution on arm $i$ satisfies $0\le1-f_i(x)\le x t\rho_i(t)$ by
+convexity. Integrating gives
+\[
+ \mu_i-\rho_i(t)\le t\ell_i\mu_i\rho_i(t),\qquad
+ 1/\rho_i(t)\le1/\mu_i+t\ell_i .
+\]
+Write $s=1/(8D_H)$. For $0<t\le s$,
+\[
+ \frac{\ell_1\mu_1}{\mu_2}+\frac{c\ell_2\mu_2}{\mu_1}
+       +t\ell_1\ell_2 m
+ \le \frac{\ell_1\ell_2 m}{d_0}+s\ell_1\ell_2 m
+ \le \frac{5bc}{32}.
+\]
+Replacing the path factors by their initial values gives
+\[
+ M(t)-M(0)\ge t\rho_1(t)\rho_2(t)
+ \left(bc-\frac{\ell_1\mu_1}{\mu_2}
+         -\frac{c\ell_2\mu_2}{\mu_1}-t\ell_1\ell_2 m\right)>0 .
+\]
+Furthermore $u_i=s\ell_i\mu_i>4$, so
+\[
+ M(s)-P(0)\ \ge\ bc s\rho_1(s)\rho_2(s)
+ \ \ge\ 8H\prod_{i=1}^2 \frac{u_i}{1+u_i}
+ \ >\ \frac{128}{25}H.
+\]
+
+We also show that any $0<t\le s$ with $M(t)\le P(0)+H$
+has $M'(t)>0$. Put $v_i=t\ell_i\rho_i(t)$ and $\tau=t/s$.
+The product term gives $8v_1v_2\le\tau$, whereas
+$v_i\ge\tau u_i/(1+\tau u_i)\ge4\tau/(1+4\tau)$.
+Consequently each $v_i\le(1+4\tau)/32\le5/32$.
+The energy derivative gives
+$\rho_i+t\rho_i'=\int w_i f_i^2$ and $\rho_i=\int w_i f_i$.
+Thus $0\le-t\rho_i'/\rho_i\le v_i$ and
+$-\rho_i'\le\ell_i\mu_i\rho_i$.
+Because $tS'\ge S-1$, we have $(S\rho_1)'\ge\rho_1'$, and
+similarly $(V\rho_2)'\ge c\rho_2'$.
+The preceding bounds imply
+\[
+ \frac{-\rho_1'-c\rho_2'}{\rho_1\rho_2}
+ \le \frac{\ell_1\mu_1}{\rho_2}+\frac{c\ell_2\mu_2}{\rho_1}
+ \le 5bc/32,\qquad
+ \frac{(tW\rho_1\rho_2)'}{\rho_1\rho_2}
+ \ge bc(1-v_1-v_2)\ge22bc/32.
+\]
+Since $P'\ge0$, the claimed sign follows.
+In both alternatives for \eqref{eq:fixedmass}, $s<h$ and
+$M(h)-P(0)\le H$. We need only consider $h<R$ by
+\eqref{eq:anchor}.
+
+\paragraph{Growth relative to $s$.}
+For $s\le u\le16R$ each of $S,V,W$ and $P-P(0)$ satisfies
+\begin{equation}\label{eq:anchorpath}
+ F(u)\le (u/s)^{27} F(s).
+\end{equation}
+In fact $v W_0'(v)/W_0(v)\le24$ for $0<v\le16R$, by monotonicity
+of this expression until $R$ and concavity of $\log W_0$
+afterwards. Integration bounds the growth of $W$ by $(u/s)^{24}$.
+The energy comparisons for $S/W$ and $V/W$ cost one more
+power. For $C/W$ two more powers suffice, since $E_b(u)/E_b(s)
+\le (u/s)C_b(u)/C_b(s)$, where $E_b$ here denotes the path
+transfer entry. Indeed the quotient of the two prefix solutions
+$C_{[0,y]}(u)/C_{[0,y]}(s)$ increases in $y$ by the Wronskian
+identity. Integrate the equation once to obtain the bound for
+$E_b$ and use the formula for $C/W$ before \eqref{eq:anchor}.
+Twice substituting the Volterra equation gives
+\[
+ P(t)-P(0)=t\int_{0<y<x<1}(1-x)(x-y)w(x)w(y)
+                             C_{[0,y]}(t)\,\dd y\,\dd x.
+\]
+The prefix comparison over the whole path gives
+\eqref{eq:anchorpath} for this last function.
+
+\paragraph{A second disk for stationary points.}
+We give the estimate separately to exhibit its dependence on
+the change of the mean. The only restriction in this step is
+$0<s<h<R$. Write
+\[
+ \lambda=\sqrt{s/R},\quad \eta=\sqrt{s/h},\quad
+ B(x)=\frac{M(s/x^2)-P(0)}{M(s)-P(0)},\qquad
+ \delta=\frac{\int_s^h |M'(v)|\dd v}{M(s)-P(0)}.
+\]
+The denominator is strictly positive. For any finite selection
+of stationary rates $r_i\ge h$, repeated up to their orders,
+we claim
+\begin{equation}\label{eq:laterweights}
+ \sum_i\sqrt{s/r_i}\le C(1+\log^+(1/\delta)),\qquad
+ \sum_i\sqrt{r_i/R}\le C .
+\end{equation}
+In particular the first sum is bounded by an absolute constant
+after a change in either direction of at least
+$(M(s)-P(0))/2$.
+
+For $|x-1|\le 1-\lambda/2$, we have
+$\lambda/2\le|x|\le2$ and $\Rea x\ge |x|^2/2$.
+On $|z-x|\le |x|^2/8$ it follows that
+\[
+ 3|x|/4\le |z|\le5|x|/4,\qquad
+ \Rea z\ge3|x|^2/8,\qquad |s/z^2|<16R .
+\]
+The function $B$ is holomorphic there, since the right half-plane
+avoids the spectral cut under $z\mapsto s/z^2$.
+By the nonnegative Taylor coefficients and \eqref{eq:anchorpath},
+each path factor in $M(s/z^2)-P(0)$ is bounded by its value at $s$
+times $C|x|^{-54}$. For $p\ge0$,
+\[
+ \frac{1+sp}{|1+sp/z^2|}
+ \le \max(1,|z|^2)\frac{|z|}{\Rea z}\le \frac C{|x|}.
+\]
+The first inequality follows by comparing $|z^2+sp|$ with
+$(|z|^2+sp)\cos(\arg z)$. The positive mixtures for $\rho_i$
+and the four nonnegative terms in $M(s)-P(0)$ therefore give
+$|B(z)|\le C|x|^{-58}$. Cauchy's estimate gives
+$|x^{60}B'(x)|\le C$ throughout the original disk.
+
+Now $\int_\eta^1 |B'(x)|\dd x=\delta>0$ by analyticity and
+\eqref{eq:anchor}. Choose $y\in(\eta,1)$ with $|B'(y)|\ge\delta$.
+The disk centered at $y$ of radius $y-\lambda/2$ is contained
+in the original disk. Every $x_i=\sqrt{s/r_i}\in[\lambda,\eta]$
+is a zero of $x^{60}B'(x)$ of the desired multiplicity.
+Jensen's formula gives
+\[
+ \sum_i\frac{x_i}{2y}\le
+ \sum_i\log\frac{y-\lambda/2}{y-x_i}
+ \le\log(C/\delta)+60\log(1/y).
+\]
+Indeed $(x_i-\lambda/2)/(y-\lambda/2)\ge x_i/(2y)$, and
+one may take increasing radii to avoid boundary zeros.
+Since $y\log(1/y)\le1/e$, this proves the first estimate.
+For the second let the radius in Lemma~\ref{lem:disk}
+increase to $Z=\sqrt R$. The limiting Jensen weight at
+$\sqrt{r_i}$ is $-\log(1-\sqrt{r_i/R})\ge\sqrt{r_i/R}$.
+The circle mean stays uniformly bounded.
+Together these give
+\[
+ N\le C(R/s)^{1/4}\sqrt{1+\log^+(1/\delta)}
+\]
+by Cauchy--Schwarz. In the preceding application $\delta>1/2$,
+proving \eqref{eq:fixedmass}.
+
+\paragraph{Conclusion for the counts.}
+Every strict local minimum beating zero and every positive
+global minimizer satisfies \eqref{eq:earlier}.
+Since $m\le2K U$ and $R\le384$, taking the smaller of
+\eqref{eq:fixedmass} for $H=m$ and Theorem~\ref{thm:asymlength}
+gives all the upper bounds, allowing one more for zero. Monotonicity
+gives the same bound for caps. An absent arm gives one global
+minimum and at most one stationary rate by the interval calculation, or by setting its response
+equal to zero in Theorem~\ref{thm:short}.
+
+\subsection{Prescribed rates with no minimum spacing}\label{sec:wedgetest}
+
+Let $d=\min(1,L)$ and
+\[
+ E=\min(U,\sqrt d),\qquad H=E+\log^+(\min(K,L)).
+\]
+For $L\le1$, $H=E$. For $L\ge1$, $H$ is comparable to
+$\log(1+\min(K,L))$. In particular
+$\Psi\asymp 1+(KdH^2)^{1/4}$.
+
+\begin{theorem}\label{thm:wedge}
+For $0<b<1$ there are constants $\gamma_b>0$, $C_b<\infty$,
+uniform on compact subintervals of $(0,1)$, with the following
+property. Let $r_i$ be any finite nonempty list of distinct
+positive numbers and $m_i$ positive integers. If
+\begin{equation}\label{eq:wedgecost}
+ \sum_i m_i\sqrt{r_i}\le\gamma_b,\qquad
+ Kd\ \ge\ C_b\max\left\{
+  \frac1{\min_i r_i},\
+  \frac1{H^2}\left(\sum_i \frac{m_i}{\sqrt{r_i}}\right)^2\right\},
+\end{equation}
+there are smooth densities in $[1,K]$, one on the route and near
+both attachments, for which the full set of optimal rates is
+$\{r_i\}$. The excess above the optimal mean vanishes to order
+exactly $2m_i$ at $r_i$. Both reflecting lengths and $b$ are
+prescribed.
+\end{theorem}
+
+The first inequality in \eqref{eq:wedgecost} is necessary up to
+a constant by the tangent-disk estimate for stationary points with
+multiplicities, since $2m_i-1\ge m_i$. We give a sufficient cost
+in the second inequality and do not claim its necessity.
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{thm:fixedposition}
+from Theorem~\ref{thm:wedge}]
+Write $Y=(KdH^2)^{1/4}$. When $Y$ is large take
+$n=\lfloor\eta Y\rfloor$ and choose $n$ arbitrary distinct rates
+in $[\gamma_b^2/(4n^2),\gamma_b^2/n^2]$ with $m_i=1$.
+Then $\sum 1/\sqrt{r_i}\le 2n^2/\gamma_b$. Also
+$H\le C\sqrt{Kd}$, using $d=1$ when $L\ge1$ and $Kd\ge1$
+when $L\le1$ and $Y$ is large. Thus both conditions hold by taking
+$\eta$ sufficiently small. The prescribed set excludes zero, so all
+$n$ rates are strict local minima beating $M(0)$. Each is also
+counted in \eqref{eq:earlier}. When $Y$ is bounded a single global
+minimum always exists, and the additive ones cover the other counts.
+For caps use the two cap lengths.
+\end{proof}
+
+For distinct prescribed ratios $s_i>0$, set $A_\pm=\sum_i m_i s_i^{\pm1/2}$
+and $r_i=\gamma_b^2s_i/A_+^2$. For unit arms, contrast
+$C'_b(A_+ A_-)^2$ suffices for all the ratios simultaneously.
+This is of optimal order $n^4$ for $n$ ordinary minima in a fixed
+ratio interval. For a geometric list of ordinary minima with
+fixed common ratio $p>1$ and span $D=\max s_i/\min s_i$, the
+sufficient cost is $O_{b,p}(D)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:wedge}]
+We combine the rational correction in Lemma~\ref{lem:scaleinterp}
+with interpolation of the finite-arm error by contour integrals.
+All implicit constants in this proof may depend on a positive
+lower bound for $\min(b,1-b)$.
+
+\paragraph{Choice of leading responses.}
+Index the shorter arm by $j$ and the other by $k$, breaking ties
+arbitrarily. Define
+\[
+ q=E/d\ge1,\quad
+ \alpha_j=2-1/(2q),\quad \alpha_k=1/(2q),\quad
+ \kappa_1=1/(b\alpha_2),\quad\kappa_2=1/(bc\alpha_1).
+\]
+In particular $qE\le1$, $q\sqrt d\le1$, $\kappa_j\asymp q$
+and $\kappa_k\asymp1$. Take $B=\beta Kd$ with a sufficiently small
+fixed $\beta>0$, and put $M_*=Bbc\kappa_1\kappa_2\gtrsim B$.
+Use $\lambda=\sqrt{1+Br}$, $\lambda_i=\sqrt{1+Br_i}$,
+$x=H\lambda$, $x_i=H\lambda_i$, $a=\min x_i$, $A_*=\max x_i$.
+For small fixed $\delta>0$ ensure
+\begin{equation}\label{eq:wedgeass}
+ J=4\sum_i m_i\lambda_i\le\delta\sqrt B,\qquad
+ h=\sum_i m_i/x_i\le\delta,\qquad
+ \min_i\lambda_i\ge1/\delta,\qquad a\ge1/\delta .
+\end{equation}
+The last three follow by increasing $C_b$. Then $Br_i\ge1$
+and the first follows by decreasing $\gamma_b$.
+Thus $J$ and $B$ are large.
+
+Write $A=W/(bc)$, $F_1=S$, $F_2=V/c$. Consider ideal loads
+$h_j=\kappa_j(\lambda-1)(1+U_*)$ and
+$h_k=\kappa_k(\lambda-1)$.
+The mean divided by $M_*$ equals $1+D_1(D+U_*)$, where
+\[
+ D_1=\frac{A(\lambda-1)+\alpha_j F_j}{\lambda+1},\quad
+ D=\frac{(\lambda+1)P/M_*+(A-1)(\lambda-1)
+                  +\sum_{l=1}^2\alpha_l(F_l-1)}
+                 {A(\lambda-1)+\alpha_j F_j}.
+\]
+For $\lambda\ge1$, $D_1\ge3/4$ and $D\ge r/(12+r)$ since
+$A,F_1,F_2\ge1+r/12$ and $\alpha_1+\alpha_2=2$.
+Use the proof of Lemma~\ref{lem:scaleinterp} with the changes
+below. Here $U_0$ denotes the \emph{final adjusted} $U$ of that
+proof, which vanishes at $\lambda=0$. In particular the
+intermediate expression $QF-D$ there must first be corrected
+by $Q(F_*-F)$. The resulting estimates are
+\[
+ Q(x)=\prod_i\left(\frac{x-x_i}{x+x_i}\right)^{2m_i},
+ \qquad
+ \|(1-1/\lambda)U_0\|_{\rm L}\le C J^2/B,\qquad
+ D+U_0\ge c_0 Q(x)\min(\lambda^2/B,1)
+\]
+on that real axis, with divisibility by $Q$ at all the nodes.
+
+Here are the details of the extension of that lemma.
+Multiplicity repeats factors in the product and logarithmic
+derivative estimates. For $2\le|\lambda|\le c_1\sqrt B$ the
+denominator is $\lambda+\alpha_j-1+O((1+|\lambda|)|r|)$, so
+\eqref{eq:preciseapprox} holds with coefficient $(b^2+c^2)/6$.
+On $|\lambda|\le2$ the only possible pole is simple, real and
+within $1/4$ of $1-\alpha_j$, by Rouch\'e and conjugation.
+Since $3/2\le\alpha_j\le2$, the estimates near the imaginary axis
+are uniform, including the bounds for two derivatives.
+
+The only use there of $H_-\le\sqrt J$ concerned the unit interval
+of the imaginary axis. Write $p_0=1+\sum_i m_i/\lambda_i=O(J)$.
+This adjusted $U_0$ and its first two derivatives there are
+bounded respectively by $C/B,Cp_0/B,Cp_0^2/B$ from the
+product rule. Thus $T=(1-1/\lambda)U_0$ satisfies
+$|T|\le Cp_0/B$ since $U_0(0)=0$. The same cancellation gives
+$|T'|\le Cp_0^2/B$ up to $|\lambda|=1/p_0$. For
+$1/p_0\le|\lambda|\le1$, differentiation gives
+$|T'|\le Cp_0/(B|\lambda|)$. The integral of $|T'|^2$ over
+the unit interval is $O(p_0^3/B^2)$, sufficient for the same
+Plancherel argument. This removes the restriction on $H_-$.
+
+\paragraph{The space of corrections.}
+Put $H_0=\max(1,H)$ and $w_0(x)=x/((1+x)(H_0+x))$.
+Choose a small fixed $\nu>0$. Let $R_*(x)$ range over strictly
+proper rational functions with real coefficients whose only poles
+are among the $x_i$, of orders at most $2m_i$. Take the ball
+\[
+ \sup_{t\in\R}\big(|R_*(it)|+|R_*'(it)|\big)\le\nu .
+\]
+This is compact and convex in the finite-dimensional space of
+these partial fractions. Set
+\[
+ U_*=U_0+w_0(x)Q(x)(\nu+R_*(x)).
+\]
+The added term has no poles in the closed right half-plane. Its
+contribution to $(1-1/\lambda)U_*$ in the variable $x$ is
+\[
+ \frac{x-H}{(1+x)(H_0+x)}Q(x)(\nu+R_*(x)).
+\]
+On the imaginary axis $|Q|=1$ and $|Q'|\le4h$. The quotient
+$(x-H)/(H_0+x)$ and its derivative are bounded there independently
+of $H$. Thus the displayed function and its derivative are
+bounded by $C\nu/(1+|x|)$. Plancherel and Cauchy--Schwarz
+with weight $(1+s^2)^{-1}$ give Laplace norm at most $C\nu$.
+Positive dilation of the argument preserves this norm.
+We take $\nu$, then $\delta$, sufficiently small for the
+local reflection inverse. No estimates of the individual
+partial fractions are needed.
+
+\paragraph{Two different terminal loads.}
+Use the shifted optical construction in Section~\ref{sec:invsquare}.
+Here the rational input $(1-1/\lambda)U_*$ tends to zero at
+infinity and vanishes at one. The amplitude estimates give
+$\sigma_i(s)\asymp\kappa_i e^{-2s}$ for $s\ge0$.
+On each arm keep a length
+\[
+ X_i=\frac{\omega E}{\kappa_i}\,
+        \min\{\max(1,L),B^{1/4}\},
+\]
+with a sufficiently small fixed $\omega>0$ so $X_i\le\ell_i/2$.
+The optical depth is comparable to $H$, since it is comparable to
+$\log(1+\kappa_i X_i)$, and $B=\beta K$ when $L\ge1$.
+The density throughout the retained part is comparable to
+$B\kappa_i^2/(1+\kappa_i x_{\rm phys})^2$ at physical distance
+$x_{\rm phys}$ from the attachment. Thus it lies between one and
+$K$, by $B\kappa_i^2\lesssim\beta K$ and the large lower
+bound on $B$. Attach density $K$ on the remaining parts.
+The choices can be made in the order $\omega,\beta,\nu,\delta$,
+followed by $C_b,\gamma_b$, with all preceding absolute
+requirements on the optical inverse fixed in advance.
+
+For real $z=\sqrt{Br}>0$ write $p_i$ for the load of the
+terminal part divided by $\kappa_i$. Thus
+\[
+ p_i=\frac{z}{\kappa_i\sqrt{\beta d}}
+       \tanh\left(\frac{z(\ell_i-X_i)}{\sqrt{\beta d}}\right).
+\]
+The inequality $\tanh v\ge\tfrac12\min(v,1)$ and the length
+bounds give
+\[
+ p_j\gtrsim\min\left(\frac{z^2}{\beta q},
+                         \frac{z}{q\sqrt{\beta d}}\right),
+ \qquad
+ p_k\gtrsim\min\left(\frac{qz^2}{\beta},
+                         \frac{z}{\sqrt{\beta d}}\right).
+\]
+For $z\ge q$ both loads dominate the ideal tails, since
+$q\sqrt d\le1$ and the ideal tail loads divided by $\kappa_i$
+are at most $Cz$ by comparison with constant density
+$CB\kappa_i^2$. Thus the finite mean dominates the ideal one
+there by the Wronskian and \eqref{eq:transfer}.
+
+When $L\ge1$, $d=q=1$ and the same domination holds down to
+zero. Indeed the integral of the ideal profile on the entire
+half-line is $O(B\kappa_i)$, so each normalized ideal tail load
+is also bounded by $Cz^2$.
+
+Suppose $L<1$ and $0<z\le q$. We need a different comparison,
+since one of the two terminal masses may be too small to dominate
+its own ideal tail. For the actual finite input loads
+$Y_i=h_i/\kappa_i$, replacing the retained part by a segment
+of zero density decreases the admittance by the energy principle.
+Consequently
+\[
+ Y_i\ge\frac{p_i}{1+\omega E p_i}
+       \ge\tfrac12\min\{p_i,1/(\omega E)\}.
+\]
+Since $qE\le1$ and $q\sqrt d\le1$, choosing $\omega$ and
+$\beta$ sufficiently small yields
+\[
+ Y_k\ge8q\min(z^2,1),\qquad
+ Y_j\ge8 z^2/q\quad(1\le z\le q).
+\]
+The bound for $Y_k$ holds on $0<z\le q$. For the second bound,
+$z\sqrt d\le1$ makes both entries in the minimum for $p_j$
+at least a large multiple of $z^2/q$. Now
+\[
+ M/M_*\ \ge\ \frac{\alpha_j Y_j+\alpha_k Y_k+Y_jY_k}{z^2}.
+\]
+For $0<z\le1$, use $\alpha_kY_k$. For $1\le z\le q$, use
+$Y_jY_k$. These bounds give $M/M_*\ge4$, including the limit
+at zero. This whole region has $x\le\sqrt2<a/2$.
+
+\paragraph{The finite error on a sector.}
+On
+\[
+ {\cal S}=\{x:a/3\le|x|\le3A_*,\quad |\arg x|\le\pi/8\}
+\]
+we have $\Rea r>0$, $|r|\le C\delta^2$ and $|D_1|\gtrsim1$.
+There the finite normalized mean minus its ideal value is
+$O(\exp(-c_1'|x|))$. To check uniformity, normalize both solutions
+at the attachment. The ideal solution satisfies
+\[
+ |f_I(X_i)|+\frac{|f_I'(X_i)|}{\kappa_i|\lambda|}
+ \le C\exp(-c_1'|x|)
+\]
+by the optical amplitude bounds, since
+$(\Rea\lambda-1)s(X_i)\gtrsim |x|$.
+The finite solution has $|f_F|\le1$ by convexity of its squared
+modulus and reflection, and on the retained part
+$|f_F''|\le C\kappa_i^2|\lambda|^2$.
+Taking a backward difference of length
+$(\kappa_i|\lambda|)^{-1}\le X_i$ gives
+$|f_F'(X_i)|\le C\kappa_i|\lambda|$, independently of the terminal
+density. The length inequality holds since
+$\kappa_i X_i\gtrsim H$ and $|x|\ge a/3$.
+The Wronskian now gives an error in $h_i$ of at most
+$C\kappa_i|\lambda|\exp(-c_1'|x|)$. To see the cancellation of the factors $\kappa_i$, write
+$Y_i=h_i/\kappa_i$. The identity
+\begin{equation}\label{eq:rescaled-sector}
+ \frac{M}{M_*}=\frac{P}{M_*}+
+ \frac{\alpha_1 F_1Y_1+\alpha_2 F_2Y_2+A Y_1Y_2}{\lambda^2-1}
+\end{equation}
+has bounded coefficients on this sector.
+Since $|Y_i|\le C|\lambda|$ and $|\lambda|\gg1$, the error in
+$M/M_*$ is at most $C\exp(-c_1'|x|)$.
+
+Smooth these finite profiles continuously over the compact ball
+and set them to one near the attachments, as in
+Section~\ref{sec:invsquare}. Let $f(x)$ be the difference between
+the smoothed and ideal normalized means, divided by $D_1$. This is
+holomorphic on a neighborhood of $\mathcal S$ and continuous in
+the parameters. By smoothing at sufficiently small scale we can
+keep $|f(x)|\le C\exp(-c_1'|x|)$ on $\mathcal S$.
+Fix $r_*$ larger than all listed rates such that
+$P(r)>M_*$ for $r\ge r_*$. On the real axis we can ensure
+\begin{equation}\label{eq:wedgesmooth}
+ f(x)\ge -\tfrac14\nu w_0(x)Q(x),
+ \qquad x\notin[a/2,2A_*],\quad 0\le r\le r_*,
+\end{equation}
+except on $L<1$, $z\le q$, where we instead keep the smoothed
+normalized mean at least two. Indeed $x\ge H>0$ and $w_0Q$ has
+a positive minimum on the part of this compact range outside
+the open central interval. The smoothed mean approximates the
+finite one uniformly. No quantitative smoothness scale is needed.
+
+\paragraph{Interpolation on the sector.}
+For each input $R_*$ put $G=f/(w_0 Q)$.
+The new $R_{\rm new}$ is the negative sum of the principal parts
+of $G$ at the $x_i$. This function is real on the real axis away
+from its poles. On a positively oriented boundary $\Gamma$ of
+either sector with the same angles and radii
+$[a/3,3A_*]$ or $[2a/3,3A_*/2]$, consider
+\[
+ I_\Gamma(x)=\frac1{2\pi i}\int_\Gamma\frac{G(z)}{z-x}\,\dd z .
+\]
+By residues, $I_\Gamma=R_{\rm new}$ outside and
+$I_\Gamma=G+R_{\rm new}$ inside, with removable singularities
+at the nodes. For every $z$ on either contour,
+\[
+ |Q(z)|^{-1}\le \exp(C h|z|).
+\]
+Indeed $|z-x_i|\ge c(|z|+x_i)$ by angle or radius. The squared
+modulus of $(z+x_i)/(z-x_i)$ is
+$1+4x_i\Rea z/|z-x_i|^2$, giving the claim after taking
+logarithms. Since $|z|\ge a/3\ge H_0/(3\delta)$, the reciprocal weight is $O(|z|)$. Thus for $h\le\delta$,
+$|G(z)|\le C(1+|z|)\exp(-c_2'|z|)$ there.
+
+For $x$ on the imaginary axis, either contour has
+$|z-x|\ge c|z|$, so
+$|R_{\rm new}(x)|+|R_{\rm new}'(x)|\le C\exp(-c_3'a)$.
+Integration uses the exponential tail on the rays and the
+corresponding arc lengths on the two circles. For real
+$x\in[a/2,2A_*]$ use the larger contour. For real $x\ge0$
+outside that interval use the smaller one. In either case the
+same distance bound gives $|I_\Gamma(x)|\le C\exp(-c_3'a)$.
+Choose $\delta$ small enough that these bounds are at most
+$\nu/4$. The map is continuous by the contour representation,
+takes the ball into itself and has a fixed point by Brouwer.
+
+For this fixed point the smoothed normalized excess above one,
+divided by $D_1$, is
+\[
+ D+U_0+w_0 Q(\nu+R_*)+f.
+\]
+Inside the central interval its last two terms sum to
+$w_0Q(\nu+I_\Gamma)$, hence they vanish exactly to the
+prescribed orders at the nodes and are strictly positive
+elsewhere. Since $D+U_0$ is nonnegative with at least the
+prescribed orders, the same holds for the full excess.
+Outside the central interval through $r_*$ use $R_*=I_\Gamma$
+and \eqref{eq:wedgesmooth} or the separate low-rate bound for strict positivity. Beyond $r_*$
+the path term alone suffices. The change of variables has
+nonzero derivative at every listed point, completing the proof.
+\end{proof}
+

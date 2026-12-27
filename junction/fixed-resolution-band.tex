@@ -1,0 +1,132 @@
+\paragraph{Fixed junction, finite and intermediate resolution.}
+For either orientation index the shorter arm by $j$ and the other
+by $k$. Put
+\[
+ d=\min(1,L/b),\qquad e=\min(U/b,\sqrt d),\qquad
+ a_j=bd/4,\quad a_k=be/4,\qquad
+ T=10^{-10}Kb^2de^2 .
+\]
+Hence $4a_i\le\ell_i$. Constants in this construction depend only
+on a lower bound for $c$. Take $T$ sufficiently large.
+Use distance $x$ in units of $a_i$ on the two reflecting segments
+and write $D_i=T/a_i^2$, $A_i=\sqrt{K/D_i}$. The core $0\le x\le1$
+will have base density $D_i$. In particular
+\[
+ D_j=16\cdot10^{-10}K e^2/d,\qquad
+ D_k=16\cdot10^{-10}Kd,\qquad
+ A_j^2\ge10^6,\quad A_k^2\ge10^6/d .
+\]
+On the terminal part $x>1$ put density $K$. A smooth collar at
+$x=0$ and smoothing at $x=1$ will be specified below. Keep unit
+density on the path. Set $\eta=\sqrt{Tr}$, $H_i=a_i h_i/\eta$
+and $m_0=Tbc/(a_1a_2)$, where $h_i=r\rho_i$. Thus
+\begin{equation}\label{eq:fixedresponse}
+ \frac M{m_0}
+ =\frac P{m_0}+\frac{a_2 S H_1+a_1 V H_2}{bc\eta}
+                +\frac W{bc}H_1H_2 .
+\end{equation}
+The coefficient of $H_i/\eta$ is at least $a_{3-i}/b$.
+
+For all nonnegative core densities the terminal load divided
+by $\eta$ in scaled distance is at least
+$p_i=A_i\tanh(3A_i\eta)$. Decreasing the core density to zero
+and using the energy principle gives
+\[
+ H_i\ \ge\ \frac{p_i}{1+\eta p_i}
+ \ \ge\ \tfrac14\min(A_i^2\eta,1/\eta).
+\]
+For $\eta^2\le d/10^6$ the linear term $(d/4)H_k/\eta$
+gives $M/m_0\ge10^6/16$, including the limit at zero.
+For $\eta^2\ge d/10^6$ the product is at least
+$\min(10^6,1/\eta^2)/16$. In particular $M/m_0\ge4$
+for $0\le\eta\le1/8$, and $M/m_0\ge1/64$ through $\eta=2$.
+
+\emph{Barriers $q\ge2$.}
+Use the disjoint windows from Section~\ref{sec:barrier}
+in the coordinate $D=1/\eta$, with $N=C_c\sqrt q$,
+$d_1=1/(4N)$, $d_{i+1}=d_i/(4N^2)$, and
+$(4N^2)^s\le\sqrt T/2$, for an integer $s\ge1$.
+Apply the same cutoffs in scaled distance on both cores, replacing
+the respective base densities $D_i$ by $D_i/N^2$ where fully
+active. All active intervals are in $[T^{-1/2},1/4]$ and
+$D_i/N^2\ge1$. The collar up to $T^{-2}$ is disjoint from them.
+For $2\le\eta\le\sqrt{384T}$ outside active windows, $[D,2D]$
+is at full base density, hence each $H_i>2/5$ by the same energy
+bound. For smaller $\eta$ use the preceding low-rate estimate.
+At a center with fully active cutoff, the same trial function as
+before gives both $H_i<5/N$. Here $\eta\ge4N$ and $r\le1$, so
+\eqref{eq:fixedresponse} is at most $(50+2/c)/N^2$.
+Indeed $T\ge64N^4$ when there is a window, the first term is
+at most $1/(16Tc)$ and the linear terms together are at most
+$5/(4cN^2)$. Choose $C_c^2>512(50+2/c)$ so the sum is
+less than $1/(512q)$. Apply the same cube argument to prescribe the
+common minimum $1/(256q)$, with all window boundaries above
+$1/128$. For $r>384$ use monotonicity.
+This gives the lower bound of order
+$1+\log(1+T)/\log q$ by taking the largest admissible $s$ or
+just using one optimum.
+
+\emph{Barriers $1+\varepsilon$ with $T^{-1/10}\le\varepsilon\le1$.}
+On the two cores use respectively $D_1(1+u(\log x))$ and $D_2$
+with the cutoff of Section~\ref{sec:response} over $[0,T^{-2}]$.
+Here $u$ is the same smooth function with
+$\|u\|_\infty\le\delta\le1/4$. We claim Lemma~\ref{lem:normalized}
+holds with $E$ replaced by $T$ and $\mathcal M=M/m_0$.
+The preceding estimate handles $\eta\le1/8$. For
+$1/8\le\eta\le T$ the actual scaled terminal load divided by
+$\eta$ exceeds two. It dominates the load on a semi-infinite
+continuation of the core prescription, which is at most
+$\sqrt{1+\delta}$ by comparison with a constant density.
+Consequently
+\[
+ H_1\ge1+(Lu)(\log\eta)-C(\delta^2+\eta T^{-2}),
+ \qquad H_2\ge1-C\eta T^{-2}.
+\]
+Indeed, for the continuation without the collar take the limit
+of the real calculation of Lemma~\ref{lem:response} as the length
+tends to infinity, or use $f_1=e^{-\eta x}$ directly in the
+energy estimate. The error after the linear term is bounded by
+$C\eta\delta^2\int_0^\infty e^{-2\eta x}\dd x$.
+The collar costs $O(\eta T^{-2})$ by the Wronskian identity
+since both normalized real solutions are between zero and one.
+Using the product in \eqref{eq:fixedresponse} proves
+\eqref{eq:globalresponse}.
+
+For the complex estimate on the band, $|z-\eta|\le\eta/4$ and
+$\eta\gg1$. Terminating the core with a Neumann boundary at $x=1$
+in place of the terminal part changes the normalized admittance
+by $O(\exp(-c_0\eta))$ with $c_0>0$ absolute. Indeed, for the
+normalized solutions $f$ of both problems, $g=|f|^2$ is convex
+and nonincreasing, with $g(0)=1$. On $[1/2,1]$ one has
+$g''\ge c_0\eta^2 g$. Comparison backwards from $1$ with the
+hyperbolic cosine gives $g(1)\le C\exp(-c'_0\eta)$.
+A difference quotient on $[1-\eta^{-1},1]$ and
+$|f''|\le C\eta^2$ give $|f'(1)|\le C\eta$. The Wronskian at
+$1$ proves the assertion. The proof of Lemma~\ref{lem:response}
+works for the unit core with exponentially small endpoint error
+since $\eta\gg1$. Thus in this disk, with $t=\log z$,
+\[
+ \mathcal M(t)-1-(Lu)(t)
+   =O_c(\eta^{-1}+\eta^2/T+\delta^2+\eta T^{-2}) .
+\]
+Here $a_i/(bc)\le1/(4c)$, $1/m_0=O_c(1/T)$ and the path
+estimates are unchanged. Cauchy's estimates give the required
+$C^2$ bound. For $\eta\ge T$ the high-rate monotonicity applies.
+This proves the claim. The construction on the logarithmic band
+in Section~\ref{sec:response} now gives at least
+$c_1(1+\log T)(1+\log(1/\varepsilon))$ separated optima
+for sufficiently small $\varepsilon$ in the stated range.
+Use the $q=2$ construction above that smallness threshold.
+
+In both arguments the jump to the terminal density can be
+smoothed \emph{before} choosing the parameters by the cube
+argument. On the compact rate ranges used for a fixed problem
+the errors in the mean and its first two derivatives can be
+made uniformly arbitrarily small by $L^1$ continuity of the
+transfer solutions and compactness of the parameter family.
+Use a positive kernel near the jump with a smooth cutoff,
+keeping the density between its original bounds.
+This preserves the strict margins in the first construction
+and can add at most $T^{-2}$ to the errors of the second,
+including the logarithmic $C^2$ norm in \eqref{eq:bandresponse}.
+

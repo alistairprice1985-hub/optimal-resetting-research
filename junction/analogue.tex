@@ -1,0 +1,147 @@
+\subsection{Which parts of the resolution law are older?}
+\label{sec:analogues}
+
+We record two deductions from other models to separate the
+role of the Y geometry from the dependence on precision.
+We derive the counting statements below. The cited sources
+supply the ingredients.
+
+\paragraph{Renewal and Brownian starting distributions.}
+For any nonnegative completion time with positive probability
+of a positive finite value, suppose $0<M_*=\min M<\infty$.
+At most $O(D)$ listed minima for $q=1+\varepsilon\le2$ can
+lie in $[u,5u/4]$, $u>0$. Indeed put
+$J(z)=1-(1+M_*z)F(z)$ and choose a separating point $v$
+in this interval if there are at least two entries.
+For $|z-v|\le u/2$, $t=\Rea z$ lies in $[u/2,2u]$ and
+$|z|/t\le4$. Integration from zero to the completion time
+and the bound $M_*\le M(t)$ give
+\[
+ |1-F(z)|\le (|z|/t)(1-F(t)),\qquad
+ M_*|zF(z)|\le (|z|/t)(1-F(t)).
+\]
+Hence $|J|\le16(1-F(u))$ while
+$J(v)=(1-F(v))(1-M_*/M(v))\ge\varepsilon(1-F(u))/2$.
+Jensen on this disk bounds the number of zeros on the concentric
+disk of half the radius, proving the assertion.
+
+In the Brownian half-line problem in \cite[Section 2]{spanrepo}
+the launch law has finite support in $[a,B]$ with $a>0$.
+For $\xi_i=\sqrt{r_i}$ in increasing order the Rolle and
+Blaschke estimates there give
+$B\xi_i\ge 2i-\sqrt{2i}$ and $a\sum_i\xi_i\le3\log10$.
+The two arguments use only the selected double zeros, so they
+apply also to a sublist. Set $Y=\sqrt{B/a}$. For $D\le Y$
+these estimates bound the counts below $D/B$ and above
+$1/(aD)$ in the $\xi$ coordinate by $O(D)$ each. The
+intermediate rate interval has endpoint ratio $(Y/D)^4$.
+The renewal estimate gives $O(h_D(Y))$ in total. For $D>Y$
+use the estimates at $D=Y$, and for $q\ge2$ use spacing and
+the bounds on the two extreme entries to obtain
+$O(1+\log Y/\log q)$. Here the physical scale comes from
+the range of starting distances. At zero required separation,
+the case of $m$ optimal rates from $m$ sites has a much sharper
+answer. The supplement \cite{spanasym} gives the leading
+constant and an Airy correction for the minimum span.
+
+\paragraph{A two-sided comparison from inverse string theory.}
+Return to the single reflecting string of the related work
+discussion. Allow arbitrary finite length $L_0>0$ and finite
+nonzero nonnegative mass measures, including atoms and empty
+intervals. Use $f'(0-)=0$ and $h(x)=f'(L_0+)/f(L_0)$ to
+include endpoint masses. Consider
+the objective $G(x)=x/h(x)$ on $x>0$, with minimum one. Impose
+two external constraints
+\[
+ \lim_{x\downarrow0}h(x)/x^2\le2B_0,\qquad
+ \limsup_{x\to\infty}h(x)\le2A_0,\qquad
+ Y=\sqrt{A_0B_0}\ge1
+\]
+for $A_0,B_0>0$. In this class the largest separated list of
+contacts $G=1$ has order $h_D(Y)$ for $q=1+\varepsilon\le2$
+and $1+\log Y/\log q$ for $q\ge2$.
+
+To see this, the reflection $Q=(x-h)/(x+h)$ is bounded by one
+for $\Rea x>0$. Multiplication of the string equation by
+$\overline f/x$ and integration give $\Rea(h/x)>0$ for the
+solution normalized to value one at the terminal point.
+The same calculation excludes a zero of the normalizing value
+and holds by Stieltjes integration for finite mass measures.
+Since $Q\ge0$ on the positive axis, contacts are zeros of order
+at least two. For any finite selection $x_j$, division by
+the corresponding half-plane Blaschke factors gives
+\[
+  0\le Q(x)\le Q_0(x)=
+   \prod_j\left(\frac{x-x_j}{x+x_j}\right)^2,\qquad x>0.
+\]
+Expansion at the two ends gives
+$\sum_j 1/x_j\le B_0$ and $\sum_j x_j\le A_0$, hence at
+most $Y$ contacts. A separating value $v$ satisfies
+$Q(v)\ge(q-1)/(q+1)$. For $q\ge2$ the single preceding
+factor implies $v\ge q x_j$. For $q=1+\varepsilon\le2$
+apply Jensen to $Q$ on the same disk as for $J$ above.
+The two sums and the split at $D/B_0$, $A_0/D$ give the
+stated upper bounds exactly as before.
+
+Conversely $Q=Q_0$ is attainable by the inverse theorem in
+\cite[pp.~70--73, Theorem 1.1]{hruscev}, which refers to
+Dym and McKean \cite[Sections~6.3 and 6.12]{dym}.
+Only the interval up to the observation point is used, preceding
+the homogeneous continuation in that theorem. Take
+$E_0(k)=\prod_j(1-ik/x_j)^2$. This polynomial has the
+required symmetry and normalization, strictly dominates
+its conjugate reflection in the upper half-plane, and has
+$|E_0|\ge1$ on the real axis, giving the shortness condition.
+In the notation of that theorem the two evaluations are
+$E(a,\pm ix)=A(a,ix)\pm A^+(a,ix)/x$, so that
+$Q(x)=E_0(-ix)/E_0(ix)$.
+The two limits are exactly twice the corresponding sums.
+Choose
+\[
+ x_j=\sqrt{A_0/B_0}\exp(\delta(j-(n+1)/2)),\qquad
+ 1\le j\le n .
+\]
+Both constraints reduce to
+$S_n=\sinh(n\delta/2)/\sinh(\delta/2)\le Y$.
+For small barriers set $\delta=2\pi^2/D$ and
+$n=\max(1,\lfloor h_D(Y)/(2\pi^2)\rfloor)$.
+At any geometric midpoint, \eqref{eq:midgrid} with
+$p=1/\delta$ gives
+$Q\ge e^{-D/2}>\varepsilon/(2+\varepsilon)$.
+For $n>1$, if $Y\le D$ use
+$S_n\le n e^{n\delta/2}\le e^{1/2}Y/(2\pi^2)$.
+If $Y\ge D$ use
+$S_n\le e^{n\delta/2}/\delta\le e^{1/2}\sqrt{DY}/(2\pi^2)$.
+For $q\ge2$ take $\delta=2\log(16q)$ and
+$n=1+\lfloor\log^+(Y/2)/\log(16q)\rfloor$.
+For $n>1$, $S_n\le2e^{(n-1)\delta/2}\le Y$.
+At the midpoints $-\log Q\le12e^{-\delta/2}/(1-e^{-\delta})<1/q$,
+using $f(t)=\log\coth(t/2)\le3e^{-t}$ there. This suffices
+since $\log((q+1)/(q-1))>1/q$.
+
+There is another intersection with classical extremal problems.
+Take distinct nodes and put $B(z)=\prod_j(z-x_j)/(z+x_j)$.
+In a disk coordinate taking $x_i$ to zero this is a finite
+Blaschke product with derivative modulus at zero
+$\prod_{j\ne i}|(x_i-x_j)/(x_i+x_j)|$.
+There is one critical point between consecutive nodes, by
+Rolle's theorem and the count of critical points in the disk.
+For $Q=Q_0=B^2$, the separating condition at every gap therefore
+bounds the least critical modulus from below by
+$\sqrt{(q-1)/(q+1)}$. The supremum of that least modulus
+for fixed degree and derivative modulus at zero is the subject
+of \cite{dubinin2022}. See also \cite[Theorem 1.1]{dubinin2020}
+for derivative bounds given an upper bound on all critical moduli.
+Here the two constraints are on the sums at the endpoints.
+
+The freedom to vary $L_0$ matters. For total mass $m>0$,
+normalizing $f(L_0)=1$ gives $f(s)\ge1-L_0h(x)$ by convexity,
+so $h(x)\ge x^2m/(1+x^2mL_0)$. For instance $L_0=1$,
+$A_0=1/4$, $B_0=4$ would give an empty class despite $Y=1$.
+In this comparison the high-frequency cap excludes any string
+having a positive lower density all the way to the observation
+end. The geometry also has no absorbing route. What needs a
+separate proof in Theorem~\ref{thm:fixedresolution} is the
+specific scale under simultaneous constraints on the two lengths,
+position, and density, and its attainment by regular diffusions.
+

@@ -1,0 +1,181 @@
+\section{One high-density interval per reflecting segment suffices for a pair}
+\label{sec:oneband}
+For a pair of competing minima there is an exact reduction that
+does not require high contrast. Keep the lengths, the junction
+position and the entire path density fixed. A \emph{band} on
+a reflecting segment means density $K$ on one interval and one
+elsewhere, with empty and full intervals allowed.
+\begin{theorem}\label{thm:oneband}
+Suppose $r_-<r_+$ are two global minimizing rates of a given
+profile, of common mean $m$. There are band profiles on both
+reflecting segments, with the same bounds $[1,K]$, having global
+minimizers $s_-\le r_-$ and $s_+\ge r_+$, still of mean $m$.
+Moreover the new mean dominates the original pointwise throughout
+$[r_-,r_+]$.
+\end{theorem}
+Thus the existence of two global optima with prescribed lower
+bounds on their distance and on the intervening barrier reduces,
+for a fixed path, to choosing four band endpoints. The mean at the
+two optima can be fixed in advance. The intermediate minima of
+a longer list need not be preserved.
+
+\paragraph{Sensitivity.}
+We may temporarily allow measurable densities in $[1,K]$
+on the reflecting segments. The admissible class is sequentially
+compact for uniform convergence of the primitives. Indeed the
+primitives vanish at zero and have all secant slopes in $[1,K]$.
+Any uniform limit has these properties and is the primitive of
+an admissible density. For this convergence the reflecting
+solutions $f_r$ and their first spatial derivatives converge
+uniformly over the segment and bounded nonnegative rate intervals.
+To see this, first solve with terminal value one and zero derivative
+at the reflecting end. The integral equation gives uniform bounds
+and equicontinuity in space and rate by Volterra iteration.
+Uniform limits satisfy the limiting integral equation, since
+integrating against the densities converges on continuous test
+functions by approximation by step functions. Uniqueness and
+normalization at the attachment give the assertion. The initial
+unnormalized value is at least one. This argument also gives
+continuity of $\rho$ and of the objective on compact rate intervals.
+The path term $P(r)\ge r/24$ excludes escape of minimizing rates.
+
+For one reflecting segment of length $\ell$, write $w,\widetilde w$
+for two densities. A Wronskian calculation, continued to $r=0$,
+gives the exact identity
+\begin{equation}\label{eq:variation}
+ \rho_{\widetilde w}(r)-\rho_w(r)
+ =\int_0^\ell(\widetilde w-w)(x)f_{r,w}(x)f_{r,\widetilde w}(x)\dd x .
+\end{equation}
+Thus for bounded variations of the density the first variation
+of $M$ is integration against a positive rate-dependent factor
+times $f_{r,w}^2$. Indeed the factor in \eqref{eq:transfer} is
+$S+rW\rho_2$ or $V+rW\rho_1$, respectively.
+Both are strictly positive since $S\ge1$ and $V\ge c>0$.
+
+\paragraph{Three rates.}
+For the remainder of this section use distance $z$ from the reflecting end, so
+that $f_r$ increases towards the attachment. Put
+$p_r=f_r'/f_r$ and $k_r=f_r^2$. For any $z>0$, $p_r(z)$ is
+strictly increasing and concave in $r\ge0$. It is the minimum
+energy on $[0,z]$ with terminal value one and free initial value.
+Each trial energy is affine, and comparison using the minimizing
+function at the larger rate gives strict increase. For
+$r_1<r_2<r_3$ write $p_i=p_{r_i}, k_i=k_{r_i}$. For $z>0$,
+$(k_2/k_1)'=2(k_2/k_1)(p_2-p_1)>0$.
+Almost everywhere the Wronskian of $k_1,k_2,k_3$ is
+\[
+ 4k_1 k_2 k_3
+ \det\begin{pmatrix}
+ 1&1&1\\ p_1&p_2&p_3\\
+ p_1^2+w r_1&p_2^2+w r_2&p_3^2+w r_3
+ \end{pmatrix}>0 .
+\]
+The $p_i^2$ row gives a strictly positive Vandermonde determinant
+and the $r_i$ row gives a nonnegative determinant by concavity.
+Consequently $k_3/k_1$ is strictly convex as a function of $k_2/k_1$.
+Indeed its derivative with respect to that ratio has positive
+spatial derivative almost everywhere, by the Wronskian divided by
+$k_1^3((k_2/k_1)')^2$. It is locally absolutely continuous away
+from $z=0$, and the convexity extends to the endpoint.
+Given two interior points $u<v$, there are therefore constants
+$\lambda,\mu$ such that
+\begin{equation}\label{eq:signband}
+ k_2-\lambda k_1-\mu k_3
+\end{equation}
+vanishes at $u,v$, is strictly positive between them and strictly
+negative outside. This is the chord inequality, since the chord
+of the two ratios has positive slope.
+
+\paragraph{Matching two moments.}
+Take a density $w$ which is not a band up to null sets. In
+particular $K>1$. At any two distinct rates $r_1<r_3$ there is
+a band $w_{u,v}$ with $0<u<v<\ell$ satisfying
+\[
+ \int (w_{u,v}-w)k_i=0,\qquad i=1,3 .
+\]
+To match the first moment, slide an interval of fixed mass for the
+measure $k_1\dd z$, with mass $\int (w-1)k_1/(K-1)$ strictly
+between zero and the total. Its $k_3$ integral increases strictly
+by the strict increase of $k_3/k_1$. At the left and right extremes
+it brackets the required integral strictly. Indeed subtract the
+value of the ratio at the inner endpoint, use the first constraint
+and compare signs on either side. Equality would force $w$ to be
+the extreme band. This proves existence with interior endpoints.
+By \eqref{eq:signband},
+\begin{equation}\label{eq:positiveband}
+ \int(w_{u,v}-w)f_r^2>0\qquad(r_1<r<r_3).
+\end{equation}
+The sign follows pointwise after subtracting the two matched
+moments. The inequality is strict because the original density
+differs from the band on a set of positive measure.
+
+\paragraph{A constrained improvement.}
+Write $M_0$ for the original objective. First fix
+$r_-<a<b'<r_+$ with $M_0(a),M_0(b')>m$ and put $J=[a,b']$.
+Choose $R_0>r_+$ so large that $P(r)>m$ for $r\ge R_0$.
+Among all admissible reflecting densities satisfying
+\[
+ \min_{[0,a]} M=\min_{[b',R_0]} M=m,\qquad M\ge M_0\quad\text{on }J,
+\]
+maximize $\min_J(M-M_0)$. The original profiles are feasible
+and compactness gives a maximizer. We show that it consists of
+bands on both segments.
+
+Suppose one of its densities $w$ is not a band. Write $M$ for
+the maximizing objective and $r_1,r_3$ for its smallest and
+largest minimizing rates. They lie strictly to the left and
+right of $J$. Form the band $w_{u,v}$ matching the moments
+of this segment at $r_1,r_3$. Vary the two endpoints
+$\xi=(u',v')$ near $\xi_*=(u,v)$ and replace $w$ by
+$(1-\tau)w+\tau w_\xi$ for small $\tau>0$. By
+\eqref{eq:variation}, uniformly on $[0,R_0]$ and on a closed
+neighborhood of $\xi_*$,
+\[
+ M_{\tau,\xi}(r)=M(r)+\tau H(r,\xi)+o(\tau),\qquad
+ H(r,\xi)=D(r)\int(w_\xi-w)f_r^2,
+\]
+where $D(r)>0$ is the factor identified after \eqref{eq:variation}.
+Only the selected segment changes. Hence $H$ is continuous, and
+$H(\cdot,\xi_*)$ vanishes at $r_1,r_3$ and is strictly positive
+at every intermediate rate.
+
+It remains to keep the two minima exactly at $m$. On each of
+the compact sets $Q=[0,a],[b',R_0]$ let $E_Q$ be the set of
+minimizers of $M$ there. Then
+\[
+ \frac{\min_Q M_{\tau,\xi}-m}{\tau}
+ \longrightarrow\min_{r\in E_Q}H(r,\xi)
+\]
+uniformly near $\xi_*$. For the upper bound test an original
+minimizer. For the lower bound perturbed minimizers approach $E_Q$
+uniformly by compactness and the uniform expansion, and their
+unperturbed values are at least $m$. The sets $E_Q$ are finite
+since $M$ is real analytic and unbounded. Thus on a sufficiently
+small neighborhood the two limiting functions are exactly
+$H(r_1,\xi),H(r_3,\xi)$, respectively. Their Jacobian at $\xi_*$
+has rows proportional to $(-k_i(u),k_i(v))$ with strictly positive
+factors. Strict increase of $k_3/k_1$ gives nonsingularity.
+
+Use the limiting pair of functions as local coordinates by the
+inverse function theorem. On a small closed square about zero
+the perturbed pair of scaled minimum differences is uniformly
+close to the identity, so has a zero by Poincar\'e--Miranda.
+Take the square small enough that $\min_J H(\cdot,\xi)$
+remains bounded away from zero. The resulting perturbation
+preserves both minimum values exactly and strictly improves
+the entire objective on $J$, contradicting maximality.
+
+Finally, take $a\downarrow r_-$ and $b'\uparrow r_+$ with both
+endpoint values strictly above $m$, possible by analyticity.
+Extract limits of the four band endpoints and of one minimizing
+point on each side. The limiting bands have the claimed contacts
+and dominate $M_0$ on the open interval by passage to the limit,
+hence also at its endpoints. This proves Theorem~\ref{thm:oneband}.
+
+In particular, for a fixed path the largest possible relative
+rise between two equal global minima, if any such pair exists,
+is attained with one band per reflecting segment. Indeed the rates
+are in $[0,384]$ and the band endpoints vary over compact sets.
+Maximize over two ordered minima and a point between them, allowing
+coincident points for compactness. A value strictly above one
+forces all three points to be distinct.

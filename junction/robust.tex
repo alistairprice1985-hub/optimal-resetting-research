@@ -1,0 +1,173 @@
+\section{Minima separated by a relative barrier}
+\label{sec:barrier}
+The rate count in Theorem~\ref{thm:main} allows the intervening
+maxima to be arbitrarily low relative to the minimum.
+Here we quantify the effect of imposing a barrier. For $q>1$ let
+$N_q$ be the maximum size of an increasing list of global minimizers
+such that between each consecutive pair on the list there is a point
+with $M\ge q\min M$. The maximum is over the same class as in
+Theorem~\ref{thm:main}, fixing $K,\ell_1,\ell_2$ and varying $b$
+and the density. Other minimizers may be omitted from the list.
+Write $T_{\rm bar}=K\min(1,L)^2$.
+
+There is a useful way to read the definition on a single medium.
+Set $m=\min M$. The largest list size equals the number of
+connected components of $\{r\ge0:M(r)<qm\}$ that contain a
+global minimum. Indeed the interval between any two such components
+contains a suitable separator, whereas two minima in one component
+cannot be separated. If the required rise is strict, use
+$\{M\le qm\}$ instead. These counts can differ at exact threshold.
+For the constant-speed tie of Theorem~\ref{thm:constant} take
+$q=\max_{0\le r\le r_*}M(r)/m$. Then the weak count is two
+and the strict count is one.
+
+The rate zero is eligible. For the positive-only convention,
+allowing the empty list, deletion of zero changes the count by
+at most one. The additive one can be necessary. For $K=1$
+and $\ell_1,\ell_2\le1/10$, the path series gives
+$P(r)-P(0)\ge r/24$. Using
+$\rho_i(r)=\tanh(\ell_i\sqrt r)/\sqrt r
+\ge\ell_i-r\ell_i^3/3$ and the initial values of the other
+path factors gives
+\[
+ M(r)-M(0)\ge r\{1/24-(\ell_1^3+c\ell_2^3)/3\}>0
+ \qquad(r>0).
+\]
+For $x<y<z$ with $x,z$ minimizing and $M(y)\ge qm$,
+the strict increase of $rM(r)=1/F(r)-1$ gives $z>qy>qx$.
+For $1<q'<q$, the entire interval $[y,qy/q']$ lies between
+the minima and has $M\ge q'm$. These are deterministic
+statements about exact means. They supply no sampling error
+guarantee for an observed tie.
+\begin{theorem}\label{thm:barrier}
+Uniformly for $q\ge2$,
+\[
+ N_q\asymp 1+\frac{\log(1+T_{\rm bar})}{\log q}.
+\]
+For $0<\varepsilon\le1$,
+\[
+ N_{1+\varepsilon}\le C(1+\log(1/\varepsilon))
+                 (1+\log(1+T_{\rm bar}/\varepsilon)).
+\]
+In the range $T_{\rm bar}\ge2$, $T_{\rm bar}^{-1/10}\le\varepsilon\le1$,
+\[
+ N_{1+\varepsilon}\asymp
+ (1+\log T_{\rm bar})(1+\log(1/\varepsilon)).
+\]
+The constants are absolute. Smooth profiles on the two reflecting
+segments and unit density on the path suffice for the lower bounds.
+\end{theorem}
+
+\subsection{Upper bounds}
+Set $\varepsilon=\min(q-1,1)$ and $m=\min M$. All listed rates
+$r_1<\dots<r_n$ lie below $R$ by \eqref{eq:anchor}.
+We claim that at most two are at or below $\varepsilon/(100T_{\rm bar})$.
+
+If $L\le1$, freeze the response $x$ of the shorter segment at $x(0)$
+in \eqref{eq:transfer}, writing $\widehat M$ for the result.
+The proof of Theorem~\ref{thm:short} applies to a constant positive $x$
+and shows that $\widehat M$ never exceeds the larger of its endpoint
+values on any interval. The operator with kernel $\min(s,t)$ on this
+segment has norm at most $KL^2$ by Cauchy--Schwarz.
+The mixture representation gives $x(0)\le(1+rKL^2)x(r)$, so
+\[
+ M(r)\le\widehat M(r)\le(1+rKL^2)M(r).
+\]
+A second listed rate would therefore require $r_2\ge\varepsilon/T_{\rm bar}$.
+
+If $L>1$ and $r_3\le\delta/K$ with $\delta=\varepsilon/100$, the
+positive stationary rate $r_2$ satisfies $\rho_1(r_2)<30K$ by the
+proof of Lemma~\ref{lem:low}. For $r_2\le r\le r_3$ one has
+\[
+ P\le P(0)/(1-\delta),\quad S\le(1-\delta)^{-1},\quad
+ V,W\le c(1-\delta)^{-2}.
+\]
+These follow by the path series. For $P$ use the Volterra recursion,
+bounding each inner iterate by $K$ times its predecessor in supremum
+norm and retaining the outer integral giving $P(0)$.
+Since $V(r_2)\ge c$, the interaction term is at most
+$30\delta(1-\delta)^{-2}V(r_2)\rho_2(r_2)$. Both responses decrease,
+so \eqref{eq:transfer} gives
+$M(r)\le (1+30\delta)(1-\delta)^{-2} M(r_2)<(1+\varepsilon)m$,
+which contradicts the required barrier.
+
+For each nonzero $F=P,S,V,W$ the mean index $rF'/F$ is increasing.
+On $[0,R]$ it is bounded by $\log(F(2R)/F(R))/\log 2=O(1)$ by
+the fixed-factor estimates after \eqref{eq:growth}.
+Thus $M(t)/M(s)\le(t/s)^{C}$ for $0<s\le t\le R$, using again
+that the responses decrease. When $q\ge2$, each successive ratio
+$r_{j+1}/r_j$ for $j\ge3$ must be at least $q^{1/C}$. Since
+$R\le384$ and $r_3>1/(100T_{\rm bar})$ this proves the first upper bound.
+
+For $q=1+\varepsilon\le2$ cover the remaining range from
+$\varepsilon/(100T_{\rm bar})$ to $R$ by intervals $[u,5u/4]$ in geometric
+progression. Consider one containing at least two listed rates,
+one of them $s$, and take a barrier point $v$ between two such rates.
+On $|z-v|\le u/2$ we have $\Rea z\ge u/2$ and $|z|\le2u$.
+Thus $|\rho_i(z)|\le\rho_i(u/2)\le(5/2)\rho_i(s)$.
+Also $|F(z)|\le F(2u)\le C F(s)$ for the four path functions,
+by positivity of coefficients and the same mean-index argument
+for the ratio $F(2s)/F(s)$, increasing up to $s=R$.
+Consequently $|M(z)|\le C m$. Jensen's formula on this disk for
+$M/m-1$, whose central value is at least $\varepsilon$, bounds
+the number of zeros within $u/4$ by $C(1+\log(1/\varepsilon))$.
+This includes the entire interval and proves the stated upper bound.
+
+\subsection{Large barriers from nested layers}
+Put $b=\min(1,L)/2$, $c=1-b$. Both reflecting lengths are at least
+$2b$. Let $q\ge2$, $N=32\sqrt q$, and suppose
+$b\sqrt K\ge(4N^2)^k$ for an integer $k\ge1$. Set
+\[
+ d_1=b/(2N),\qquad d_{j+1}=d_j/(4N^2),\qquad
+ I_j=[d_j/(2N),N d_j]\quad(1\le j\le k).
+\]
+These intervals in the coordinate $D=(Kr)^{-1/2}$ are disjoint
+and lie in $[1/\sqrt K,b/2]$, since $d_k\ge2N/\sqrt K$.
+On both reflecting segments, measured outwards from the path, take
+\[
+ w(x)=K-(K-K/N^2)\sum_{j=1}^k t_j\chi_j(x),\qquad 0\le t_j\le1,
+\]
+where the smooth cutoffs between zero and one are supported in
+$(d_j/N,N d_j)$ and equal one on $[2d_j/N,N d_j/2]$.
+Modify $w$ below $1/\sqrt{384K}$ by a smooth transition from one
+near the attachment to $K$. The transition misses all active
+cutoffs since $d_k/N\ge2/\sqrt K$. The bounds $1\le w\le K$ hold.
+Keep the path at unit density. With $H_i=D h_i$,
+\begin{equation}\label{eq:barrier-mean}
+ \frac{M(r)}{Kbc}=\frac{P}{Kbc}
+   +\frac D{bc}(S H_1+V H_2)+\frac W{bc}H_1H_2 .
+\end{equation}
+For $1/\sqrt{384K}\le D\le b$ outside the interiors of all windows
+with $t_j>0$, $[D,2D]$ has density $K$.
+In the minimizing energy for $h_i$, retain just derivative energy on
+$[0,D]$ and full energy on $[D,2D]$. For value $v$ at $D$ these
+cost at least $(1-v)^2/D$ and $v^2\tanh(1)/D$. Thus
+$H_i\ge\tanh(1)/(1+\tanh(1))>2/5$, and \eqref{eq:barrier-mean}
+exceeds $4/25$ since $W\ge bc$. For $D\ge b$, including zero
+rate by continuity, $\rho_1(r)\ge\rho_1(1/(Kb^2))>(2/5)Kb$
+gives the same conclusion. For $r>384$ use \eqref{eq:anchor}.
+
+At $D=d_j$ and $t_j=1$ try $f(x)=(1-2x/(ND))_+$ in the energy.
+The derivative costs $2/(ND)$. Use $w\le K$ up to $2D/N$ and
+$w=K/N^2$ from there to $ND/2$, with $\int f^2=ND/6$, to obtain
+$H_i\le2/N+2/N+1/(6N)<5/N$. Here $r\le1$, so $P\le1$,
+$S,V,W/(bc)\le2$ by the unit-speed series. Thus
+\[
+ \frac{M(r)}{Kbc}\le\frac1{Kb^2}+\frac{40d_j}{bN}
+                  +\frac{50}{N^2}\le\frac{71}{N^2}<\frac1{10q}.
+\]
+The minimum of \eqref{eq:barrier-mean} on $I_j$ minus $1/(10q)$
+is continuous in $t$ by compactness and continuous dependence.
+It is positive on the face $t_j=0$ and negative on $t_j=1$.
+By Poincar\'e--Miranda one can set all these differences to zero
+simultaneously. Equivalently apply Brouwer to addition of the vector of
+differences followed by clipping to the cube. All chosen minima are
+interior to their windows, and the intervening values at the window
+endpoints exceed $q$ times the common minimum. Taking the largest
+admissible $k$ and using $N_q\ge1$ proves the lower bound for $q\ge2$.
+This argument also works for piecewise constant densities with just
+$2k+1$ layers per reflecting segment by using indicator functions for
+the inner intervals and omitting the transition at the attachments.
+
+\input{robust-response}
+\input{robust-band}

@@ -1,0 +1,84 @@
+\section{An explicit regime with just one minimum}
+\label{sec:short}
+
+The absolute constants in the growth law are not needed to exclude
+coexistence when one segment is short.
+\begin{theorem}\label{thm:short}
+Set $a=(b^2+c^2)/6\ge1/12$. If
+\[
+ K\min(\ell_1,\ell_2)^2\le\frac{8a}3=\frac49(b^2+c^2),
+\]
+in particular if $K\min(\ell_1,\ell_2)^2\le2/9$,
+there is exactly one global minimum and no other local minimum.
+The derivative has at most one zero on $[0,\infty)$ and is strictly
+increasing through any such zero. More generally it suffices that
+one segment be absent or satisfy
+$-\rho_i'(0)/\rho_i(0)\le a$.
+For a fixed path with $b>0$ all these tests also hold with
+$a$ replaced by the actual slope
+\[
+ \alpha=W_0'(0)=\frac{W'(0)}{W(0)}
+ =\sum_{d=b,c}^{\rm segments}\frac1d\int_0^d t(d-t)w_d(t)\dd t ,
+\]
+where $w_d$ denotes the density in local coordinates on each
+path segment, counted separately even for equal lengths.
+There is no length or contrast restriction on the other segment
+apart from the basic model assumptions.
+\end{theorem}
+\begin{proof}
+Write $x=\rho_i$ on the selected segment of length $\ell$, and
+$y=\rho_j$ on the other one. If $m=x(0)>0$, \eqref{eq:tail} gives
+\[
+ \frac{-x'(0)}m
+ \le\frac1m\int_0^\ell\min(m,K(\ell-t))^2\dd t
+ =m\ell-\frac{2m^2}{3K}\le\frac{3K\ell^2}8 .
+\]
+Here the upper bound needs only the density on the selected segment.
+By $x x''\ge2(x')^2$ the function
+$(x+(a^{-1}+r)x')/x^2$ is nondecreasing. Hence $x+(a^{-1}+r)x'\ge0$
+at every rate. For an omitted segment this last inequality is automatic.
+For $K>1$ one can improve the sufficient test at a given mass,
+replacing $m$ in the integrand's minimum by $m-t$, since $w\ge1$.
+This gives the upper bound
+$[m^3-K^2(m-\ell)^3/(K-1)^2]/(3m)$, attained when the density
+is one followed by $K$.
+
+Use \eqref{eq:transfer} in the form
+\[
+ M=P+U x+B y,\qquad B=V_0+rW x ,
+\]
+where $(U,V_0)$ is $(S,V)$ or $(V,S)$ according to the selection.
+Each $F=S,V,W$ is nonnegative, increasing in the weak sense, convex,
+and satisfies $(a^{-1}+r)F'\ge F$. For the last inequality it suffices
+to check zero since the difference has derivative $(a^{-1}+r)F''$.
+For $S,V$ and nonzero $W$ the initial logarithmic slopes are at least
+$1/6$, $b^2/2+c^2/6$ and $(b^2+c^2)/6$ by the path series.
+Each is at least $a$. For the stronger test use monotonicity of
+$S/W_0,V/W_0$, so that both logarithmic slopes are at least
+$\alpha$. Its integral formula follows from the Volterra series.
+For $W=0$ there is nothing to check.
+
+We record that $B$ shares all four properties and $B>0$.
+Indeed $v=rx$ satisfies $v'\ge0$ and $xv''\ge 2x'v'$.
+Thus $(Wv)''\ge0$ by $xW'+x'W\ge0$, interpreting $x=0$
+separately. Adding $Wv$ to $V_0$ preserves the slope inequality
+since $v,v'\ge0$.
+
+For a twice differentiable $A$ and a positive response $u$ one has
+\begin{align*}
+ u\big[B(Au)''+2B'(Au)'\big]
+ &=BA''u^2 +BA\big[uu''-2(u')^2\big]\\
+ &\quad+2(B'u+Bu')(A'u+Au').
+\end{align*}
+Apply this with $(A,u)=(U,x)$ and $(B,y)$.
+In the former case both factors in the last product are nonnegative
+by the two slope inequalities. In the latter case it is a square.
+Omit terms with absent segments. Since $P''>0$ and $P'>0$,
+\[
+ (B^2 M')'=B(BM''+2B'M')>0 .
+\]
+As $M\ge P$ tends to infinity, the minimum exists. Strict increase
+of $B^2M'$ gives the assertions, including $M''>0$ at every
+stationary rate. In fact if $b=0$ then $M=P+S(\rho_1+\rho_2)$
+and the square identity with $B=S$ works without any cutoff.
+\end{proof}

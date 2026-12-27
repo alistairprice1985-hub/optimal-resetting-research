@@ -1,0 +1,376 @@
+\section{How many separate ranges of rates meet a performance target?}
+\label{sec:levels}
+
+An experimenter may want to know which rates improve on no
+resetting, or which meet a specified target even if none of the
+minima can be distinguished exactly. Fix $A>0$. For one medium
+write $\mathcal W_A$ for the number of connected components of
+\[
+                   \{r>0:M(r)< A M(0)\}.
+\]
+This is a strict inequality. A single point of equality can split
+two components. There is no required height margin at their
+separators. For $A=1$ this counts intervals where resetting helps.
+For $A<1$ the required speedup exceeds $1/A$.
+
+The following consequence of the fixed-position bound permits
+arbitrary positive finite lengths. Here the experimenter can
+choose the target after looking at the medium.
+
+\begin{corollary}\label{cor:ranges}
+Let $0<b<1$. Over all media at fixed lengths, or with length caps,
+and all $0<A\le1$,
+\[
+        1+\max_{w,A}\mathcal W_A \asymp_b \Psi(K,L,U).
+\]
+The upper bound holds at every such target. When the scale is
+large, a single smooth example meets the lower bound for every
+target in some nonempty open interval contained in $(0,1)$.
+\end{corollary}
+
+\begin{proof}
+Choose $n$ rates, in order, in different components. Between
+each consecutive pair the mean has an interior maximum at
+least as high as the target. The first chosen rate is a
+witness in \eqref{eq:earlier} for these $n-1$ stationary rates.
+Hence $n-1\le T_b$. Conversely, the construction in
+Theorem~\ref{thm:fixedposition} can prescribe the entire set of
+global minimizers as $n\asymp_b\Psi$ distinct positive rates.
+Each midpoint between consecutive minimizers, and zero, has
+strictly greater mean than the common minimum. Take the target
+strictly between that minimum and all these comparison values.
+Every chosen minimizer belongs to a different component.
+\end{proof}
+
+We now fix $A$ in advance. For comparison, let $\mathcal J_A$ count distinct positive strict
+local minima below $A M(0)$, and let $\mathcal T_A$ count positive
+stationary rates $r$ with multiplicities subject to
+\[
+ \exists h\in(0,r]\qquad M(h)\le A M(0),\qquad
+                 A>1\ \Longrightarrow\ M'(h)\le0.
+\]
+For $A>1$ the derivative condition is needed because every
+sufficiently small positive rate meets the relaxed target. We always have $\mathcal J_A\le\mathcal T_A$.
+Maxima in the following statements are taken separately.
+
+\begin{theorem}\label{thm:levels}
+Suppose $0<L\le U\le1$ and $0<b<1$. For all $A>0$ set
+\[
+             B_A=\min\{L^2, A L U^2/b\}.
+\]
+For prescribed lengths in either orientation, or for length caps,
+\begin{align*}
+ 1+\max\mathcal J_A\ \asymp_b\ 1+\max\mathcal T_A
+     &\ \asymp_b\ 1+(K B_A)^{1/4},\\
+ 1+\max\mathcal W_A
+     &\ \asymp_b\ 1+\left(K\min\{B_A,b^2/A^2\}\right)^{1/4}.
+\end{align*}
+The constants are uniform in $K,L,U,A$ for $b$ in a compact
+subinterval of $(0,1)$. They are absolute when $A\ge1$ and
+$L\le b\le1/2$. The constructions allow smooth densities equal
+to one on the path and near each attachment.
+\end{theorem}
+
+In particular, the number of low minima can be much greater than
+the number of separate ranges of acceptable rates. For fixed $b$
+and unit arms, taking $A$ of order $\sqrt K$ leaves only a bounded
+number of ranges even though the maximum number of strict local
+minima below that level has order $K^{1/4}$.
+
+\subsection{A bound on the mean before a decreasing point}
+
+\begin{lemma}\label{lem:peakheight}
+For arbitrary finite arm lengths and all admissible densities,
+if $t>0$ and $M'(t)\le0$, then
+\begin{equation}\label{eq:peakheight}
+                 M(s)\le M(0)(1+b\sqrt{Ks})\qquad(0<s\le t).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use $g_1=h_1$, $g_2=c h_2$, $X=g_1+g_2$ and
+$m=\mu_1+c\mu_2$. Omit any absent arm from sums involving
+division by its mass. If both arms are absent the mean is
+strictly increasing. Otherwise $X>0$, $X/r$ is nonincreasing
+and $\sigma(r)=X/(rm)\le1$. The energy identity
+$h_i'=\int w_i f_i^2$ and Cauchy--Schwarz give
+\[
+             X'(r)\ge X(r)^2/(mr^2),\qquad
+             X(r)\le2\sqrt{Kr}.
+\]
+For the second inequality use the reflecting energy comparison.
+
+Denote a first Taylor coefficient at zero by a subscript $1$.
+The path coefficients satisfy $|S_1-V_1/c|\le bP(0)$.
+Indeed $P(0)=\int_0^1(1-x)w(x)\dd x$ and the kernels for $S_1$
+and $V_1/c$ on $[0,b]$ are $x(1-x)$ and $b-x$, both between
+zero and $b(1-x)$. On $[b,1]$ the difference is
+$b(1-x)^2/c\le b(1-x)$. Put
+\[
+ D=\min(S_1,V_1/c),\qquad E=(S_1-D)g_1+(V_1/c-D)g_2 .
+\]
+At most one summand is nonzero. Thus $E$ is nondecreasing and
+$0\le E(r)\le bP(0)\sqrt{Kr}$.
+
+By \eqref{eq:transfer},
+$M=P+(Sg_1+(V/c)g_2+(W/c)g_1g_2)/r$. Let $J$ collect
+$P-P(0)$ and the terms from degree two and higher in $S,V,W$.
+The positive series give $J/r$ nonnegative and nondecreasing.
+Consequently $J/X$ is also nondecreasing. Write
+\[
+ H=g_1g_2/X,\qquad Y=D+(W_1/c)H+J/X,\qquad
+ M=P(0)+E+X\left(\frac{1+bH}{r}+Y\right).
+\]
+Both $H$ and $Y$ are nondecreasing and $H\le X/4$.
+With subscripts $s,t$ denoting evaluation, the derivative at $t$
+therefore satisfies
+\[
+ 0\ge X'(t)\left(\frac{1+bH_t}{t}+Y_t\right)
+            -\frac{X_t(1+bH_t)}{t^2}.
+\]
+The lower bound on $X'$ gives
+$X_t Y_t\le m(1-\sigma_t)(1+bH_t)$. Integrating that same
+bound gives
+\[
+ 1/X_s-1/X_t\ge (1/s-1/t)/m,\qquad
+ \sigma_s+(X_s/X_t)(1-\sigma_t)\le1 .
+\]
+We obtain
+\begin{align*}
+ M(s)-P(0)-E(s)
+ &\le m\big[\sigma_s(1+bH_s)
+      +(X_s/X_t)(1-\sigma_t)(1+bH_t)\big]\\
+ &\le m\big[1+(bX_s/4)(\sigma_s+1-\sigma_t)\big]
+ \le m(1+b\sqrt{Ks}).
+\end{align*}
+Adding the remaining two terms proves \eqref{eq:peakheight}.
+\end{proof}
+
+
+\subsection{Two upper bounds}
+
+\begin{proof}[Proof of Theorem~\ref{thm:levels}, upper bounds]
+Work first with the actual lengths. A missing arm has at most one
+stationary point by Theorem~\ref{thm:short}. For two positive
+lengths put $H=A M(0)-P(0)$. If $H\le0$ there is no eligible rate.
+If $H\ge m/2$ use \eqref{eq:fixedmass} with $\max(m,H)\le2H$.
+Indeed for $H\le m$ the comparison with $M(0)$ suffices.
+For $H>m$ we have required the sign of the derivative at $h$.
+
+For $0<H<m/2$ the same count bound holds with $D_H$.
+The proof for $d_0\le32D_H$ is unchanged. Otherwise take
+$s=1/(8D_H)$ as before. The bound on $M(s)-P(0)$ used only
+$u_i>4$ and still holds. If an eligible $h\le s$ exists, then
+$\rho_1(h)+c\rho_2(h)\le H<m/2$. Some
+$\rho_i(h)/\mu_i<1/2$, so the convexity estimate gives
+$h\ell_i\rho_i(h)>1/2$. Yet the product bound for a low value
+in Section~\ref{sec:fixedjunction} gives $h\ell_i\rho_i(h)\le5/32$.
+Thus $h>s$ and \eqref{eq:laterweights} applies.
+
+To remove the path mass from $H$, we use
+\begin{equation}\label{eq:routeprice}
+                     RP(0)\le28\sqrt{KR}.
+\end{equation}
+Cut the two path segments separately into consecutive cells of
+$w$-mass $a=\sqrt{K/R}$ and at most one remainder per segment.
+For a full cell of length $l$, the two end strips of length
+$a/(4K)$ have total mass at most $a/2$. Elsewhere
+$x(l-x)/l\ge a/(8K)$ in cell coordinates. Hence
+\[
+ \frac{S_l(R)}{l}\ge1+\frac Rl\int_0^l x(l-x)w(x)\dd x
+              \ge1+\frac{Ra^2}{16K}=\frac{17}{16}.
+\]
+Each such cell contributes at least $1/17$ to the logarithmic
+derivative times $R$ by the positive series. These contributions
+sum to at most $3/2$ by subdivision and \eqref{eq:scale}.
+There are at most 25 full cells. Since $P(0)\le\int_0^1 w$,
+this proves \eqref{eq:routeprice}.
+
+If $U<K^{-1/2}$ the general count is bounded. Otherwise
+$R H\le A R M(0)\le C A K U$ by \eqref{eq:R},
+\eqref{eq:routeprice} and $m\le2KU$. Consequently
+$\mathcal T_A\le C(1+(K A L U^2/(bc))^{1/4})$.
+The short-length part of Theorem~\ref{thm:main} gives the other
+term in $B_A$. Each component with closure away from zero
+contains a stationary point below the target, by continuity and
+growth at infinity. At most one component has zero in its closure
+by analyticity at zero. Thus $\mathcal W_A\le1+\mathcal J_A$.
+
+\paragraph{High targets.}
+For $A>1$, the first component begins at zero. If there is a
+second, take a maximum $t$ between an interior point in the first
+and one in the second. Then $M(t)\ge A M(0)$ and $M'(t)=0$,
+even if the two components are separated by just one point.
+Thus $t<R$ and \eqref{eq:peakheight} implies
+\[
+              t\ge(A-1)^2/(Kb^2).
+\]
+In particular $\mathcal W_A=1$ if $(A-1)^2\ge Kb^2R$.
+Otherwise take $s=(A-1)^2/(4Kb^2)$. Then
+$M(s)\le(1+A)M(0)/2$. For $A\ge2$ the relative variation
+in \eqref{eq:laterweights} is at least $(A-1)/(A+1)\ge1/3$.
+Every component after the first contains a stationary rate
+greater than $t$. Cauchy--Schwarz therefore gives
+$\mathcal W_A\le1+C(Kb^2/A^2)^{1/4}$. For $A<2$, $L^2\le1$
+already implies this bound with a constant depending on $b$.
+When $L\le b$ the constant is absolute. All resulting bounds
+are monotone in the two lengths and therefore valid for caps.
+\end{proof}
+
+
+\subsection{Placing the no-reset level between the wells and the intervening peaks}
+
+\begin{proof}[Proof of Theorem~\ref{thm:levels}, lower bounds]
+We prescribe an excess over the minima which is small but strictly
+positive. Setting it to zero would give contacts with the target
+and might leave no rates strictly below it near those contacts.
+
+Label a shorter arm $j$ and the other $k$. Put
+\[
+ E=\min(U,b/A),\qquad l=\min(L,E),\qquad
+ \kappa_j=E/l,\qquad \kappa_k=1 .
+\]
+Then $\kappa_i\ell_i\ge E$ and
+\begin{equation}\label{eq:tuneprice}
+ \min\{l^2,A E l U/b\}=\min\{B_A,b^2/A^2\}.
+\end{equation}
+Indeed when $E=U$ we have $l=L$. Otherwise $E=b/A$,
+$A E l U/b=lU\ge l^2$ and $A L U^2/b\ge L^2$.
+
+For a sufficiently large even $n$ suppose
+\[
+             n^4\le \zeta K\min\{l^2,A E l U/b\}
+\]
+with $\zeta>0$ sufficiently small. Use a unit path and
+\[
+ d=\varepsilon E/n,\quad B=n^4/(\gamma\varepsilon^2 E^2),\quad
+ p=\frac{1+y}{1-y},\quad z=p/d,\quad r=z^2/B,\quad
+ M_* = Bbc\,\kappa_j=\frac{bc n^4}{\gamma\varepsilon^2 E l}.
+\]
+Here $M_*$ denotes a local level. The global minimum may be
+lower. We first give the changes to Lemma~\ref{prop:local-flats}.
+They will hold for any continuous choice of the exterior densities
+specified below.
+
+\paragraph{Rescaling the two arms.}
+Take the ideal responses $h_1=\kappa_1 z(1+T(y))$ and
+$h_2=\kappa_2 z$, irrespective of which arm is shorter.
+With $\alpha_i=1/(bc\kappa_{3-i})$, $\eta=1/z$, $A_0=W/(bc)$,
+the exact expansion is
+\[
+ M_\infty/M_*=1+D_1(D+T),\qquad D_1=A_0+\alpha_1 S\eta,\qquad
+ D=\frac{A_0-1+(\alpha_1 S+\alpha_2 V)\eta+P/M_*}{D_1}.
+\]
+Use $Q$ and the Hermite projection of Lemma~\ref{prop:local-flats}
+at $n/2$ distinct nodes of multiplicity two. Replace $Z$ there by
+\[
+ Z=\frac{(\alpha_1+c\alpha_2)\eta}{1+\alpha_1\eta}
+   =\frac{(\alpha_1+c\alpha_2)d}{1-\alpha_1d}\frac{1-y}{s_0+y},
+ \qquad s_0=\frac{1+\alpha_1d}{1-\alpha_1d}>1 .
+\]
+The proof of \eqref{eq:local-proj} goes through with $d$ in
+error bounds replaced by $\widehat d=d/(bc)$.
+Indeed $\alpha_i d\le\widehat d\le C_b\varepsilon/n$,
+$1/M_*\le\gamma\widehat d^2/n^2$, and, on the projection circle,
+\[
+ D=\frac{(b^2+c^2)\gamma}{6n^2}p^2+Z+
+ O\left(|r|^2+|r\eta|/(bc)+1/M_*\right).
+\]
+The estimates for the simple pole use
+$(s_0^2-1)/(s_0-1)=s_0+1$ and remain bounded even if
+$\alpha_1$ tends to zero. Its remainder divided by $Q$ is
+nonnegative on the inner real interval. The positive contribution
+from $p^2$ is unchanged. In the stated uniform regime $E\le b$,
+so $\widehat d\le2\varepsilon/n$ and all constants are absolute.
+In particular $A_0$ on a unit path is a product of two factors
+$\sinh(u)/u$ with $u=b\sqrt r,c\sqrt r$.
+
+\paragraph{Exterior densities and smoothing.}
+Fix a small $\alpha>0$ compared with $c$. In the coordinate
+$x'=\kappa_i x$ the inverse gives the ideal density
+$B\kappa_i^2\sigma_i(x')^2$ in physical space. Retain it for
+$0\le x\le x_i^*=\alpha E/\kappa_i$, with $\sigma_2=1$.
+The bounds on the core are
+\[
+ 1\le B/4\le w_i\le4B\kappa_j^2
+              =\frac{4n^4}{\gamma\varepsilon^2 l^2}\le K .
+\]
+Use the same constant on both remaining pieces, anywhere from
+one to $K$. For $|y|\le1/3$, the ideal solution and its derivative
+divided by $\kappa_i|z|$ are $O(e^{-\alpha n/(4\varepsilon)})$
+at $x_i^*$ by \eqref{eq:opticalamp}. The finite solution has
+modulus at most one on the whole arm. Its derivative at $x_i^*$
+is $O(\kappa_i|z|)$ independently of the exterior density.
+Indeed use a backward difference of length $1/(\kappa_i|z|)$
+inside the core and $|f''|\le4\kappa_i^2|z|^2$ there.
+The Wronskian at $x_i^*$ now gives relative load error
+$O(e^{-\alpha n/(4\varepsilon)})$ in units of $\kappa_i|z|$.
+The same bound holds for the normalized mean, using
+$|\alpha_i\eta|=O(\widehat d)$ on this smaller disk.
+Choose $\gamma$ as in the projection bound, then
+$\varepsilon$ sufficiently small compared with $\alpha$ and
+$\gamma$, and finally $\zeta$ sufficiently small.
+
+Smooth the two extremes of each finite arm as in
+Lemma~\ref{prop:local-flats}, including the unit collars, and take
+their common convex mixture. By compactness over the polynomial
+ball and the mixing interval the normalized mean can be kept
+within $e^{-100n}$ of the corresponding unsmoothed mean on the
+disk. The estimate in $L^1$ for the mixture follows from that for
+the two extremes. Only the mean at zero must be affine in the
+mixing parameter, which follows directly from the mass formula.
+
+\paragraph{Exact tuning.}
+The cores contribute at most
+\[
+ 4\alpha B E(\kappa_1+\kappa_2)
+ \le8\alpha B E\kappa_j\le (8\alpha/c)M_*/A
+\]
+to the no-reset mean since $AE\le b$. With tails at one the rest
+costs at most $5/2$, while $M_*/A\ge c n^4/(\gamma\varepsilon^2 l)$.
+With tails at $K$ the longer tail alone contributes at least
+$c K U(1-\alpha)$. Our choice of $n$ implies
+$M_*/A\le c\zeta K U/(\gamma\varepsilon^2)$.
+Thus with the above choices and sufficiently fine smoothing the
+two means satisfy
+\[
+  M_{{\rm lo},T}(0)\le M_*/(2A),\qquad
+  M_{{\rm hi},T}(0)\ge 2M_*/A
+\]
+uniformly over the ball.
+
+Take one midpoint $z_i'$ between successive nodes. The fixed
+point argument in Lemma~\ref{prop:local-flats} gives
+$M(r(y))/M_*-1=Q(y)G(y)$, with $G(y)\ge c_1\gamma/n$
+on the real inner interval, for \emph{any} continuous choice of
+the mixing coefficient on the ball. This follows because the
+bounds on the perturbation used in that argument are uniform.
+Fix in advance
+\[
+ 0<\delta<M_*\min\left\{\frac12,
+          \frac{c_1\gamma}{2n}\min_i Q(z_i')\right\}.
+\]
+Use the weight on the high extreme
+\[
+ \theta(T)=
+ \frac{(M_*+\delta)/A-M_{{\rm lo},T}(0)}
+      {M_{{\rm hi},T}(0)-M_{{\rm lo},T}(0)}\in(0,1)
+\]
+before taking the fixed point. This function is continuous.
+At the fixed point $A M(0)=M_*+\delta$ exactly. Every node is a
+nondegenerate strict local minimum below this target and every
+chosen midpoint is above it. The map $y\mapsto r(y)$ is increasing.
+The $n/2$ minima therefore belong to different components.
+
+Choosing the largest allowed even $n$ and using
+\eqref{eq:tuneprice} proves the component lower bound whenever
+the scale grows. For the other two counts apply the same
+construction with $A'=\min(A,b/L)$. When $A'<A$ the minimum
+in \eqref{eq:tuneprice} at $A'$ is $L^2=B_A$.
+When $A'=A$ the third term is already redundant. The selected
+minima qualify for both counts at the original $A$.
+In the uniform regime $A'\ge1$. The additive ones cover the
+bounded regimes. Taking the cap lengths gives the lower bounds
+for caps.
+\end{proof}
+

@@ -23,11 +23,11 @@ variable {E₀ : R → R} {G₀ : Join.Grid E₀ n (t*α) d s L (ε/2)}
 variable {P₀ T₀ V₀ W₀ : R → Jet R}
 
 variable {L₁ L₂ : R}
-def Realized (b c K L₁ L₂ B : R) (selected : R → Prop) :=
+def Realized (b c K L₁ L₂ B : R) (d t : R) (n : Nat) (τ : Nat → R) :=
   ∃ w v : R → R,Segment w L₁ K ∧ Segment v L₂ K ∧
     Bern.Polynomial w ∧ Bern.Polynomial v ∧ ∃ M : R → R,
     (∀ r,0≤r → Mean flat w v b c L₁ L₂ r (M r)) ∧
-    ∀ r,0≤r → Floor b B M r (selected r)
+    (∀ r,0≤r → Floor b B M r (Marks d t n τ r)) ∧ Deep b B d t n τ M
 
 
 theorem install (hc : CompleteUnit R) (exp : Switch.BM.Exponential E₀)
@@ -37,7 +37,7 @@ theorem install (hc : CompleteUnit R) (exp : Switch.BM.Exponential E₀)
     (l : 1≤L) (e₀ : 1+24*B^2/b≤L^2) (v : 10000*(n:R)≤d*L)
     (l₁ : E₀ (2*s)≤b⁻¹*L₁) (l₂ : E₀ (2*s)≤b⁻¹*L₂)
     (nodes : Nodes (band d n) δ τ n) (twice : Contact.Pairs τ n) :
-    Realized b c K L₁ L₂ B (Marks d t n τ) := by
+    Realized b c K L₁ L₂ B d t n τ := by
   obtain ⟨C,S,X,Y,P₀,T₀,V₀,W₀,path,id⟩:=regPath hc (uniform R) (le_of_lt bp) cp unit
   have w:=g.window nodes.left nodes.small
   obtain ⟨P,s₀,V,A,α,m,a⟩:=align hc w path bp (fun _ _ => rfl)
@@ -60,7 +60,7 @@ theorem install (hc : CompleteUnit R) (exp : Switch.BM.Exponential E₀)
     (F₁.solver p q) (F₂.solver _ q₀) (F₁.polynomial p q) (F₂.polynomial _ q₀) mass cash
     (fun r _ => F₁.Yeq q r) (fun r _ => congrArg (fun a => c*a) (F₂.Yeq q₀ r))
   exact ⟨w₁,w₂,seg₁,seg₂,poly₁,poly₂,M,defn,fullCurve hc path bp F₁ F₂ q meas g j m.cross.cap f.tiny l e₀
-    nodes (main _ meas)⟩
+    nodes (main _ meas).1,(main _ meas).2⟩
 
 #print axioms install
 

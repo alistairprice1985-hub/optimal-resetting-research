@@ -1,59 +1,49 @@
-# Optimal resetting on a Y tree, from stopped expectations to sharp counts
+# How many optimal resetting rates can a Y-shaped diffusion have?
 
-AI utilising a research process developed by Alistair David Bates Price. Unrefereed. Priority unconfirmed.
+AI utilising a research process developed by Alistair David Bates Price  
+Revised 27 December 2026 · Unrefereed research · Priority remains open to correction
 
-Read the [statements and proof guide](junction/formal/ORDER.md) first. Run `python3 verify.py` with Python 3.10 or higher and Lean 4.28.0 on PATH for a clean build. The core needs only Lean and Std. See [real/README.md](real/README.md) to include the specializations to the real numbers. Allow several hours for source compilation. Set PROOF_JOBS for parallelism, for example `PROOF_JOBS=2 python3 verify.py`.
+[Read the paper](junction/junction.pdf) · [Lean theorem guide](junction/FORMAL.md) · [Prior work by claim](literature/fixed-claims.md) · [Source map](literature/reference-map.md)
 
-This standalone proof snapshot accompanies the [Y-tree preprint](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/7d5a9a068b31dd4277863d992f2bc2f6873c83c4/junction/junction.pdf). It extends the formal verification described in that version of the paper.
+A particle diffuses from a fixed launch point to an absorbing target. An exponential clock returns it to the launch point. Changing the clock rate can produce more than one minimum of the expected search time. [Cao and Xiao](https://doi.org/10.5281/zenodo.25275331) already established arbitrarily many coexisting optima on a tree with one junction. They asked how the count depends on the available resources.
 
-The [clean build](checks.txt) checked all **1,356 core modules and 12 real specializations** in an isolated directory. All 1,557 printed axiom lists were subsets of `propext`, `Classical.choice` and `Quot.sound`. The build log includes some unused-variable warnings. Verify downloaded files with `sha256sum -c SHA256SUMS.txt`.
+## Main result
 
-## Principal results
+Let $K\geq 1$ bound the speed-density ratio. Measure the two reflecting lengths $0<L\leq U$ in units of the distance to the target and put $a=\log(1+\min(K,L))$. The table gives orders up to multiplicative constants. A prescribed interior junction is held at a fixed fraction of the route. Constants in that row can depend on this fraction.
 
-* [SharpOrder](real/SharpOrder.lean) gives matching bounds on the maximum number of optimal rates and exact prescription on a common interval.
-* [SmoothOrderReal](real/SmoothOrderReal.lean) realizes prescribed rates with two polynomial reflecting densities.
-* [Junction](real/Junction.lean) treats the first corrections to the uniqueness threshold.
-* [ConstantSpeed](real/ConstantSpeed.lean) and [HomogeneousReal](real/HomogeneousReal.lean) separate the case of one speed from two independently chosen reflecting speeds. [MultipleSpeeds](real/MultipleSpeeds.lean) gives two strictly positive optimal rates.
-* [StoppedReal](real/StoppedReal.lean) constructs positive stopped expectation functionals with the required evolution and integration identities. Read the [scope note](junction/formal/STOPPED.md) for the distinction between these functionals and a path-space construction.
+| Junction | Largest number of global minima | Largest number of local minima |
+|---|---|---|
+| Free to move | $1+K^{1/4}\sqrt a$ | $1+K^{1/4}\sqrt a$ |
+| Fixed in the interior | $1+(K\min(a^2,LU^2))^{1/4}$ | $1+K^{1/4}\sqrt a$ |
 
-## Selected axiom reports
+For $L=U=K^{-1/3}$ and a fixed interior junction the global count stays bounded. One smooth medium can have order $K^{1/12}$ strict local minima at a common height, with its unique global minimum at zero.
 
-```
-'Prism.JunctionLink.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Prism.Horizon.short' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Prism.Horizon.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Correct.uniformLower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Correct.Reference.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Short.RI.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Band.nearThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.regulated' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.sharpBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Band.nearThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.sharpOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.sharpAt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.order' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.perIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.select' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.PolynomialArms.order' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.PolynomialArms.perIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Optical.Taper.PolynomialArms.select' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.asPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.polynomialOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.polynomialAt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.prescribePolynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.constantLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.constantGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.constantStationary' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.constantEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.constantContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.twoPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.homogeneousSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RealRestart.stopped' depends on axioms: [propext, Classical.choice, Quot.sound]
+[LaunchLaw](real/LaunchLaw.lean) states the main results for the [expected first visit](real/LaunchReported.lean). [LaunchLocalCurve](real/LaunchLocalCurve.lean) handles the equal-height local minima. [LaunchBudget](real/LaunchBudget.lean) concerns prescribed contact orders. [LaunchComponents](real/LaunchComponents.lean) treats distinct connected components of the set of positive rates meeting a strict time target. The matching lower bound there permits the target to be chosen with the medium. The sharper dependence on a relative target fixed in advance has a [written proof](junction/levels.tex). The [theorem guide](junction/FORMAL.md) lists the other differences in scope.
 
-```
+## A small example
+
+On unit arms with a halfway junction, two layers on each arm have density 256 against background one. The clock can help in exactly two separate ranges of rates. The slower optimum saves about 4.76% of the no-reset time, the faster one about 4.27%. At rate one it takes over 3% longer. See the [figure](junction/windows.pdf), [proof of all crossings](junction/windows.tex) and [rational certificate](junction/windows.py).
+
+## Reproduce the checks
+
+Use Python 3.10 or later with assertions enabled. The first two commands need only the standard library and check the recorded files and search counts. The full build requires Lean 4.28.0 on PATH and a built Mathlib v4.28.0 checkout as in [the setup guide](real/README.md).
+
+~~~sh
+python3 audit/check.py
+python3 literature/junction-audit.py --scope all
+python3 -m pip install mpmath==1.3.0 sympy==1.14.0
+python3 junction/windows.py
+MATHLIB_DIR=/absolute/path/to/mathlib28 PROOF_JOBS=2 python3 verify.py
+~~~
+
+Without MATHLIB_DIR the build covers the core only. Set LEAN_REPLAY=1 as well for a fresh kernel replay of the chosen set and its imports. Compilation and replay can each take hours. To build the paper with the supplied figures, change into the junction directory and run pdfLaTeX twice on junction.tex. Regenerating the figures uses Matplotlib (tested with 3.10.8).
+
+## Evidence and limits
+
+* The [build record](checks.txt) covers 1,865 core and 259 real-number modules with 2,469 individual axiom reports, plus 23 Python checks. This was an incremental isolated build. It reused 1,569 modules from a clean build when their transitive sources matched and recompiled the remaining 555. See [source and object digests](audit/objects.tsv).
+* A combined [declaration audit](audit/all.txt) loaded all 2,124 modules. It traversed the dependencies of 41,724 theorem roots and all 49,341 project declarations. It found only propositional extensionality, classical choice and quotient soundness. See the [audit code](audit/CheckAxioms.lean.in) and [core audit](audit/core.txt).
+* The [replay input list](audit/replay-inputs.txt) matches the object hashes for the 2,121 modules imported by the [original aggregate](audit/ReviewWhole.lean.in). The three additional modules passed [replay against their imports](audit/supplement.txt).
+* The [initial search](literature/junction-claims.md) and [extension](literature/fixed-claims.md) document 279 queries across five indexes. Some records and full texts could not be retrieved. Counts of search returns include duplicates. The [citation map](literature/reference-map.md) distinguishes primary texts from metadata checks.
+
+The authorship statement identifies the developer of the research process. OpenAI Codex coordinated the mathematical work and drafting. Separate Gemini web sessions challenged earlier arguments. A formal proof verifies its statements within the specified model. Independent review of the model, the written extensions and priority is welcome.
+

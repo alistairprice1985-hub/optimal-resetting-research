@@ -1,0 +1,117 @@
+\section{The full dependence on the required barrier}\label{sec:precision}
+
+A fixed resolution and an arbitrarily fine resolution lead to
+different counting laws. The next result covers the transition
+between them. As before, $L$ is the shorter reflecting length and
+$\Phi=1+K^{1/4}\sqrt{\log(1+\min(K,L))}$. Write
+$\log^+ x=\max(0,\log x)$ for $x>0$.
+
+\begin{theorem}\label{thm:precision}
+For $0<\varepsilon\le1$ let $E=1+\log(1/\varepsilon)$. Uniformly in
+the contrast, the lengths and the barrier,
+\[
+ N_{1+\varepsilon}\asymp
+ \min\big\{\Phi,\ E(1+\log^+(\Phi/E))\big\}.
+\]
+The lower bound is attained up to an absolute factor by smooth
+densities, equal to one on the path. It applies both to fixed
+positive lengths and to positive upper bounds on them.
+\end{theorem}
+
+Thus a fixed barrier permits only order $\log\Phi$ wells when
+$\Phi$ is large. A barrier of size $\exp(-\Phi)$ permits order
+$\Phi$ wells. The transition depends on the range of rate scales
+on which separated wells can occur.
+
+\subsection{Counting low rates from a barrier}
+
+The upper bound follows from Theorem~\ref{thm:main} for
+$E\ge\Phi$. We prove the rest for $1\le E\le\Phi$. Put
+$\tau=E/\Phi^2$.
+
+\begin{lemma}\label{lem:preciselow}
+For either reflecting segment, let $m(u)$ be its number of
+Dirichlet--Neumann eigenvalues at most $100u^2$, counted with
+multiplicity. The number of listed minima in $[0,u^2]$ is at most
+$C(E+m(u))$.
+\end{lemma}
+\begin{proof}
+If at least two listed minima lie there, take a separating point
+$v$ for the last two. Then $0<v\le u^2$, $v<R$ by \eqref{eq:anchor},
+and $M(v)\ge(1+\varepsilon)M_{\min}$. Write
+\[
+ F(z)=\frac{M(vz)-M_{\min}}{M(v)}
+     =A(z)-\frac{M_{\min}}{M(v)}+B(z)\rho_j(vz),
+\]
+where $j$ is the other segment. Use the splitting in
+Lemma~\ref{lem:asymcount} with scale $v$ and denominator $M(v)$.
+Thus $A(1),B(1)\rho_j(v)\le1$ and $B(1)>0$. As in that proof clear
+the poles $\mu\le100v$ of the selected segment with
+$Q=\prod_\mu(z+\mu/v)/(1+\mu/v)$. Write $m=m(\sqrt v)$.
+The same fixed-factor estimates give on $|z|\le32$
+\[
+ |QA|+|Q|\le e^{C(m+1)},\qquad |QB|\le e^{C(m+1)} B(1).
+\]
+We used only $v\le R$, since each fixed-factor ratio of nonzero
+path series is nondecreasing in the positive argument. Again form
+$P_0$ from the real zeros of $QB$ on $[-16,0]$, normalized at one.
+Jensen gives degree $O(m+1)$ and $P_0QB$ has constant weak sign
+on this segment.
+
+Use just the distinct positive listed minima preceding $v$.
+Let $D(z)=\prod_{i=1}^k(z-r_i/v)$ over them, so $0<D(1)\le1$.
+The factors of $D$ cancel against zeros in
+\[
+ G(z)=\frac{Q(z)P_0(z)F(z)}{D(z)}.
+\]
+All residues on the cut within radius $16$ have the same weak sign,
+since all remaining poles are from the positive mixture for $\rho_j$
+and $D$ has constant sign there. The annulus argument of
+Lemma~\ref{lem:asymcount}, using $|D|\ge7^k$ on $8\le|z|\le16$,
+gives a circle in this annulus on which
+$\int |G|\,|\dd z|\le e^{C(m+1)}7^{-k}$. The sum of the absolute
+residues enclosed by that circle is bounded by the same quantity,
+by the residue theorem.
+Dividing by $z-1$ can only decrease each absolute cut residue and
+the integrand on the circle. The additional residue at $1$ is
+therefore bounded by twice the same quantity. But it is
+$G(1)=F(1)/D(1)\ge\varepsilon/2$. Taking logarithms bounds $k$
+by $C(E+m)$. We omitted at most two minima, the last and
+possibly zero.
+\end{proof}
+
+Only $O(E)$ listed minima lie below $\tau^2$, apart from a case
+in which the global estimate is already available. Indeed, if
+$L\le1$, the shorter segment gives
+$m(\tau)\le 1+C\tau\sqrt K L=O(E)$ by comparison with constant
+density $K$. If $L\ge1$ and this segment has first eigenvalue
+at least $s/K$ for the absolute $s$ in Section~\ref{sec:asymlength},
+the partition estimate there gives
+$m(\tau)\le C\tau\sqrt K(1+\log(1+L))=O(E)$, using $L\le C\sqrt K$.
+
+In the remaining case $L\ge1$ and the shorter segment has a slow
+mode. We may suppose $E\ge c_0\log(2K)$ for a sufficiently small
+absolute $c_0>0$. Indeed if $K$ is bounded the result follows
+from Theorem~\ref{thm:main}. Otherwise for smaller $E$,
+Theorem~\ref{thm:barrier} gives the required
+$O(E\log K)=O(E(1+\log(\Phi/E)))$ for the whole list.
+In the slow case the shorter-segment argument at the end of
+Section~\ref{sec:asymlength} gives for positive stationary rates
+above $a^2/K$ with $a^2=s=\eta/32$ the bound
+\[
+ \sum_i (K r_i)^{-1/2}\le C(1+\log(1+\min(L,\sqrt K))).
+\]
+There are at most $O(\log(2K))$ additional rates below this
+threshold by Lemma~\ref{lem:long}. Each positive listed optimum
+at or below $\tau^2$ in the displayed sum contributes at least
+$1/(\tau\sqrt K)$. Thus the low count is at most
+$C\tau\sqrt K(1+\log(1+\min(L,\sqrt K)))+O(\log(2K))=O(E)$.
+
+Above $E^{-2}$, Lemma~\ref{lem:disk} counts $O(E)$ rates, using
+$Z\le\sqrt{384}$ and taking $\delta=\min(1/E,Z/2)$.
+The intervening range $[\tau^2,E^{-2}]$ is covered by
+$O(1+\log(\Phi/E))$ intervals $[u,5u/4]$. Each contains at most
+$O(E)$ listed rates by the local barrier estimate of
+Section~\ref{sec:barrier}. This proves the desired upper bound.
+
+\input{precision}
