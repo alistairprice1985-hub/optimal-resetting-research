@@ -1,6 +1,6 @@
 # The least spatial span for multiple optimal Brownian resetting rates
 
-**[Paper on alphaXiv](https://www.alphaxiv.org/abs/2612.brownian-resetting-optimal-rates)** · [PDF](span.pdf) · [Read on GitHub](paper.md) · [LaTeX](span.tex) · [Prior work by claim](priority.md) · [Exact checks](verify.js) · [Numerical enclosures](digits.txt)
+**[Paper on alphaXiv](https://www.alphaxiv.org/abs/2612.brownian-resetting-optimal-rates)** · [PDF](span.pdf) · [Read on GitHub](paper.md) · [LaTeX](span.tex) · [Lean comparison proof](formal/) · [Prior work by claim](priority.md) · [Exact checks](verify.js) · [Numerical enclosures](digits.txt)
 
 AI utilising a research process developed by Alistair David Bates Price
 
@@ -40,11 +40,13 @@ The [floating-point diagnostic](branch-example.js) starts from the [earlier thre
 
 ## Further verification
 
-The [formal proofs](formal/) include a Lean proof of the quintic bound on the entire interval used in Section 7.1. A [second proof of the five frequency bounds](frequency.md) works directly with tilted moments. Its [exact checker](frequency.js) has no external dependencies. The general analytic argument in the paper still requires independent review.
+The [Lean development](formal/) verifies a finite comparison underlying Sections 6–8. The theorem [Pair.worseThanFlat](formal/lean/CoreComparison.lean) assumes the two specified contacts and the endpoint balance condition. It constructs a flat layout of strictly smaller span. The 123 modules include the [flat-law construction](formal/lean/GapTheorem.lean), [count of distinct optima](formal/lean/GapMinima.lean) and [distribution inequality](formal/lean/CoreTailComplete.lean). See the [checked assumptions and reproduction instructions](formal/README.md) and [verification record](formal/audit/verification.txt). Deriving the classification and balance from general minimizing sequences, the compact-law theorem and the global monotonicity proof remain outside this formalization.
+
+The [quintic bound](formal/lean/CoreQuintic.lean) in Section 7.1 is part of this verification. A [second proof of the five frequency bounds](frequency.md) works directly with tilted moments. Its [exact checker](frequency.js) has no external dependencies. The general analytic argument in the paper still requires independent review.
 
 ## Reproducing the calculations
 
-Use a current version of Node.js. The programs are plain JavaScript with integer arithmetic, no third-party packages and no network access. Run from the directory containing the paper.
+Use a current version of Node.js. The first four programs use integer arithmetic. The last one is a floating-point diagnostic. All five run without third-party packages or network access. Run from the directory containing the paper.
 
 ~~~sh
 node verify.js

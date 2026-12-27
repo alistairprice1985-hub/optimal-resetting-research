@@ -1,0 +1,33 @@
+import Lean
+
+open Lean
+
+/-- Collect the union of axiom dependencies with the same function
+used by Lean's collectAxioms, sharing the visited set across roots. -/
+def summarizeUse (env : Environment) (source : Array Name) (label : String) : IO Unit := do
+  let act : CollectAxioms.M Unit := source.forM CollectAxioms.collect
+  let (_, s) := (act.run env).run {}
+  let ax := s.axioms.map (·.toString)
+  IO.println s!"{label} roots {source.size}, reached {s.visited.toList.length} declarations"
+  IO.println s!"{label} axiom union {ax}"
+  for a in ax do
+    unless #["propext", "Classical.choice", "Quot.sound"].contains a do
+      throw <| IO.userError s!"Unexpected axiom {a}"
+
+run_cmd do
+  let env ← getEnv
+  let modules := (← IO.FS.lines "ProofModules.txt").map (·.toName)
+  let mut cs := #[]
+  let mut ts := #[]
+  for m in modules do
+    let some i := env.getModuleIdx? m | throwError "missing module {m}"
+    for c in env.header.moduleData[i.toNat]!.constants do
+      unless (env.checked.get.find? c.name).isSome do
+        throwError "kernel did not contain {c.name} from {m}"
+      cs := cs.push c.name
+      if let .thmInfo _ := c then
+        ts := ts.push c.name
+  IO.println s!"Loaded {modules.size} project modules"
+  summarizeUse env ts "Theorems"
+  summarizeUse env cs "All constants"
+
