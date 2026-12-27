@@ -1,0 +1,31 @@
+ID	source	result_count	discovery_query
+Sa	SciSpace	20	How do nodes of generalized Gaussian quadrature for Müntz systems and sums of exponential functions change as the exponents vary? limit:20
+Sb	SciSpace	20	Which Markov-type comparison theorems prove monotonicity of generalized Gaussian quadrature nodes for Chebyshev systems under changes of parameters or weights? limit:20
+Sc	SciSpace	20	How do Gaussian quadrature rules for exponentials and completely monotone Laplace transforms behave when interpolation exponents coalesce? limit:20
+Sd	SciSpace	20	What comparison and majorization results are known for zeros and quadrature nodes of Müntz spaces when their exponents change? limit:20
+Se	SciSpace	20	What role does total positivity of exponential collocation matrices play in comparison and interlacing of generalized quadrature nodes? limit:20
+Sf	SciSpace	20	Which theorems describe dependence of the smallest and largest generalized Gaussian quadrature nodes on the generating functions of a Tchebycheff system? limit:20
+Sg	SciSpace	20	How do the zeros of Chebyshev functions in Markov systems depend on exponents in the Müntz spaces, especially in results by Borwein, Erdélyi and Pinkus? limit:20
+Sh	SciSpace	20	What are known monotonicity results for Gaussian quadrature nodes under variation of exponents in exponential fitting and Chebyshev systems? limit:20
+Si	SciSpace	20	What comparison results on exponential sums use majorization of exponents, Schur convexity, total positivity or interlacing? limit:20
+Sj	SciSpace	20	Which papers prove monotonicity of nodes of generalized Gaussian quadrature rules as a weight or one class of test functions changes? limit:20
+Sk	SciSpace	20	What inequalities control the distribution of points in the principal representations of moment spaces for extended Chebyshev systems in the theory of Krein, Karlin and Studden? limit:20
+Sl	SciSpace	20	What is known about sensitivity and location of the nodes of Gaussian quadratures for Müntz and Müntz logarithmic polynomials? limit:20
+Sm	SciSpace	20	What comparison theorems for exponential sum approximation to completely monotone functions describe how the exponents vary with interpolation points or errors? limit:20
+Sn	SciSpace	20	What results by Dietrich Braess and David Kammler compare the exponents in exponential sums interpolating Laplace transforms or completely monotone functions? limit:20
+So	SciSpace	20	Which papers establish interlacing or monotonicity of the poles and zeros of multipoint Padé interpolants to Stieltjes transforms as interpolation nodes move? limit:20
+Sp	SciSpace	20	What are the order and variation diminishing properties of Gaussian quadrature for exponential sums and generalized Gaussian quadrature for totally positive kernels? limit:20
+Su	SciSpace	20	What are the asymptotics and comparison inequalities for zeros of Laguerre-type orthogonal polynomials with a mass at the origin under the Uvarov modification? limit:20
+Sv	SciSpace	20	Which results give extreme zero estimates for Koornwinder generalized Laguerre polynomials with a positive point mass at zero? limit:20
+Sw	SciSpace	20	How do the zeros of Laguerre polynomials change under a varying Dirac mass at the endpoint, and what are the corresponding Mehler-Heine asymptotics? limit:20
+Sx	SciSpace	20	Which results of Huertas, Marcellán and Rafaeli address monotonicity, interlacing and limiting zeros for Uvarov perturbations of orthogonal polynomial measures? limit:20
+Sy	SciSpace	20	Which papers find first correction terms or rates of convergence in Mehler-Heine formulas at the hard edge for Laguerre-type polynomials with a Dirac mass? limit:20
+Sz	SciSpace	20	How are comparison, location, and inclusion theorems on exponents used in interpolation of completely monotonous functions by L. Berg and B. Thielcke? limit:20
+Aa	alphaXiv	12	Monotonicity of Gaussian nodes in Müntz systems and Gaussian quadrature for exponentials with variable exponents | Müntz systems, Gaussian quadrature, monotonicity | historical
+Ab	alphaXiv	13	Canonical representations moment spaces Chebyshev systems Gaussian quadrature with prescribed endpoints interlacing | canonical representations, Chebyshev systems, interlacing | historical
+Ac	alphaXiv	10	Exponential sum interpolation completely monotone functions variation of exponents and localization of nodes | exponential sums, completely monotonic functions, interpolation | historical
+Ad	alphaXiv	15	Totally positive kernels and variation diminishing comparison theorems for quadrature nodes | total positivity, variation diminishing, quadrature rules | historical
+Ae	alphaXiv	11	Majorization and monotonicity of zeros of Müntz polynomials under variations in exponents | majorization, zeros, Müntz polynomials | historical
+Au	alphaXiv	10	Asymptotics of zeros for varying Laguerre Krall orthogonal polynomials with mass at the origin | Laguerre, Krall, zeros, origin | historical
+Av	alphaXiv	14	Mehler-Heine formula for Laguerre Sobolev orthogonal polynomials with varying masses | Mehler-Heine, Laguerre, Sobolev | historical
+Aw	alphaXiv	13	Uvarov orthogonal polynomial mass point interlacing of zeros and monotonicity | Uvarov, interlacing, zeros | historical

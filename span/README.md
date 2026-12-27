@@ -1,6 +1,6 @@
 # The least spatial span for multiple optimal Brownian resetting rates
 
-**[Read the paper](paper.md)** · [LaTeX](span.tex) · [Prior work by claim](priority.md) · [Exact checks](verify.js) · [Numerical enclosures](digits.txt)
+**[Paper on alphaXiv](https://www.alphaxiv.org/abs/2612.brownian-resetting-optimal-rates)** · [PDF](span.pdf) · [Read on GitHub](paper.md) · [LaTeX](span.tex) · [Prior work by claim](priority.md) · [Exact checks](verify.js) · [Numerical enclosures](digits.txt)
 
 AI utilising a research process developed by Alistair David Bates Price
 
@@ -43,7 +43,7 @@ node digits.js
 
 * [verify.js](verify.js) checks the small-degree mass comparisons, the bounds on node positions, the scale table and all fifteen Bernstein tests in the proof. [Expected output](arithmetic.txt)
 * [digits.js](digits.js) independently brackets the normalizing frequency, both extreme nodes and the span for two through ten sites. It uses integer interval arithmetic with directed rounding. [Expected output with forty decimal places](digits.txt)
-* [queries.tsv](queries.tsv) and [results.tsv](results.tsv) preserve a subset of the search. [The comparison](priority.md) documents additional primary sources and access limits.
+* [queries.tsv](queries.tsv) and [results.tsv](results.tsv) record the follow-up search. The [additional registers](search/) document the broader screen and the search on quadrature. [The comparison](priority.md) documents additional primary sources and access limits.
 
 The proof of the general theorem is in the manuscript. The scripts check finite inequalities. They do not formally verify the mathematical argument. The numerical table does not enter the proof. The LaTeX source uses standard packages and can be typeset with two passes of pdfLaTeX. The Markdown version is provided for direct reading.
 
