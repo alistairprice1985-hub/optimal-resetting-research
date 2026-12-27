@@ -65,6 +65,9 @@ while queue:
 inputs={Path(p).stem:h for h,p in (
     line.split() for line in (audit/"replay-inputs.txt").read_text().splitlines())}
 assert inputs.keys()==seen and len(seen)==2121
+fresh=(audit/"fresh-2121.txt").read_text()
+assert "replaying ReviewWhole with --fresh" in fresh and fresh.endswith("exit 0\n")
+assert not re.search(r"sorryAx|^error:|panic|failed",fresh,re.M|re.I)
 assert all(objects[n]["object_sha256"]==h for n,h in inputs.items())
 supp=re.findall(r"^Passed (\w+)$",(audit/"supplement.txt").read_text(),re.M)
 assert len(supp)==3 and set(supp)==src.keys()-seen

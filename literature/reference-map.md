@@ -18,7 +18,7 @@ The DOI checks corrected the spelling of Artyom Petrosyan's surname in reference
 | 10 | [gibson](https://doi.org/10.1088/1361-6420/aac51d) | Crossref bibliographic record | [related line 90](../junction/related.tex#L90) |
 | 11 | [singer](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r48) | Journal metadata and DOI | [asymmetric line 70](../extensions/asymmetric.tex#L70) |
 | 12 | [dale](https://www.alphaxiv.org/abs/2611.cauchy-permanent-blaschke-interpolation) | alphaXiv manuscript | [asymmetric line 72](../extensions/asymmetric.tex#L72) |
-| 13 | [he](https://doi.org/10.5281/zenodo.25179004) | DataCite and description. Full text unavailable | [junction line 58](../junction/junction.tex#L58), [related line 37](../junction/related.tex#L37) |
+| 13 | [he](https://doi.org/10.5281/zenodo.25179004) | DataCite and [primary text, §5 Theorem 3](https://worldresearchstate.com/research/papers/WRS-P009232/v/2/) | [junction line 58](../junction/junction.tex#L58), [related line 37](../junction/related.tex#L37) |
 | 14 | [qilixie](https://doi.org/10.1007/s12346-020-00351-y) | Crossref bibliographic record | [related line 67](../junction/related.tex#L67) |
 | 15 | [menon](https://arxiv.org/abs/2611.17470v1) | arXiv manuscript | [related line 68](../junction/related.tex#L68) |
 | 16 | [lancon](https://arxiv.org/abs/cond-mat/0005004v1) | arXiv manuscript | [interpretation line 19](../junction/interpretation.tex#L19) |

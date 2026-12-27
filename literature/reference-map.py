@@ -31,7 +31,7 @@ how = {
  "spanasym":"Pinned GitHub supplement, asymptotic theorem and proof",
  "spanrepo":"Pinned GitHub manuscript", "distributedrepo":"Pinned GitHub manuscript",
  "singer":"Journal metadata and DOI", "dale":"alphaXiv manuscript",
- "he":"DataCite and description. Full text unavailable", "tal":"PubMed Central article",
+ "he":"DataCite and [primary text, §5 Theorem 3](https://worldresearchstate.com/research/papers/WRS-P009232/v/2/)", "tal":"PubMed Central article",
  "borceadruskin":"Author PDF", "hruscev":"Journal scan including Theorem 1.1",
  "kreinnudelman":"Russian journal scan", "pivovarchik":"Journal scan",
  "dubinin2022":"Crossref and journal abstracts. Full text unavailable",

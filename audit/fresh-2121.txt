@@ -1,0 +1,11 @@
+'RealRestart.Launch.allFixedOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRestart.Launch.regularCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRestart.Launch.beneficial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRestart.Launch.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRestart.Launch.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReviewWhole with --fresh
+
+real	73m5.890s
+user	62m32.385s
+sys	1m36.169s
+exit 0
