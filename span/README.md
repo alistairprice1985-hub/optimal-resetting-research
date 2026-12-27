@@ -32,13 +32,18 @@ For three or more sites, earlier work reduced the problem to two possible limiti
 
 The short argument in [Section 6](paper.md#6-an-obstruction-to-endpoint-balance) converts that balance into an integral and proves a strict sign under an inequality for the distribution of launch distances. Sections 7 and 8 verify the inequality at every possible minimizer. The paper distinguishes this contribution from the existing inverse theorem, classification, upper bounds, asymptotics and quadrature methods. We welcome contrary proofs and precise references to prior results.
 
+## Further verification
+
+The [formal proofs](formal/) include a Lean proof of the quintic bound on the entire interval used in Section 7.1. A [second proof of the five frequency bounds](frequency.md) works directly with tilted moments. Its [exact checker](frequency.js) has no external dependencies. The general analytic argument in the paper still requires independent review.
+
 ## Reproducing the calculations
 
-Use a current version of Node.js. Both programs are plain JavaScript with integer arithmetic, no third-party packages and no network access. Run from the directory containing the paper.
+Use a current version of Node.js. The programs are plain JavaScript with integer arithmetic, no third-party packages and no network access. Run from the directory containing the paper.
 
 ~~~sh
 node verify.js
 node digits.js
+node frequency.js
 ~~~
 
 * [verify.js](verify.js) checks the small-degree mass comparisons, the bounds on node positions, the scale table and all fifteen Bernstein tests in the proof. [Expected output](arithmetic.txt)

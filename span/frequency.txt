@@ -1,0 +1,13 @@
+Minorant, degree 6, nodes 1, 3.
+  w in [3/4, 4/5]. Mass exceeds 10001/10000.
+Minorant, degree 13, nodes 1.2, 4.3.
+  w in [4/5, 40000/42209]. Mass exceeds 10001/10000.
+Minorant, degree 13, nodes 0.9, 3.2, 7.3.
+  w in [40000/42209, 40000/40961]. Mass exceeds 10001/10000.
+Minorant, degree 14, nodes 0.7, 2.5, 5.5, 10.3.
+  w in [40000/40961, 64/65]. Mass exceeds 10001/10000.
+Majorant, 2 sites. Orthogonality, reduction and Taylor identities passed.
+  w >= 10000/10529. Positive mass deficit after scaling.
+Majorant, 3 sites. Orthogonality, reduction and Taylor identities passed.
+  w >= 2500/2549. Positive mass deficit after scaling.
+All four minorants and both majorants passed.
