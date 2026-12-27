@@ -1,0 +1,3 @@
+Section 3 polynomial coefficients 7676 73744 85952 20672 116224 91136
+4^4 4! L_4^(1)(3/4) -159
+Scale inequalities checked

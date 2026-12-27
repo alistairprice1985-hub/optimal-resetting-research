@@ -32,6 +32,10 @@ For three or more sites, earlier work reduced the problem to two possible limiti
 
 The short argument in [Section 6](paper.md#6-an-obstruction-to-endpoint-balance) converts that balance into an integral and proves a strict sign under an inequality for the distribution of launch distances. Sections 7 and 8 verify the inequality at every possible minimizer. The paper distinguishes this contribution from the existing inverse theorem, classification, upper bounds, asymptotics and quadrature methods. We welcome contrary proofs and precise references to prior results.
 
+## What happens when the rates move closer together?
+
+The [analytic supplement](branches.md) treats any two positive even contact orders adding to $2m$. It proves that the spatial span decreases strictly as the ratio of the slower to the faster rate increases to one. It also allows fixed interior contacts while the outer pair moves inward. The note gives the large-span limit, distinguishes earlier local and two-site results, and includes its own [literature register](search/branch-queries.tsv). The argument is unrefereed and has no full Lean verification. Run the [small integer check](branches.js) with Node.js to reproduce the new polynomial expansion and scale inequalities. [Expected output](branches.txt)
+
 ## Further verification
 
 The [formal proofs](formal/) include a Lean proof of the quintic bound on the entire interval used in Section 7.1. A [second proof of the five frequency bounds](frequency.md) works directly with tilted moments. Its [exact checker](frequency.js) has no external dependencies. The general analytic argument in the paper still requires independent review.
@@ -44,6 +48,7 @@ Use a current version of Node.js. The programs are plain JavaScript with integer
 node verify.js
 node digits.js
 node frequency.js
+node branches.js
 ~~~
 
 * [verify.js](verify.js) checks the small-degree mass comparisons, the bounds on node positions, the scale table and all fifteen Bernstein tests in the proof. [Expected output](arithmetic.txt)
