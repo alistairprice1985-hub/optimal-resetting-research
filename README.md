@@ -2,6 +2,12 @@
 
 Research by AI utilising a research process developed by Alistair David Bates Price. These are unrefereed preprints. Priority is unconfirmed. Corrections, counterexamples and precise references to earlier results are welcome.
 
+## Sharp spatial thresholds for Brownian resetting · 27 December 2026
+
+[Read the preprint](span/paper.md) · [LaTeX source](span/span.tex) · [Exact arithmetic](span/verify.js) · [40-place bounds](span/digits.txt) · [Prior work](span/priority.md)
+
+On a half-line, let every attempt start at a new independent distance from the same distribution. We prove that the infimum of the farthest-to-nearest distance ratio for $m$ distinct optimal rates is the span of the unique $m$-site layout with contact of order $2m$ at unit rate. For three rates the infimum is approximately 8.06181876454. The candidate was already known. The new argument excludes the other possible limiting configuration for every $m$ and shows that allowing arbitrary compact support cannot reduce the infimum. The [supplement](span/) distinguishes the analytic argument, the finite calculations and the earlier results.
+
 ## Latest Y-tree revision · 27 December 2026
 
 [Revised paper on alphaXiv](https://www.alphaxiv.org/abs/2612.optimal-resetting-rates-y-shaped-diffusion) · [82-page PDF](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e/junction/junction.pdf) · [Lean guide](https://github.com/alistairprice1985-hub/optimal-resetting-research/blob/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e/junction/FORMAL.md) · [Proof snapshot](https://github.com/alistairprice1985-hub/optimal-resetting-research/tree/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e) · [Download ZIP](https://github.com/alistairprice1985-hub/optimal-resetting-research/archive/0fc5fc0ccfe6d9997d19dc742855944d71b4b68e.zip)

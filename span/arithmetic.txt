@@ -1,0 +1,22 @@
+PASS. Truncated mass at n=2, frequency 0.23 lies in (0.973, 0.974).
+PASS. Truncated mass at n=2, frequency 0.235 lies in (1.0007, 1.0008).
+PASS. Truncated mass at n=3, frequency 0.14 lies in (0.883, 0.884).
+PASS. Truncated mass at n=3, frequency 0.155 lies in (1.019, 1.020).
+PASS. Truncated mass at n=4, frequency 0.125 lies in (1.149, 1.150).
+PASS. The three-site fast contact gives nu a < 0.282.
+PASS. Leading minors at 1.18, Bernstein minima times 1000 rounded down, 715, 20.
+PASS. Leading minors at 4.30, Bernstein minima times 1000 rounded down, 2400, 5.
+PASS. Leading minors at 0.90, Bernstein minima times 1000 rounded down, 1053, 2239, 313.
+PASS. Leading minors at 7.36, Bernstein minima times 1000 rounded down, 5398, 32236, 3734.
+PASS. Bounds on a and B for m=4.
+PASS. Bounds on a and B for m=5.
+PASS. Bounds on a and B for m=6.
+PASS. Bounds on a and B for m=7.
+PASS. Bounds on a and B for m=8.
+PASS. Bounds on a and B for m=9.
+PASS. Bounds on a and B for m=10.
+PASS. Scale constants above ten.
+PASS. At (3.15, 0.384) Bernstein minima times 1000 rounded down, 7, 42, 81, 127, 211.
+PASS. At (4, 0.22) Bernstein minima times 1000 rounded down, 26, 17, 20, 44, 120.
+PASS. At (4.36, 0.12) Bernstein minima times 1000 rounded down, 46, 19, 18, 33, 103.
+All finite rational checks passed.

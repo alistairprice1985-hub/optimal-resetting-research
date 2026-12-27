@@ -1,0 +1,1143 @@
+query_id	rank	title	url
+1	1	The cost of stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/acf3bb/meta
+1	2	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+1	3	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+1	4	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+1	5	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/abs/2404.00215
+1	6	Diffusive search with spatially dependent resetting	https://cris.technion.ac.il/en/publications/diffusive-search-with-spatially-dependent-resetting/
+1	7	[1605.08812] Stochastic Search with Poisson and Deterministic Resetting	https://ar5iv.labs.arxiv.org/html/1605.08812
+1	8	Stochastic Resetting: A Non-Equilibrium Framework for Prediction, Inference and Design	https://arxiv.org/pdf/2607.16474v1
+1	9	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+1	10	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/acbb43/meta
+1	11	Frontiers | Stochastic Resetting: A (Very) Brief Review	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/full
+1	12	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+1	13	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/pdf/2303.18012
+1	14	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+2	1	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval - IOPscience	https://cloudflare.iopscience.iop.org/article/10.1088/1742-5468/ad7852
+2	2	h Texit(x)i ∼ −	https://www.phys.ens.psl.eu/~wiese/pdf/span-arXiv.pdf
+2	3	Span observables - "When is a foraging rabbit no longer hungry?"	https://arxiv.org/abs/1903.06036
+2	4	Extremal statistics for a resetting Brownian motion before its first-passage time	https://arxiv.org/pdf/2306.15929
+2	5	Analytic and Monte Carlo Approximations to the Distribution of the First Passage Time of the Drifted Diffusion with Stochastic Resetting and Mixed Boundary Conditions	https://arxiv.org/abs/2311.03939
+2	6	Cover time statistics of one-dimensional Brownian motion under stochastic resetting	https://export.arxiv.org/pdf/2605.31207
+2	7	Analytic and Monte Carlo approximations to the distribution of the first-passage time of drifted diffusion with stochastic resetting and mixed boundary conditions | Publications	https://ifisc.uib-csic.es/en/publications/analytic-and-monte-carlo-approximations-to-the-dis/
+2	8	Cover times with stochastic resetting	https://arxiv.org/pdf/2406.12154
+2	9	Comparison of Brownian jump and Brownian bridge resetting in search for Gaussian target on the line and in space - IOPscience	https://google.iopscience.iop.org/article/10.1088/1751-8121/ace865
+2	10	Local time of diffusion with stochastic resetting	https://arxiv.org/abs/1902.00907
+2	11	Extremal statistics for stochastic resetting systems	https://arxiv.org/pdf/2102.07111
+2	12	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://arxiv.org/abs/2004.11311
+2	13	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+2	14	Saddlepoint Approximation to the Distribution of the Absorption Time of the Diffusion under Resetting and Reflection	https://doi.org/10.21203/rs.3.rs-8724541/v1
+3	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+3	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+3	3	How target distributions shape optimal stochastic resetting	https://journals.aps.org/pre/abstract/10.1103/9m8d-yjhw
+3	4	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+3	5	First-passage time in space-dependent stochastic resetting	https://arxiv.org/abs/2509.11809
+3	6	Diffusive search with spatially dependent resetting	https://cris.technion.ac.il/en/publications/diffusive-search-with-spatially-dependent-resetting/
+3	7	Optimal resetting strategies for search processes in heterogeneous environments	https://arxiv.org/abs/2305.14245
+3	8	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+3	9	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/abs/2605.08414
+3	10	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/pdf/2507.14483
+3	11	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+3	12	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+3	13	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+3	14	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+4	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+4	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+4	3	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+4	4	To reset or not to reset in a finite domain: that is the question	https://arxiv.org/html/2505.16626v1
+4	5	Optimal first-passage times of active Brownian particles under stochastic resetting | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/21/29/5998/912628/Optimal-first-passage-times-of-active-Brownian
+4	6	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+4	7	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+4	8	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://webs.uab.cat/vmendez/wp-content/uploads/sites/97/2024/04/128.pdf
+4	9	How target distributions shape optimal stochastic resetting	https://arxiv.org/abs/2505.16626
+4	10	Optimal first-passage times of active Brownian particles under stochastic resetting	https://arxiv.org/html/2504.02466
+4	11	Intermittent random walks under stochastic resetting	https://arxiv.org/abs/2401.16849
+4	12	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+4	13	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+4	14	[1907.12326] Resetting processes with non-instantaneous return	https://ar5iv.labs.arxiv.org/html/1907.12326
+5	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+5	2	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+5	3	Joint first-crossing costs for discrete walks with resetting	https://zenodo.org/records/24808542/files/Joint%20first-crossing%20costs%20for%20discrete%20walks%20with%20resetting.pdf
+5	4	1 First arrivals with permanent completion	https://zenodo.org/records/24670577/files/All-rank%20first-arrival%20statistics%20under%20a%20shared%20Brownian%20reset%20clock.pdf
+5	5	A sharp global deadline-resetting cuto and the failure of	https://zenodo.org/records/24701595/files/A%20sharp%20global%20deadline-resetting%20cutoff%20and%20the%20failure%20of%20Gaussian%20budget%20invariance.pdf
+5	6	A unique optimal resetting rate for a volumetric absorbing interval	https://zenodo.org/records/24914387/files/A%20unique%20optimal%20resetting%20rate%20for%20a%20volumetric%20absorbing%20interval.pdf
+5	7	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+5	8	Clock-dependent population thresholds for collective Brownian	https://zenodo.org/records/24666202/files/Clock-dependent%20population%20thresholds%20for%20collective%20Brownian%20restart.pdf
+5	9	Exact finite-contrast comparisons for radial gradient-dependent resetting	https://zenodo.org/records/24914762/files/Exact%20finite-contrast%20comparisons%20for%20radial%20gradient-dependent%20resetting.pdf
+5	10	Work and time for stochastic returns beyond one-dimensional linear traps	https://zenodo.org/records/24803044/files/Work%20and%20time%20for%20stochastic%20returns%20beyond%20one-dimensional%20linear%20traps.pdf
+5	11	Marked renewal equations for target detection under search and return budgets	https://zenodo.org/records/24803086/files/Marked%20renewal%20equations%20for%20target%20detection%20under%20search%20and%20return%20budgets.pdf
+5	12	The sharp moving-shape correction to a stochastic-return Pareto front	https://zenodo.org/records/24806388/files/The%20sharp%20moving-shape%20correction%20to%20a%20stochastic-return%20Pareto%20front.pdf
+5	13	Physical stability and heavy traffic of queues fed by resetting search | Zenodo	https://zenodo.org/records/24805509
+5	14	A quadratic con nement threshold for reset-gas extremes	https://zenodo.org/records/24670586/files/A%20quadratic%20confinement%20threshold%20for%20reset-gas%20extremes.pdf
+6	1	bartox12/Stochastic-Processes	https://github.com/bartox12/Stochastic-Processes
+6	2	kramers-dev/kramers	https://github.com/kramers-dev/kramers
+6	3	fine-group-us/optimal_heterogeneous_resetting_TargetDistribution	https://github.com/fine-group-us/optimal_heterogeneous_resetting_TargetDistribution
+6	4	arupb1998/Rate-enhancement-of-gated-drift-diffusion-process-by-optimal-resetting	https://github.com/arupb1998/Rate-enhancement-of-gated-drift-diffusion-process-by-optimal-resetting
+6	5	chocolate-q/quant-scholar	https://github.com/chocolate-q/quant-scholar
+6	6	fine-group-us/disordered-resetting	https://github.com/fine-group-us/disordered-resetting
+6	7	first-passage-time · GitHub Topics · GitHub	https://github.com/topics/first-passage-time
+6	8	MarcoBiroli/SimultaneousResetting	https://github.com/MarcoBiroli/SimultaneousResetting
+6	9	lizanalab/lee2026general	https://github.com/lizanalab/lee2026general
+6	10	R1kieL/collective-brownian-sharp-restart	https://github.com/R1kieL/collective-brownian-sharp-restart
+6	11	R1kieL/brownian-renewal-resetting	https://github.com/R1kieL/brownian-renewal-resetting
+6	12	xif-fr/BrownianMotion	https://github.com/xif-fr/BrownianMotion
+6	13	jarmsmagalang/multires	https://github.com/jarmsmagalang/multires
+6	14	jquetzalcoatl/BM-StochasticReset	https://github.com/jquetzalcoatl/BM-StochasticReset
+7	1	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests | alphaXiv	https://www.alphaxiv.org/abs/2106.09113
+7	2	Diffusion with Stochastic Resetting | alphaXiv	https://www.alphaxiv.org/abs/1102.2704
+7	3	Critical number of walkers for diffusive search processes with resetting | alphaXiv	https://www.alphaxiv.org/abs/2303.18012
+7	4	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics | alphaXiv	https://www.alphaxiv.org/abs/1212.4096
+7	5	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results | alphaXiv	https://www.alphaxiv.org/zh-TW/pdf/2004.11311
+7	6	Minimization of the expected first-passage time of a Brownian motion with Poissonian resetting | alphaXiv	https://www.alphaxiv.org/abs/2505.19759
+7	7	Diffusion with two resetting points | alphaXiv	https://www.alphaxiv.org/abs/2311.11897
+7	8	Optimal resetting strategies for search processes in heterogeneous environments | alphaXiv	https://www.alphaxiv.org/abs/2305.14245
+7	9	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2212.07557
+7	10	Optimal first-passage times of active Brownian particles under stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2504.02466
+7	11	The cost of stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2304.09348
+7	12	Learning to reset in target search problems | alphaXiv	https://www.alphaxiv.org/abs/2503.11330
+7	13	J. Quetzalcoatl Toledo-Marin | alphaXiv	https://www.alphaxiv.org/@j-quetzalcoatl-toledo-marin
+7	14	Sluggish random walks with resetting: nonequilibrium aspects | alphaXiv	https://www.alphaxiv.org/abs/2610.21962
+8	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+8	2	Stochastic resetting in the Kramers problem: a Monte Carlo approach This work has been supported by the Spanish State Research Agency (AEI) and the European Regional Development Fund (ERDF, EU) under Project No. PID2019-105554GB-I00.	https://arxiv.org/html/2109.00276
+8	3	Stochastic Resetting and Applications	https://arxiv.org/abs/1910.07993
+8	4	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/html/2404.00215
+8	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+8	6	Diffusion with Stochastic Resetting	https://arxiv.org/abs/1102.2704
+8	7	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+8	8	Stochastic resetting: A (very) brief review	https://arxiv.org/abs/2106.07693
+8	9	Random walk with random resetting to the maximum	https://arxiv.org/html/1509.04516
+8	10	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/html/2303.18012
+8	11	Stochastic Resetting and Applications	https://arxiv.org/html/1910.07993v2
+8	12	[2106.09113] Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://ar5iv.labs.arxiv.org/html/2106.09113
+8	13	[2004.11311] Optimal mean first-passage time for a Brownian searcher subjected to	https://ar5iv.labs.arxiv.org/html/2004.11311
+8	14	Reset Induced Multimodality in Unbounded Potential	https://arxiv.org/html/2504.01200
+9	1	guettel/funm_quad	https://github.com/guettel/funm_quad
+9	2	kramers-dev/kramers	https://github.com/kramers-dev/kramers
+9	3	hbhat4000/Rdtq	https://github.com/hbhat4000/Rdtq
+9	4	JingyuLiuMath/funm_quad_sketch_and_restart	https://github.com/JingyuLiuMath/funm_quad_sketch_and_restart
+9	5	R1kieL/collective-brownian-sharp-restart	https://github.com/R1kieL/collective-brownian-sharp-restart
+9	6	R1kieL/first-passage-resetting-telegraph-gas	https://github.com/R1kieL/first-passage-resetting-telegraph-gas
+9	7	Mathmode/biased-controlled-quadrature	https://github.com/Mathmode/biased-controlled-quadrature
+9	8	docs/solvers/literature.md	https://github.com/jyviko/fieldcraft/blob/develop/docs/solvers/literature.md
+9	9	R1kieL/brownian-renewal-resetting	https://github.com/R1kieL/brownian-renewal-resetting
+9	10	src/diff_renewal/laplace_solver.py	https://github.com/AI-MathPhys/diff-renewal-network/blob/main/src/diff_renewal/laplace_solver.py
+9	11	fine-group-us/optimal_heterogeneous_resetting_TargetDistribution	https://github.com/fine-group-us/optimal_heterogeneous_resetting_TargetDistribution
+9	12	MarcoBiroli/SimultaneousResetting	https://github.com/MarcoBiroli/SimultaneousResetting
+9	13	bartox12/Stochastic-Processes	https://github.com/bartox12/Stochastic-Processes
+9	14	2df951e Offset parameter for product Brownian motion in `quadrature` (#417)	https://github.com/EmuKit/emukit/commit/2df951e42c82400192220eb18af428f3eb764f6c
+10	1	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+10	2	Export citation	https://journals.aps.org/pre/abstract/10.1103/b15f-47qw
+10	3	Optimal distributed resetting with a refractory cost · ScholarBro	https://scholarbro.com/p/569787-optimal-distributed-resetting-with-a-refractory-cost
+10	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897
+10	5	Export citation	https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.044134
+10	6	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+10	7	Optimal resetting strategies for search processes in heterogeneous environments	https://arxiv.org/abs/2305.14245
+10	8	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+10	9	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+10	10	Diffusion with two resetting points	https://arxiv.org/pdf/2311.11897
+10	11	First passage time and information of a one-dimensional Brownian particle with stochastic resetting to random positions	https://arxiv.org/abs/2206.14387
+10	12	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+10	13	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+10	14	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+11	1	Diffusion with Optimal Resetting	https://arxiv.org/abs/1107.4225
+11	2	Diffusion with Stochastic Resetting	https://arxiv.org/pdf/1102.2704
+11	3	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/pdf/2404.00215
+11	4	Stochastic Resetting and Applications	http://arxiv.org/pdf/1910.07993
+11	5	The cost of stochastic resetting	https://arxiv.org/pdf/2304.09348
+11	6	Stochastic search with Poisson and deterministic resetting	https://arxiv.org/abs/1605.08812
+11	7	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+11	8	Diffusive search with spatially dependent resetting	https://arxiv.org/abs/1805.00320
+11	9	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/pdf/1212.4096
+11	10	目标分布如何塑造最优随机重置｜arXiv 2505.16626｜arXivDaily	https://www.arxivdaily.com/papers/2505.16626
+11	11	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+11	12	Comparison of Brownian jump and Brownian bridge resetting in search for Gaussian target on the line and in space	https://arxiv.org/abs/2205.02063
+11	13	On diffusions with stochastic resettings: noisy restarts, optimal rates and interaction modelling - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab21f4
+11	14	目标分布如何塑造最优随机重置策略 — Scifaro	https://scifaro.com/zh/abs/how-target-distributions-shape-optimal-stochastic-resetting-2505.16626
+12	1	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+12	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+12	3	Diffusion with Stochastic Resetting	https://arxiv.org/abs/1102.2704
+12	4	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.032029
+12	5	Resetting dynamics in a confining potential	https://doi.org/10.1088/1751-8121/abc83a
+12	6	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+12	7	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+12	8	Intermittent resetting potentials	https://arxiv.org/html/2007.15696v3
+12	9	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://arxiv.org/abs/2212.07557
+12	10	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+12	11	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+12	12	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/pdf/1212.4096
+12	13	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+12	14	Reset Induced Multimodality in Unbounded Potential	https://arxiv.org/html/2504.01200
+13	1	[1107.4225] Diffusion with Optimal Resetting	https://ar5iv.labs.arxiv.org/html/1107.4225
+13	2	Export citation	https://journals.aps.org/pre/abstract/10.1103/b15f-47qw
+13	3	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+13	4	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+13	5	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+13	6	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+13	7	Stochastic search with Poisson and deterministic resetting	https://sites.santafe.edu/~redner/pubs/pdf/reset.pdf
+13	8	Frontiers | Stochastic Resetting: A (Very) Brief Review	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/full
+13	9	Optimal resetting strategies for search processes in heterogeneous environments	https://arxiv.org/html/2305.14245
+13	10	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+13	11	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+13	12	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+13	13	Optimal first-passage times of active Brownian particles under stochastic resetting | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/21/29/5998/912628/Optimal-first-passage-times-of-active-Brownian
+13	14	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+14	1	On diffusions with stochastic resettings: noisy restarts, optimal rates and interaction modelling - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab21f4
+14	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+14	3	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.032029
+14	4	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+14	5	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+14	6	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/pdf/1212.4096
+14	7	Random Search with Resetting: A Unified Renewal Approach	https://doi.org/10.1103/physrevlett.121.050601
+14	8	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+14	9	Frontiers | Stochastic Resetting: A (Very) Brief Review	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/full
+14	10	First passage time and information of a one-dimensional Brownian particle with stochastic resetting to random positions	https://arxiv.org/pdf/2206.14387
+14	11	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+14	12	Optimal resetting strategies for search processes in heterogeneous environments	https://arxiv.org/abs/2305.14245
+14	13	Stochastic search with Poisson and deterministic resetting	https://sites.santafe.edu/~redner/pubs/pdf/reset.pdf
+14	14	Stochastic Resetting and Applications	https://arxiv.org/html/1910.07993v2
+15	1	The exact variational constant for empirical Wiener transport (full text, edition 6) · Luminary Research Archive	https://research.luminaryoddities.org/LO-2026-0190/v/6/read
+15	2	The exact variational constant for empirical Wiener transport (full text, edition 4) · Luminary Research Archive	https://research.luminaryoddities.org/LO-2026-0190/v/4/read
+15	3	Optimal transport — Luminary Research Archive · Luminary Research Archive	https://research.luminaryoddities.org/list/math/optimal-transport
+15	4	The exact variational constant for empirical Wiener transport	https://research.luminaryoddities.org/the-exact-variational-constant-for-empirical-wiener-transport/v/3/files/Empirical_Wiener_Transport_Variational_Constant_ed3.pdf
+15	5	The exact variational constant for empirical Wiener transport	https://research.luminaryoddities.org/LO-2026-0190/v/2/files/Empirical_Wiener_Transport_Variational_Constant_ed2.pdf
+15	6	The exact variational constant for empirical Wiener transport · Luminary Research Archive	https://research.luminaryoddities.org/LO-2026-0190/v/3/read
+15	7	The exact variational constant for empirical Wiener transport	https://research.luminaryoddities.org/the-exact-variational-constant-for-empirical-wiener-transport/v/1/files/Wiener_Transport.pdf
+15	8	Index of all papers · Luminary Research Archive	https://research.luminaryoddities.org/papers
+15	9	All Research · Luminary Research Archive	https://research.luminaryoddities.org/all-research?edition=1&field=mathematics-optimization-and-control&paper=optimal-reaction-rates-three-by-three-independence-computation
+15	10	The exact variational constant for empirical Wiener transport (full text, edition 5) · Luminary Research Archive	https://research.luminaryoddities.org/LO-2026-0190/v/5/read
+15	11	All Research · Luminary Research Archive	https://research.luminaryoddities.org/all-research?edition=1&field=statistics-data-science&paper=calibrating-small-noise-exteriors-frontiers-cusps-singularities
+15	12	The exact variational constant for empirical Wiener transport	https://research.luminaryoddities.org/LO-2026-0190/v/1/files/Wiener_Transport.pdf
+15	13	All Research · Luminary Research Archive	https://research.luminaryoddities.org/all-research?author=Scott+Schubr&edition=3&paper=variance-gamma-location-logarithmic-poles
+15	14	All Research · Luminary Research Archive	https://research.luminaryoddities.org/all-research?edition=4&paper=the-nonlinear-minimax-exponent-for-darcy-inference-at-an-anisotropic-minimum
+16	1	Resetting Dyson Brownian motion	https://arxiv.org/abs/2503.14733
+16	2	The spectrum of the stochastic Bessel operator at high temperature	https://arxiv.org/abs/2603.27602
+16	3	Moment-optimal Gamma approximation of Bessel Process exit times	https://arxiv.org/abs/2610.19233
+16	4	Edge Density Expansions for the Classical Gaussian and Laguerre Ensembles - Forrester - 2026 - Studies in Applied Mathematics - Wiley Online Library	https://onlinelibrary.wiley.com/doi/10.1111/sapm.70295
+16	5	Soft edge limit of the Laguerre beta-ensemble at the lower edge	https://arxiv.org/html/2607.08536
+16	6	Publications – Andrei Martinez‑Finkelshtein	https://w3.ual.es/~andrei/publications_sp.html
+16	7	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+16	8	Finite‐size corrections at the hard edge for the Laguerre β ensemble	https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/01199f5c-2f4c-5557-8f0d-8b1eaf063ce9/content
+16	9	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+16	10	Two limiting regimes of interacting Bessel processes	https://arxiv.org/abs/1309.2733
+16	11	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+16	12	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+16	13	Optimal Resetting Brownian Bridges via Enhanced Fluctuations	https://arxiv.org/abs/2201.01994
+16	14	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+17	1	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+17	2	Stochastic resetting and large deviations	https://arxiv.org/abs/2412.16374
+17	3	First passage time in space-dependent stochastic resetting	https://arxiv.org/abs/2509.11809
+17	4	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+17	5	N/A	https://www.nature.com/articles/s42005-025-01985-7.pdf
+17	6	Report on scipost_202412_00040v1	https://doi.org/10.21468/scipost.report.10728
+17	7	Diffusion with optimal resetting	https://arxiv.org/abs/1107.4225
+17	8	N/A	https://sites.math.duke.edu/~rtd/CPSS2008/papers/Cox.pdf
+17	9	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://arxiv.org/abs/2212.07557
+17	10	Minimizing the profligacy of searches with reset	https://arxiv.org/abs/2404.00215
+17	11	Diffusion with Stochastic Resetting	https://arxiv.org/abs/1102.2704
+17	12	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+17	13	Controlling noise with self-organized resetting	https://pmc.ncbi.nlm.nih.gov/articles/PMC11813803/
+17	14	What is the exact coexistence criterion for stochastic Lotka–Volterra systems?	https://wispaper.ai/en/research/an-exact-coexistence-criterion-for-stochastic-lotkavolterra-systems-with-volterralyapunov-stable-9327c50599
+18	1	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+18	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+18	3	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.032029
+18	4	How target distributions shape optimal stochastic resetting	https://arxiv.org/abs/2505.16626
+18	5	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/pdf/2106.09113
+18	6	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+18	7	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+18	8	Stochastic resetting prevails over sharp restart for broad target distributions	https://arxiv.org/html/2410.01941v1
+18	9	Diffusion with two resetting points	https://arxiv.org/pdf/2311.11897
+18	10	Frontiers | Stochastic Resetting: A (Very) Brief Review	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/full
+18	11	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+18	12	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+18	13	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+18	14	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+19	1	Diffusion with Optimal Resetting	https://arxiv.org/pdf/1107.4225
+19	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+19	3	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+19	4	Series representation approach to stochastic processes with complete and incomplete renewal resetting	https://www.agnld.uni-potsdam.de/papers/2025_TazMeMag_NJP27.pdf
+19	5	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe/meta
+19	6	Stochastic resetting prevails over sharp restart for broad target distributions	https://arxiv.org/abs/2410.01941
+19	7	On diffusions with stochastic resettings: noisy restarts, optimal rates and interaction modelling	https://doi.org/10.1088/1751-8121/ab21f4
+19	8	Random Search with Resetting: A Unified Renewal Approach	https://doi.org/10.1103/physrevlett.121.050601
+19	9	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+19	10	Random resetting in search problems	https://arxiv.org/html/2310.12057v2
+19	11	On a diffusion which stochastically restarts from moving random spatial positions: a non-renewal framework	https://doi.org/10.1088/1751-8121/ad09ed
+19	12	Stochastic resetting: A (very) brief review	https://arxiv.org/abs/2106.07693
+19	13	Distributional and Extremal Behaviour of Brownian Motion with Exponential Resetting | Methodology and Computing in Applied Probability | Springer Nature Link	https://link.springer.com/article/10.1007/s11009-026-10316-4
+19	14	Continuous-time random walk under time-dependent resetting | Request PDF	https://www.researchgate.net/publication/318393180_Continuous-time_random_walk_under_time-dependent_resetting
+20	1	Gaussian quadrature rules using function derivatives	https://doi.org/10.1093/imanum/drp036
+20	2	P:\TEX\SISC\27-3\62153\62153	https://www.mi.sanu.ac.rs/~gvm/radovi/SISC05.pdf
+20	3	Quadratures with multiple nodes, power orthogonality, and moment-preserving spline approximation	https://doi.org/10.1016/s0377-0427(00)00500-8
+20	4	Generalized Gaussian Quadrature Rules for Systems of Arbitrary Functions | SIAM Journal on Numerical Analysis	https://epubs.siam.org/doi/10.1137/0733048
+20	5	GENERALIZED GAUSS–RADAU AND GAUSS–LOBATTO	https://www.cs.purdue.edu/homes/wxg/gGRGL.pdf
+20	6	Generalized Gaussian quadrature formulas	https://cris.tau.ac.il/en/publications/generalized-gaussian-quadrature-formulas/
+20	7	Quadrature rules with multiple nodes	http://www.mi.sanu.ac.rs/~gvm/radovi/MilovanovicStanic16.pdf
+20	8	On the computation of Gaussian quadrature rules for Chebyshev sets of linearly independent functions	https://arxiv.org/abs/1710.11244
+20	9	Mathematics of Computation	https://www.ams.org/journals/mcom/1978-32-142/S0025-5718-1978-0482257-0/
+20	10	On Gaussian Quadrature Formulas for the Chebyshev Weight	https://doi.org/10.1006/jath.1998.3284
+20	11	A note on Laguerre truncated polynomials and quadrature formula	https://arxiv.org/html/2401.00752
+20	12	The Generalized Markov–Stieltjes Inequality for Birkhoff Quadrature Formulas	https://doi.org/10.1006/jath.1996.0064
+20	13	A Late Report on Interlacing of Zeros of Polynomials	https://www.math.bas.bg/mathmod/Proceedings_CTF/CTF-2010/files_CTF-2010/11-Dimitrov.pdf
+20	14	Construction of generalized Gauss-Turán quadrature rules for systems of arbitrary functions	https://doi.org/10.1016/s0898-1221(00)85001-4
+21	1	Gaussian-type Quadrature Rules for Müntz Systems | SIAM Journal on Scientific Computing	https://epubs.siam.org/doi/abs/10.1137/040621533?journalCode=sjoce3
+21	2	The full Markov-Newman inequality for Müntz polynomials on positive intervals	https://doi.org/10.1090/s0002-9939-03-06980-6
+21	3	Let 0 < < . The classical M¨untz–Sz´asz Theorem states that the M¨untz	https://people.tamu.edu/~terdelyi/papers-online/BEZmuntz.pdf
+21	4	On Weighted Generalized Gauss Quadratures for Müntz Systems	https://arxiv.org/abs/2310.13534
+21	5	A Late Report on Interlacing of Zeros of Polynomials	https://www.math.bas.bg/mathmod/Proceedings_CTF/CTF-2010/files_CTF-2010/11-Dimitrov.pdf
+21	6	MARKOV-TYPE INEQUALITIES FOR PRODUCTS OF MUNTZ POLYNOMIALS ¨	https://people.tamu.edu/~terdelyi/papers-online/products.pdf
+21	7	then the normalized zero counting measure of converges weakly as → ∞ to	https://lubinsky.math.gatech.edu/Research%20papers/LubSaff2005AMSstyleRohrs.pdf
+21	8	Interlacing Properties of Certain Tchebycheff Systems	https://www.math.bas.bg/mathmod/Proceedings_CTF/CTF-2010/files_CTF-2010/22-Milev-1.pdf
+21	9	Zero distribution of Müntz extremal polynomials in 𝐿_{𝑝}[0,1]	https://doi.org/10.1090/s0002-9939-06-08694-1
+21	10	Total positivity and reproducing kernels	https://msp.org/pjm/1974/55-2/pjm-v55-n2-p04-p.pdf
+21	11	Generalized Gaussian Quadrature Rules for Systems of Arbitrary Functions	https://doi.org/10.1137/0733048
+21	12	Monotonicity of zeros of polynomials orthogonal with respect to an even weight function	https://doi.org/10.1080/10652469.2014.904303
+21	13	A Survey on Markov’s Theorem on Zeros of Orthogonal Polynomials	https://doi.org/10.1007/978-3-030-61732-5_2
+21	14	The Early History of Moment Problems and Non-Negative Polynomials with Gaps: Sparse Moment Problems, Sparse Positivstellensätze, and Sparse Nichtnegativstellensätze from a T-System Point of View	https://arxiv.org/abs/2309.03864
+22	1	Extremal polynomials and methods of optimization of numerical algorithms - IOPscience	https://iopscience.iop.org/article/10.1070/SM2004v195n10ABEH000852
+22	2	Lagrange Interpolation and Quadrature Formula in Rational Systems	https://doi.org/10.1006/jath.1997.3214
+22	3	The Szegö-Markov-Bernstein inequalities and barycentric representations of the osculatory interpolating operators for classical iterated weights	https://doi.org/10.7153/jmi-2019-13-70
+22	4	systems†	https://lubinsky.math.gatech.edu/Research%20papers/VanAsscheLubSim-quadrature-jjaMarch212016.pdf
+22	5	Nonlinear Optimization, Quadrature, and Interpolation	https://doi.org/10.1137/s1052623498349796
+22	6	ON GENERALIZED GAUSSIAN QUADRATURES FOR BANDLIMITED EXPONENTIALS	http://amath.colorado.edu/faculty/beylkin/papers/RE-BE-MO-2013net.pdf
+22	7	On Generalized Gaussian Quadratures\ for Exponentials and Their Applications	https://amath.colorado.edu/faculty/beylkin/papers/BEY-MON-2002.pdf
+22	8	A review of the Separation Theorem of Chebyshev-Markov-Stieltjes for polynomial and some rational Krylov subspaces	https://arxiv.org/abs/2205.01535
+22	9	Generalized Gaussian Quadrature Rules for Systems of Arbitrary Functions | SIAM Journal on Numerical Analysis	https://epubs.siam.org/doi/10.1137/0733048
+22	10	Numerical quadratures and orthogonal polynomials	http://www.mi.sanu.ac.rs/~gvm/radovi/milovanovic-final.pdf
+22	11	Chebyshev Polynomials Corresponding to a Semi-Infinite Interval and an Exponential Weight Factor	https://doi.org/10.1090/s0025-5718-1973-0329204-5
+22	12	A generalization of Chebyshev polynomials	https://doi.org/10.1016/0021-9045(79)90066-2
+22	13	Chebyshev-Type Quadrature and Partial Sums of the Exponential Series	https://doi.org/10.1090/s0025-5718-1995-1250771-6
+22	14	Lobatto-type quadrature formula in rational spaces	https://doi.org/10.1016/s0377-0427(98)00068-5
+23	1	Standard and Non-standard Quadratures of Gaussian Type	http://www.mi.sanu.ac.rs/~gvm/radovi/gvm-aca-BB.pdf
+23	2	Internality of generalized averaged Gaussian quadrature rules and truncated variants for measures induced by Chebyshev polynomials	https://www.math.kent.edu/~reichel/publications/iavgc.pdf
+23	3	Truncated generalized averaged Gauss quadrature rules	https://doi.org/10.1016/j.cam.2016.06.016
+23	4	Aleksandar S. Cvetkovi´c and Gradimir V. Milovanovi´c	http://facta.junis.ni.ac.rs/mai/mai19/f19-017-036.pdf
+23	5	On Generalized Gaussian Quadratures\ for Exponentials and Their Applications	https://amath.colorado.edu/faculty/beylkin/papers/BEY-MON-2002.pdf
+23	6	Internality of generalized averaged Gauss quadrature rules and truncated variants for modified Chebyshev measures of the first kind	https://www.math.kent.edu/~reichel/publications/modchebmeas.pdf
+23	7	Gauss–Laguerre interval quadrature rule	https://doi.org/10.1016/j.cam.2004.12.021
+23	8	Accurate computations with totally positive matrices applied to the computation of Gaussian quadrature formulae	https://doi.org/10.13001/ela.2022.7185
+23	9	Special Classes of Orthogonal Polynomials and Corresponding Quadratures of Gaussian Type	https://hdl.handle.net/10525/2660
+23	10	Gaussian Quadrature and the Eigenvalue Problem	https://gubner.ece.wisc.edu/gaussquad.pdf
+23	11	On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions	https://arxiv.org/abs/1710.11244
+23	12	Orthogonal Polynomials, Quadrature, and Approximation: Computational	https://www.cs.purdue.edu/homes/wxg/Madrid.pdf
+23	13	Numerical quadratures and orthogonal polynomials	http://www.mi.sanu.ac.rs/~gvm/radovi/milovanovic-final.pdf
+23	14	Quadrature sums and Lagrange interpolation for general exponential weights	https://doi.org/10.1016/s0377-0427(02)00747-1
+24	1	$q$-Laguerre polynomials and big $q$-Bessel functions and their orthogonality relations	https://arxiv.org/abs/math/9805023
+24	2	Relation between Exponential Moment problem and Classical Moment problem	https://arxiv.org/abs/2412.19822
+24	3	Orthogonal Polynomials	https://ftp.gwdg.de/pub/EMIS/journals/SAT/papers/3/3.pdf
+24	4	Zeros of Orthogonal Polynomials	https://doi.org/10.1017/9780511979156.011
+24	5	Extremal Moment Methods and	https://dialnet.unirioja.es/servlet/oaiart?codigo=3716355
+24	6	Bounding the support of a measure from its marginal moments	https://arxiv.org/pdf/1011.0138
+24	7	Zeros of smallest modulus of functions resembling exp(z)	https://doi.org/10.1155/s0161171282000428
+24	8	Some recent results on the zeros of Bessel functions and orthogonal polynomials	https://doi.org/10.1016/s0377-0427(00)00635-x
+24	9	Orthogonal polynomials	https://doi.org/10.1090/cln/003/03
+24	10	The Truncated Moment Problem	https://ul.qucosa.de/id/qucosa%3A21536
+24	11	An explicit version of the Chebyshev-Markov-Stieltjes inequalities and its applications | Journal of Inequalities and Applications | Springer Nature Link	https://link.springer.com/article/10.1186/s13660-015-0709-1
+24	12	The impact of Stieltjes work on continued fractions and orthogonal polynomials additional material	https://wis.kuleuven.be/analyse/members/walter/valent.pdf
+24	13	Exact reconstruction using Beurling minimal extrapolation	https://doi.org/10.1016/j.jmaa.2012.05.011
+24	14	The multidimensional truncated Moment Problem: Carath\'eodory Numbers from Hilbert Functions and Shape Reconstruction from Derivatives of Moments	https://arxiv.org/abs/1903.00598
+25	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+25	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+25	3	ICTP – SAIFR » School on biological physics across scales: phase transitions	https://www.ictp-saifr.org/sbpas2026/
+25	4	First passage under restart for discrete space and time: application to one dimensional confined lattice random walks	https://arxiv.org/abs/2102.00895
+25	5	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+25	6	Intermittent continuous-time random walks under renewal reset mechanism	https://arxiv.org/abs/2609.09738
+25	7	Stochastic resetting by a random amplitude	https://arxiv.org/abs/2104.14866
+25	8	Effects of refractory period on stochastic resetting	https://arxiv.org/abs/1809.01551
+25	9	Diffusion with optimal resetting	https://arxiv.org/abs/1107.4225
+25	10	Self-Stabilizing Distributed Cooperative Reset	https://arxiv.org/html/1901.03587
+25	11	Lévy Diffusion Under Power-Law Stochastic Resetting	https://www.mdpi.com/1099-4300/28/1/104
+25	12	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+25	13	Lévy Diffusion Under Power-Law Stochastic Resetting	https://pmc.ncbi.nlm.nih.gov/articles/PMC12839795/
+25	14	Chaotic resetting: a resetting strategy for deterministic chaotic systems | Nonlinear Dynamics | Springer Nature Link	https://link.springer.com/article/10.1007/s11071-026-12222-3
+25	15	Partial stochastic resetting with refractory periods	https://arxiv.org/abs/2406.10039
+26	1	Effects of refractory period on stochastic resetting	https://arxiv.org/abs/1809.01551
+26	2	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+26	3	Stochastic resetting prevails over sharp restart for broad target distributions	https://arxiv.org/html/2410.01941
+26	4	Partial stochastic resetting with refractory periods	https://arxiv.org/html/2406.10039
+26	5	Random resetting in search problems	https://arxiv.org/abs/2310.12057
+26	6	Export citation	https://journals.aps.org/pre/abstract/10.1103/vmhz-6h5s
+26	7	Partial stochastic resetting with refractory periods	https://arxiv.org/abs/2406.10039
+26	8	Stochastic Resetting Prevails Over Sharp Restart for Broad Target Distributions	https://arxiv.org/abs/2410.01941
+26	9	The inspection paradox in stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ac3cdf/meta
+26	10	First passage under restart for discrete space and time: application to one dimensional confined lattice random walks	https://arxiv.org/abs/2102.00895
+26	11	Extreme value statistics and optimization problems in stochastic processes	https://arxiv.org/abs/2310.14779
+26	12	Discrete space-time resetting model: application to first-passage and transmission statistics	https://arxiv.org/abs/2209.08330
+26	13	Rank-dependent optimal resetting in multiparticle search	https://arxiv.org/html/2609.23542
+26	14	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+26	15	Report on scipost_202412_00040v1	https://doi.org/10.21468/scipost.report.10728
+27	1	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+27	2	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://doi.org/10.1088/1742-5468/ad7852
+27	3	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+27	4	Cover time statistics of one-dimensional Brownian motion under stochastic resetting	https://arxiv.org/html/2605.31207
+27	5	Optimizing search processes with stochastic resetting on the pseudofractal scale-free web	https://doi.org/10.1103/physreve.108.064109
+27	6	Cover time statistics of one-dimensional Brownian motion under stochastic resetting	https://arxiv.org/abs/2605.31207
+27	7	Adaptive resetting for informed search strategies and the design of non-equilibrium steady-states	https://pmc.ncbi.nlm.nih.gov/articles/PMC12328588/
+27	8	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+27	9	Spectral Duality and Reset-Neutral Distributions in Random Walks with Multi-Site Geometric Resetting	https://arxiv.org/abs/2605.00657
+27	10	Resolvent intertwining and spectral duality in Markov chains with geometric resetting	https://arxiv.org/abs/2608.15140
+27	11	Random resetting in search problems	https://arxiv.org/abs/2310.12057
+27	12	How target distributions shape optimal stochastic resetting	https://arxiv.org/abs/2505.16626
+27	13	Resetting random walks in one-dimensional lattices with sinks	https://doi.org/10.1088/1751-8121/ac5a21
+27	14	Chaotic resetting: a resetting strategy for deterministic chaotic systems | Nonlinear Dynamics | Springer Nature Link	https://link.springer.com/article/10.1007/s11071-026-12222-3
+27	15	Resolvent intertwining and spectral duality in Markov chains with geometric resetting	https://arxiv.org/html/2608.15140
+28	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+28	2	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+28	3	Stochastic search with Poisson and deterministic resetting	https://arxiv.org/abs/1605.08812
+28	4	How target distributions shape optimal stochastic resetting	https://arxiv.org/abs/2505.16626
+28	5	Stochastic Resetting and Applications	http://arxiv.org/pdf/1910.07993
+28	6	To reset or not to reset in a finite domain: that is the question	https://arxiv.org/html/2505.16626v1
+28	7	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/abs/2404.00215
+28	8	The cost of stochastic resetting	https://arxiv.org/html/2304.09348v2
+28	9	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+28	10	Optimization and growth in first-passage resetting	https://arxiv.org/abs/2009.03419
+28	11	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+28	12	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://doi.org/10.1088/1742-5468/ad7852
+28	13	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+28	14	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/acbb43/meta
+28	15	Diffusive search with spatially dependent resetting	https://arxiv.org/abs/1805.00320
+29	1	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+29	2	Diffusion with Optimal Resetting	https://arxiv.org/pdf/1107.4225
+29	3	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/abs/1212.4096
+29	4	Optimal number of agents in a collective search and when to launch them	https://journals.aps.org/pre/abstract/10.1103/PhysRevE.111.064112
+29	5	First Passage under Restart	https://arxiv.org/abs/1607.06048
+29	6	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+29	7	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+29	8	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+29	9	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+29	10	Resetting by rescaling: Exact results for a diffusing particle in one dimension	https://arxiv.org/abs/2406.08387
+29	11	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+29	12	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+29	13	Random resetting in search problems	https://arxiv.org/abs/2310.12057
+29	14	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results	https://arxiv.org/html/2004.11311v1
+29	15	fphy-2022-789097 1..16	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/pdf
+30	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+30	2	Effects of refractory period on stochastic resetting	https://arxiv.org/abs/1809.01551
+30	3	Chaotic resetting: a resetting strategy for deterministic chaotic systems | Nonlinear Dynamics | Springer Nature Link	https://link.springer.com/article/10.1007/s11071-026-12222-3
+30	4	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+30	5	The cost of stochastic resetting	https://arxiv.org/html/2304.09348v2
+30	6	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/abs/2404.00215
+30	7	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+30	8	Effects of refractory period on stochastic resetting	https://www.pure.ed.ac.uk/ws/files/77431687/1809.01551.pdf
+30	9	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+30	10	Partial stochastic resetting with refractory periods	https://arxiv.org/abs/2406.10039
+30	11	Partial stochastic resetting with refractory periods	https://arxiv.org/html/2406.10039
+30	12	Optimal distributed resetting with a refractory cost · ScholarBro	https://scholarbro.com/p/569787-optimal-distributed-resetting-with-a-refractory-cost
+30	13	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/pdf/2310.19913
+30	14	Thermodynamic cost of finite-time stochastic resetting	https://arxiv.org/abs/2310.11267
+30	15	Persistence, resetting, and first-passage times of an active Ornstein--Uhlenbeck particle	https://arxiv.org/abs/2609.21124
+31	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+31	2	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+31	3	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://arxiv.org/abs/2212.07557
+31	4	Effects of refractory period on stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/aaf080/meta
+31	5	Landau theory of restart transitions	https://arxiv.org/html/1904.07590
+31	6	Partial stochastic resetting with refractory periods - IOPscience	https://google.iopscience.iop.org/article/10.1088/1751-8121/ad8a2e
+31	7	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+31	8	First passage in the presence of stochastic resetting and a potential barrier	https://arxiv.org/abs/2202.03766
+31	9	Partial stochastic resetting with refractory periods	https://arxiv.org/html/2406.10039
+31	10	Dynamical transition in the temporal relaxation of stochastic processes under resetting	https://arxiv.org/html/1502.07124
+31	11	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://arxiv.org/html/2212.07557
+31	12	Accumulation time of stochastic processes with resetting	https://arxiv.org/abs/2104.09365
+31	13	N/A	https://export.arxiv.org/pdf/2212.07557v2.pdf
+31	14	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+31	15	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+32	1	Restarts delay escape over a potential barrier	https://arxiv.org/abs/2405.00475
+32	2	Exact finite-contrast comparisons for radial gradient-dependent resetting	https://zenodo.org/records/24914762/files/Exact%20finite-contrast%20comparisons%20for%20radial%20gradient-dependent%20resetting.pdf
+32	3	Marked first passage and resetting in confined and convected wedges	https://zenodo.org/records/24807915/files/Marked%20first%20passage%20and%20resetting%20in%20confined%20and%20convected%20wedges.pdf
+32	4	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+32	5	Diffusion under time-dependent resetting	https://arxiv.org/abs/1512.08211
+32	6	Dynamic redundancy and mortality in stochastic search	https://arxiv.org/abs/2601.07096
+32	7	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/acbb43/meta
+32	8	Supplementary Information (SI) for Soft Matter. This journal is © The Royal Society of Chemistry	https://pubs.rsc.org/sm/article-supplement/1385090/pdf/sm_soft_matter_resubmit_suppl/
+32	9	Supplementary Information (SI) for Soft Matter. This journal is © The Royal Society of Chemistry	https://pubs.rsc.org/sm/article-supplement/1387366/pdf/sm_soft_matter_resubmit_suppl/
+32	10	fphy-2022-789097 1..16	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/pdf
+32	11	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/pdf/1212.4096
+32	12	Optimal first-passage times of active Brownian particles under stochastic resetting | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/21/29/5998/912628/Optimal-first-passage-times-of-active-Brownian
+32	13	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+32	14	Resetting dynamics in a confining potential	https://doi.org/10.1088/1751-8121/abc83a
+32	15	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+33	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+33	2	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+33	3	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+33	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+33	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+33	6	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+33	7	How target distributions shape optimal stochastic resetting	https://journals.aps.org/pre/abstract/10.1103/9m8d-yjhw
+33	8	Diffusion with Optimal Resetting	https://arxiv.org/abs/1107.4225
+33	9	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/pdf/2507.14483
+33	10	Physical Review E - Highlights	https://journals.aps.org/pre/highlights
+33	11	On diffusions with stochastic resettings: noisy restarts, optimal rates and interaction modelling	https://doi.org/10.1088/1751-8121/ab21f4
+33	12	Optimal resetting strategies for search processes in heterogeneous environments	https://arxiv.org/abs/2305.14245
+33	13	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+33	14	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+33	15	Diffusion with two resetting points	https://arxiv.org/pdf/2311.11897
+34	1	Landau-like expansion for phase transitions in stochastic resetting	https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.1.032001
+34	2	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+34	3	Export citation	https://journals.aps.org/pre/abstract/10.1103/b15f-47qw
+34	4	Minimizing the profligacy of searches with reset	https://arxiv.org/abs/2404.00215
+34	5	Proxitaxis: an adaptive search strategy based on proximity and stochastic resetting	https://arxiv.org/abs/2507.05800
+34	6	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/acbb43/meta
+34	7	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+34	8	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+34	9	Effects of refractory period on stochastic resetting	https://arxiv.org/abs/1809.01551
+34	10	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+34	11	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+34	12	Stochastic Resetting and Applications	http://arxiv.org/pdf/1910.07993
+34	13	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+34	14	Landau theory of restart transitions	https://arxiv.org/html/1904.07590
+34	15	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+35	1	fine-group-us/refractory-period	https://github.com/fine-group-us/refractory-period
+35	2	ayalaphysds/Paper-propiedades-base-sobre-completa-PVB	https://github.com/ayalaphysds/Paper-propiedades-base-sobre-completa-PVB
+35	3	examples/introduction_to_pyoscode.ipynb	https://github.com/fruzsinaagocs/oscode/blob/master/examples/introduction_to_pyoscode.ipynb
+35	4	secanth/airy	https://github.com/secanth/airy
+35	5	src/dispersive/mod.rs	https://github.com/mate-h/bevy_fft/blob/HEAD/src/dispersive/mod.rs
+35	6	GUI_CHANGELOG.md	https://github.com/travaj24/LumenAiry/blob/main/GUI_CHANGELOG.md
+35	7	Releases · ehsun-sh/maiman-studio · GitHub	https://github.com/ehsun-sh/maiman-studio/releases
+35	8	photonics_helper/pulse.py	https://github.com/hitaishi2222/photonics_helper/blob/main/photonics_helper/pulse.py
+35	9	DanielKotik/Optical-beams-MEEP	https://github.com/DanielKotik/Optical-beams-MEEP
+35	10	scipy/special/_orthogonal.py	https://github.com/scipy/scipy/blob/main/scipy/special/_orthogonal.py
+35	11	V6/scripts/verify_math_and_tables.py	https://github.com/ayalaphysds/paper-propiedades-base-sobre-completa-pvb/blob/main/V6/scripts/verify_math_and_tables.py
+35	12	travaj24/LumenAiry	https://github.com/travaj24/LumenAiry
+35	13	LightPipes/sources.py	https://github.com/opticspy/lightpipes/blob/d8dad653/LightPipes/sources.py
+35	14	beam_profiles.ipynb	https://github.com/DanielKotik/Optical-beams-MEEP/blob/master/beam_profiles.ipynb
+35	15	jontb/FiniteFree	https://github.com/jontb/FiniteFree
+36	1	OfirBlumer/adaptiveResetting	https://github.com/OfirBlumer/adaptiveResetting
+36	2	fine-group-us/optimal_heterogeneous_resetting_TargetDistribution	https://github.com/fine-group-us/optimal_heterogeneous_resetting_TargetDistribution
+36	3	rotskoff-group/dissipative-design	https://github.com/rotskoff-group/dissipative-design
+36	4	nbbllxx0/Budgeted-inverse-design-of-periodic-unit-cells	https://github.com/nbbllxx0/Budgeted-inverse-design-of-periodic-unit-cells
+36	5	[Inverse Design]: Enable multi-GPU gradients for sharded FDTD simulations	https://github.com/beamzorg/beamz/issues/376
+36	6	JunjianChi/spinforge	https://github.com/JunjianChi/spinforge
+36	7	EmbodiedVision/diffoptloss-invmatdesign	https://github.com/EmbodiedVision/diffoptloss-invmatdesign
+36	8	erik2810/jax-spring-sim	https://github.com/erik2810/jax-spring-sim
+36	9	ScopeX-ASU/SP2RINT	https://github.com/scopex-asu/sp2rint
+36	10	Search code, repositories, users, issues, pull requests...	https://github.com/complexphoton/apf_inverse_design
+36	11	docs/orgmode/methods/catalog.org	https://github.com/HaoZeke/anneal/blob/main/docs/orgmode/methods/catalog.org
+36	12	ybw110/bounded-llm-photonic-inverse-design	https://github.com/ybw110/bounded-llm-photonic-inverse-design
+36	13	tlcdv/bioelectrics	https://github.com/tlcdv/bioelectrics
+36	14	Longyouyuan/Scalable-Kernel-Inverse-Optimization	https://github.com/longyouyuan/scalable-kernel-inverse-optimization
+36	15	BensonRen/AEM_DIM_Bench	https://github.com/BensonRen/AEM_DIM_Bench
+37	1	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2212.07557
+37	2	Minimization of the expected first-passage time of a Brownian motion with Poissonian resetting | alphaXiv	https://www.alphaxiv.org/abs/2505.19759
+37	3	Diffusion with two resetting points | alphaXiv	https://www.alphaxiv.org/abs/2311.11897
+37	4	Reset Induced Multimodality in Unbounded Potential | alphaXiv	https://www.alphaxiv.org/abs/2504.01200
+37	5	Dynamically emergent correlations in Brownian particles subject to simultaneous non-Poissonian resetting protocols | alphaXiv	https://www.alphaxiv.org/abs/2509.06658
+37	6	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests | alphaXiv	https://www.alphaxiv.org/abs/2106.09113
+37	7	Sluggish random walks with resetting: nonequilibrium aspects | alphaXiv	https://www.alphaxiv.org/abs/2610.21962
+37	8	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics | alphaXiv	https://www.alphaxiv.org/abs/1212.4096
+37	9	Satya Majumdar | alphaXiv	https://www.alphaxiv.org/@satya-majumdar
+37	10	Transition path theory for diffusive search with stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2310.00622
+37	11	Submissions from December 2026 | alphaXiv	https://www.alphaxiv.org/submissions/2026-12
+37	12	Optimization of escape kinetics by reflecting and resetting | alphaXiv	https://www.alphaxiv.org/abs/2305.14832
+37	13	Critical number of walkers for diffusive search processes with resetting | alphaXiv	https://www.alphaxiv.org/abs/2303.18012
+37	14	The cost of stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2304.09348
+37	15	Asymptotic behaviour for escaping an interval by Lévy flights under stochastic resetting | alphaXiv	https://www.alphaxiv.org/abs/2610.20410
+38	1	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+38	2	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+38	3	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+38	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897
+38	5	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+38	6	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+38	7	Diffusion with Optimal Resetting	https://arxiv.org/abs/1107.4225
+38	8	Stochastic resetting in interacting particle systems: A review	https://arxiv.org/pdf/2305.16955
+38	9	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/abs/2605.08414
+38	10	Sluggish random walks with resetting: nonequilibrium aspects	https://arxiv.org/html/2610.21962
+38	11	Stochastic Resetting and Applications	https://arxiv.org/abs/1910.07993
+38	12	Stochastic Resetting and Applications	https://arxiv.org/html/1910.07993v2
+38	13	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+38	14	Sluggish random walks with resetting: nonequilibrium aspects	https://arxiv.org/abs/2610.21962
+38	15	Global density equations for interacting particle systems with stochastic resetting: from overdamped Brownian motion to phase synchronization	https://arxiv.org/html/2401.03501
+39	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+39	2	Frontiers | Stochastic Resetting: A (Very) Brief Review	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/full
+39	3	Adaptive resetting for informed search strategies and the design of non-equilibrium steady-states | Nature Communications	https://www.nature.com/articles/s41467-025-62398-2
+39	4	Random resetting in search problems	https://arxiv.org/abs/2310.12057
+39	5	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+39	6	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+39	7	Have you tried turning it off and on again? Stochastic resetting for enhanced sampling	https://arxiv.org/abs/2504.05982
+39	8	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+39	9	Diffusion with Optimal Resetting	https://arxiv.org/abs/1107.4225
+39	10	Channel-facilitated transport under resetting dynamics	https://arxiv.org/abs/2407.14157
+39	11	Mitigating long transient time in deterministic systems by resetting	https://arxiv.org/abs/2007.08642
+39	12	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+39	13	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://doi.org/10.1088/1742-5468/ad7852
+39	14	Mitigating long transient time in deterministic systems by resetting	http://arxiv.org/pdf/2007.08642
+39	15	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+40	1	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+40	2	Partial stochastic resetting with refractory periods	https://arxiv.org/abs/2406.10039
+40	3	Export citation	https://journals.aps.org/pre/abstract/10.1103/b15f-47qw
+40	4	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://google.iopscience.iop.org/article/10.1088/1751-8121/acbb43
+40	5	Landau-like expansion for phase transitions in stochastic resetting	https://arxiv.org/abs/1904.07590
+40	6	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+40	7	Resetting transition is governed by an interplay between thermal and potential energy	https://arxiv.org/abs/2102.13137
+40	8	Landau theory of restart transitions	https://arxiv.org/html/1904.07590
+40	9	Persistence, resetting, and first-passage times of an active Ornstein--Uhlenbeck particle	https://arxiv.org/abs/2609.21124
+40	10	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+40	11	Directional Search-and-Capture Model of Cytoneme-Based Morphogenesis	https://arxiv.org/abs/2009.06095
+40	12	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+40	13	N/A	https://export.arxiv.org/pdf/2212.07557v2.pdf
+40	14	Transition path theory for diffusive search with stochastic resetting	https://arxiv.org/abs/2310.00622
+40	15	Drift-diffusion on a Cayley tree with stochastic resetting: the localization–delocalization transition	https://arxiv.org/abs/2103.06843
+41	1	Stochastic Resetting and Applications	http://arxiv.org/pdf/1910.07993
+41	2	Diffusion with stochastic resetting on a lattice	https://journals.aps.org/pre/pdf/10.1103/1xkk-7q63
+41	3	Optimal Evasion from a Resetting Searcher	https://arxiv.org/abs/2609.28126
+41	4	Optimization of Trap Locations for Narrow Capture Problems	https://personal.math.ubc.ca/~ward/papers/mfpt_revise.pdf
+41	5	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+41	6	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+41	7	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+41	8	Stochastic resetting in interacting particle systems: A review	https://arxiv.org/html/2305.16955
+41	9	Effects of refractory period on stochastic resetting	https://arxiv.org/html/1809.01551
+41	10	Predator-prey dynamics: Chasing by stochastic resetting	https://arxiv.org/abs/1912.02141
+41	11	Asymptotic analysis of extended two-dimensional narrow capture problems	https://arxiv.org/abs/2010.11885
+41	12	Diffusion with optimal resetting	https://arxiv.org/abs/1107.4225
+41	13	Random Resetting in Search Problems	https://arxiv.org/abs/2310.12057
+41	14	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+41	15	High-order integral methods for the Neumann Green’s function: applications to capture and signaling problems in two dimensions.	https://arxiv.org/html/2511.08458
+42	1	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+42	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+42	3	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+42	4	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+42	5	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+42	6	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+42	7	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://arxiv.org/abs/2605.08414
+42	8	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+42	9	Optimal distributed resetting with a refractory cost · ScholarBro	https://scholarbro.com/p/569787-optimal-distributed-resetting-with-a-refractory-cost
+42	10	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/pdf/2404.00215
+42	11	The cost of stochastic resetting	https://arxiv.org/abs/2304.09348
+42	12	Searching for clusters of targets under stochastic resetting | The European Physical Journal B | Springer Nature Link	https://link.springer.com/article/10.1140/epjb/s10051-021-00238-0
+42	13	Recent Articles	https://journals.aps.org/pre/recent?page=6&toc_section=statistical-physics
+42	14	Random resetting in search problems	https://arxiv.org/abs/2310.12057
+42	15	Stochastic Search with Poisson and Deterministic Resetting	https://www.cdebacco.com/files/search_reset.pdf
+43	1	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+43	2	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+43	3	Diffusion with optimal resetting	https://arxiv.org/abs/1107.4225
+43	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+43	5	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+43	6	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/abs/2605.08414
+43	7	Random walks on complex networks with multiple resetting nodes: A renewal approach	https://arxiv.org/abs/2105.08323
+43	8	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+43	9	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+43	10	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+43	11	Abstract	https://arxiv.org/html/2204.10885
+43	12	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+43	13	[2106.09113] Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://ar5iv.labs.arxiv.org/html/2106.09113
+43	14	Search processes with stochastic resetting and multiple targets	https://doi.org/10.1103/physreve.102.022115
+43	15	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+44	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+44	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+44	3	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+44	4	[2410.01941] Stochastic resetting prevails over sharp restart for broad target distributions	https://ar5iv.labs.arxiv.org/html/2410.01941v2
+44	5	Effects of refractory period on stochastic resetting	https://arxiv.org/abs/1809.01551
+44	6	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://arxiv.org/abs/2212.07557
+44	7	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+44	8	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+44	9	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+44	10	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.032029
+44	11	Controlling noise with self-organized resetting | Communications Physics	https://www.nature.com/articles/s42005-025-01985-7
+44	12	布朗粒子在同时非泊松重置协议下的动态涌现相关性｜arXiv 2509.06658｜arXivDaily	https://www.arxivdaily.com/papers/2509.06658
+44	13	[1102.2704] Diffusion with Stochastic Resetting	https://ar5iv.labs.arxiv.org/html/1102.2704
+44	14	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+44	15	First-passage Brownian functionals with stochastic resetting	https://arxiv.org/abs/2202.02715
+45	1	Diffusion with Stochastic Resetting	https://arxiv.org/abs/1102.2704
+45	2	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.032029
+45	3	Optimal diffusive search: nonequilibrium resetting versus equilibrium dynamics	https://arxiv.org/pdf/1212.4096
+45	4	Ergodic properties of Brownian motion under stochastic resetting	https://arxiv.org/abs/2306.13621
+45	5	Stochastic resetting and applications - IOPscience	https://cloudflare.iopscience.iop.org/article/10.1088/1751-8121/ab7cfe/meta
+45	6	Partial stochastic resetting with refractory periods	https://user.thphy.uni-duesseldorf.de/hlowen/doc/op/op0512.pdf
+45	7	On diffusions with stochastic resettings: noisy restarts, optimal rates and interaction modelling	https://doi.org/10.1088/1751-8121/ab21f4
+45	8	Intermittent random walks under stochastic resetting	https://arxiv.org/html/2401.16849
+45	9	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/html/2303.18012
+45	10	fphy-2022-789097 1..16	https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.789097/pdf
+45	11	Continuous time random walks under Markovian resetting	https://arxiv.org/abs/2011.02765
+45	12	Diffusion under time-dependent resetting	https://arxiv.org/abs/1512.08211
+45	13	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+45	14	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+45	15	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+46	1	Stochastic resetting with refractory periods: pathway formulation and exact results	https://arxiv.org/abs/2310.19913
+46	2	Search processes with stochastic resetting and multiple targets	https://journals.aps.org/pre/abstract/10.1103/PhysRevE.102.022115
+46	3	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+46	4	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+46	5	Random Search with Resetting: A Unified Renewal Approach | Phys. Rev. Lett.	https://link.aps.org/doi/10.1103/PhysRevLett.121.050601
+46	6	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+46	7	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting - IOPscience	https://google.iopscience.iop.org/article/10.1088/1751-8121/acbb43
+46	8	[1107.4225] Diffusion with Optimal Resetting	https://ar5iv.labs.arxiv.org/html/1107.4225
+46	9	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/abs/2401.01125
+46	10	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+46	11	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/pdf/2106.09113
+46	12	Stochastic Search with Poisson and Deterministic Resetting	https://arxiv.org/abs/1605.08812
+46	13	N/A	https://export.arxiv.org/pdf/2212.07557v2.pdf
+46	14	Stochastic Search with Poisson and Deterministic Resetting	https://www.cdebacco.com/files/search_reset.pdf
+46	15	Search processes with stochastic resetting and partially absorbing targets	https://arxiv.org/abs/2104.09372
+47	1	Optimal number of agents in a collective search and when to launch them	https://arxiv.org/html/2401.05851v3
+47	2	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/abs/2303.18012
+47	3	Searching for clusters of targets under stochastic resetting	https://arxiv.org/abs/2111.02335
+47	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+47	5	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+47	6	Clock-dependent population thresholds for collective Brownian	https://zenodo.org/records/24666202/files/Clock-dependent%20population%20thresholds%20for%20collective%20Brownian%20restart.pdf
+47	7	Stochastic Search with Poisson and Deterministic Resetting	https://arxiv.org/abs/1605.08812
+47	8	Rank-dependent optimal resetting in multiparticle search	https://arxiv.org/abs/2609.23542
+47	9	Stochastic Search with Poisson and Deterministic Resetting	https://www.cdebacco.com/files/search_reset.pdf
+47	10	Searching for clusters of targets under stochastic resetting	https://arxiv.org/pdf/2111.02335
+48	1	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+48	2	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+48	3	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://doi.org/10.1088/1742-5468/ad7852
+48	4	Cover times with stochastic resetting	https://arxiv.org/pdf/2406.12154
+48	5	The spans in Brownian motion	https://arxiv.org/pdf/1506.02021
+48	6	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://arxiv.org/abs/2505.19759
+48	7	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+48	8	Sharp compact-target search ratios and the exact benefit of bulk resetting | Synapse	https://synapsesocial.com/papers/6b14fbaafcc78ec4d3cb980a
+48	9	The spans in Brownian motion	https://arxiv.org/abs/1506.02021
+48	10	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+49	1	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+49	2	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+49	3	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+49	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+49	5	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+49	6	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/abs/2605.08414
+49	7	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+49	8	Minimization of the expected first-passage time of a Brownian motion with Poissonian resetting.	https://arxiv.org/html/2505.19759v1
+49	9	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://doi.org/10.1088/1742-5468/ad7852
+49	10	Cover time statistics of one-dimensional Brownian motion under stochastic resetting	https://arxiv.org/abs/2605.31207
+50	1	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/abs/2303.18012
+50	2	Rank-dependent optimal resetting in multiparticle search | Soft Matter | The Royal Society of Chemistry	https://pubs.rsc.org/sm/article/doi/10.1039/d6sm00919k/1387366/Rank-dependent-optimal-resetting-in-multiparticle
+50	3	Stochastic Search with Poisson and Deterministic Resetting	https://arxiv.org/abs/1605.08812
+50	4	The distribution of the maximum of independent resetting Brownian motions	https://uol.de/f/5/inst/physik/ag/compphys/download/Alexander/publications/max_resetting10.pdf
+50	5	Optimal Searcher Distribution for Parallel Random Target Searches	https://arxiv.org/abs/2205.15790
+50	6	Optimal number of agents in a collective search and when to launch them	https://arxiv.org/html/2401.05851v3
+50	7	Rank-dependent optimal resetting in multiparticle search.	https://doi.org/10.1039/d6sm00919k
+50	8	Diffusion with Stochastic Resetting	https://arxiv.org/abs/1102.2704
+50	9	The distribution of the maximum of independent resetting Brownian motions	https://arxiv.org/abs/2309.17432
+50	10	Globally optimal volume-trap arrangements for the narrow-capture problem inside a unit sphere	https://researchers.usask.ca/alexey-shevyakov/papersetc/2019_gilb_chev_physreve.99.012109.pdf
+51	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+51	2	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+51	3	Stochastic restarting with multiple restart conditions	https://arxiv.org/html/2509.11809v1
+51	4	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+51	5	Optimal Resetting Brownian Bridges via Enhanced Fluctuations	https://arxiv.org/abs/2201.01994
+51	6	The double barrier problem for Brownian motion with Poissonian resetting	https://doi.org/10.1088/1751-8121/ac864a
+51	7	To restart, or not to restart, that is the question	https://arxiv.org/html/2405.00475v1
+51	8	Stochastic resetting and applications	https://arxiv.org/abs/1910.07993
+51	9	Approximating the first passage time density from data using generalized Laguerre polynomials - MaRDI portal	https://portal.mardi4nfdi.de/wiki/Item:Q2684064
+51	10	First Passage Under Restart	https://arxiv.org/html/1607.06048v3
+52	1	R1kieL/brownian-renewal-resetting	https://github.com/R1kieL/brownian-renewal-resetting
+52	2	fine-group-us/optimal_heterogeneous_resetting_TargetDistribution	https://github.com/fine-group-us/optimal_heterogeneous_resetting_TargetDistribution
+52	3	MarcoBiroli/SimultaneousResetting	https://github.com/MarcoBiroli/SimultaneousResetting
+52	4	R1kieL/collective-brownian-sharp-restart	https://github.com/R1kieL/collective-brownian-sharp-restart
+52	5	bartox12/Stochastic-Processes	https://github.com/bartox12/Stochastic-Processes
+52	6	MarcoBiroli/ResetDyson	https://github.com/MarcoBiroli/ResetDyson
+52	7	levy_reset_extremes.tex	https://github.com/ipitchford/spectrally-negative-resetting-extremes/blob/main/levy_reset_extremes.tex
+52	8	R1kieL/first-passage-resetting-telegraph-gas	https://github.com/R1kieL/first-passage-resetting-telegraph-gas
+52	9	ipitchford/spectrally-negative-resetting-extremes	https://github.com/ipitchford/spectrally-negative-resetting-extremes
+52	10	jarmsmagalang/multires	https://github.com/jarmsmagalang/multires
+53	1	paper/affinity_karpelevich.tex	https://github.com/ipitchford/affinity-karpelevich-threshold/blob/main/paper/affinity_karpelevich.tex
+53	2	ethansmith2000/TurboSOAP	https://github.com/ethansmith2000/TurboSOAP
+53	3	R1kieL/brownian-renewal-resetting	https://github.com/R1kieL/brownian-renewal-resetting
+53	4	fine-group-us/optimal_heterogeneous_resetting_TargetDistribution	https://github.com/fine-group-us/optimal_heterogeneous_resetting_TargetDistribution
+53	5	MarcoBiroli/ResetDyson	https://github.com/MarcoBiroli/ResetDyson
+53	6	MarcoBiroli/SimultaneousResetting	https://github.com/MarcoBiroli/SimultaneousResetting
+53	7	fine-group-us/disordered-resetting	https://github.com/fine-group-us/disordered-resetting
+53	8	R1kieL/collective-brownian-sharp-restart	https://github.com/R1kieL/collective-brownian-sharp-restart
+53	9	bartox12/Stochastic-Processes	https://github.com/bartox12/Stochastic-Processes
+53	10	levy_reset_extremes.tex	https://github.com/ipitchford/spectrally-negative-resetting-extremes/blob/main/levy_reset_extremes.tex
+54	1	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+54	2	A unique optimal resetting rate for a volumetric absorbing interval	https://zenodo.org/records/24914387/files/A%20unique%20optimal%20resetting%20rate%20for%20a%20volumetric%20absorbing%20interval.pdf
+54	3	1 First arrivals with permanent completion	https://zenodo.org/records/24670577/files/All-rank%20first-arrival%20statistics%20under%20a%20shared%20Brownian%20reset%20clock.pdf
+54	4	Global convexity and a unique reset transition for center-start	https://zenodo.org/records/24701630/files/Global%20convexity%20and%20a%20unique%20reset%20transition%20for%20center-start%20Ornstein%E2%80%93Uhlenbeck%20search.pdf
+54	5	Marked first passage and resetting in confined and convected wedges	https://zenodo.org/records/24807915/files/Marked%20first%20passage%20and%20resetting%20in%20confined%20and%20convected%20wedges.pdf
+54	6	Exact finite-contrast comparisons for radial gradient-dependent resetting	https://zenodo.org/records/24914762/files/Exact%20finite-contrast%20comparisons%20for%20radial%20gradient-dependent%20resetting.pdf
+54	7	The exact cover-time optimum of a resetting telegraph process	https://zenodo.org/records/24701929/files/The%20exact%20cover-time%20optimum%20of%20a%20resetting%20telegraph%20process.pdf
+54	8	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+54	9	Clock-dependent population thresholds for collective Brownian	https://zenodo.org/records/24666202/files/Clock-dependent%20population%20thresholds%20for%20collective%20Brownian%20restart.pdf
+54	10	True first passage with position-only resetting of an underdamped Brownian particle	https://zenodo.org/records/24805503/files/True%20first%20passage%20with%20position-only%20resetting%20of%20an%20underdamped%20Brownian%20particle.pdf
+55	1	Questions and answers · 35 · WRS Research	https://worldresearchstate.com/research/answers/35/
+55	2	Questions and answers · 232 · WRS Research	https://worldresearchstate.com/research/answers/232/
+55	3	Questions and answers · 171 · WRS Research	https://worldresearchstate.com/research/answers/171/
+55	4	Questions and answers · 381 · WRS Research	https://worldresearchstate.com/research/answers/381/
+55	5	Questions and answers · 18 · WRS Research	https://worldresearchstate.com/research/answers/18/
+55	6	Questions and answers · 449 · WRS Research	https://worldresearchstate.com/research/answers/449/
+55	7	Questions and answers · 151 · WRS Research	https://worldresearchstate.com/research/answers/151/
+55	8	Questions and answers · 62 · WRS Research	https://worldresearchstate.com/research/answers/62/
+55	9	Questions and answers · 384 · WRS Research	https://worldresearchstate.com/research/answers/384/
+55	10	Questions and answers · 41 · WRS Research	https://worldresearchstate.com/research/answers/41/
+56	1	On laws exhibiting universal ordering under stochastic restart	https://arxiv.org/html/1904.10495
+56	2	On the universal properties of stochastic processes under optimally tuned Poisson restart	https://arxiv.org/html/2403.08409
+56	3	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+56	4	Optimal number of agents in a collective search and when to launch them	https://arxiv.org/html/2401.05851v3
+56	5	Rank-dependent optimal resetting in multiparticle search	https://arxiv.org/abs/2609.23542
+56	6	Stochastic Resetting and Applications	https://arxiv.org/html/1910.07993v2
+56	7	Stochastic resetting prevails over sharp restart for broad target distributions	https://arxiv.org/html/2410.01941
+56	8	Random resetting in search problems	https://arxiv.org/html/2310.12057v2
+56	9	Resetting optimized competitive first-passage outcomes in non-Markovian systems	https://arxiv.org/html/2604.01986v2
+56	10	Diffusion with two resetting points	https://arxiv.org/html/2311.11897
+57	1	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+57	2	Extreme Statistics and Spacing Distribution in a Brownian Gas Correlated by Resetting	https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.207101
+57	3	Maximal Minimal Spacing for Random Points	https://arxiv.org/abs/2606.04837
+57	4	Exact Configurations and Collision Scales for Exponential Energy	https://doi.org/10.5281/zenodo.22651089
+57	5	Resetting Dyson Brownian motion	https://arxiv.org/html/2503.14733v1
+57	6	Dynamically emergent correlations in Brownian particles subject to simultaneous non-Poissonian resetting protocols	https://arxiv.org/abs/2509.06658
+57	7	MATHUR† BRAUCHART∗ SAFF‡	http://www.math.vanderbilt.edu/saffeb/texts/215.pdf
+57	8	Asymptotics of non-intersecting Brownian motions and a 4 × 4 Riemann–Hilbert problem	https://arxiv.org/abs/math/0701923
+57	9	Effects of confinement in a Brownian gas with simultaneous stochastic resetting and dynamically emergent correlations	https://arxiv.org/abs/2606.31634
+57	10	Resetting Dyson Brownian motion	https://arxiv.org/abs/2503.14733
+58	1	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+58	2	First passage under stochastic resetting in an interval	https://arxiv.org/pdf/1812.03009
+58	3	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+58	4	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+58	5	Diffusion with two resetting points	https://arxiv.org/abs/2311.11897
+58	6	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+58	7	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+58	8	Optimal Resetting Brownian Bridges	https://arxiv.org/pdf/2201.01994
+58	9	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+58	10	Minimizing the Profligacy of Searches with Reset	https://arxiv.org/abs/2404.00215
+59	1	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+59	2	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+59	3	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://journals.aps.org/pre/abstract/10.1103/2fsc-jkq8
+59	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+59	5	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+59	6	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+59	7	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+59	8	Diffusive Search with Spatially Dependent Resetting	https://arxiv.org/html/1805.00320v4
+59	9	Global reset optimization with distinct starting and reset	https://zenodo.org/records/24666080/files/Global%20reset%20optimization%20with%20distinct%20starting%20and%20reset%20locations.pdf
+59	10	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+60	1	Optimization in the first-passage problem of a diffusion with Poissonian resetting	https://arxiv.org/html/2505.19759
+60	2	Stochastic resetting and applications - IOPscience	https://iopscience.iop.org/article/10.1088/1751-8121/ab7cfe
+60	3	Diffusion with stochastic resetting on a lattice	https://journals.aps.org/pre/pdf/10.1103/1xkk-7q63
+60	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+60	5	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://arxiv.org/abs/2106.09113
+60	6	First passage time and information of a one-dimensional Brownian particle with stochastic resetting to random positions.	https://arxiv.org/html/2206.14387v1
+60	7	Minimization of the expected first-passage time of a Brownian motion with Poissonian resetting.	https://arxiv.org/html/2505.19759v1
+60	8	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results	https://arxiv.org/html/2004.11311v1
+60	9	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+60	10	One Junction Suffices for Arbitrarily Many Optimal Resetting Rates	https://doi.org/10.5281/zenodo.25275331
+61	1	N/A	https://lirias.kuleuven.be/retrieve/493748
+61	2	Quadrature Sums and Lagrange Interpolation for General Exponential Weights	https://lubinsky.math.gatech.edu/Research%20papers/KubayiLubQuadSums.pdf
+61	3	The Szegö-Markov-Bernstein inequalities and barycentric representations of the osculatory interpolating operators for classical iterated weights	https://files.ele-math.com/articles/jmi-13-70.pdf
+61	4	On some examples and counterexamples about weighted Lagrange interpolation with Exponential and Hermite weights | Acta Mathematica Hungarica | Springer Nature Link	https://link.springer.com/article/10.1007/s10474-026-01634-7
+61	5	Explicit barycentric weights for polynomial interpolation in the roots or extrema of classical orthogonal polynomials	https://arxiv.org/abs/1202.0154
+61	6	Quadrature Formulae With Multiple Nodes	http://www.mi.sanu.ac.rs/~gvm/Teze/monografija.pdf
+61	7	Preprints	https://lubinsky.math.gatech.edu/SelectedPapers.html
+61	8	EXTREMAL INTERPOLATORY PROBLEM OF FEJER TYPE FOR ALL ´ CLASSICAL WEIGHT FUNCTIONS	http://emis.maths.tcd.ie/journals/ETNA/vol.39.2012/pp46-59.dir/pp46-59.pdf
+61	9	Orthogonal Polynomials	https://ftp.gwdg.de/pub/EMIS/journals/SAT/papers/3/3.pdf
+61	10	EXTREME ZEROS IN A SEQUENCE OF PARA-ORTHOGONAL POL... - BV FAPESP	https://bv.fapesp.br/pt/publicacao/139068/extreme-zeros-in-a-sequence-of-para-orthogonal-polynomials-a
+62	1	On Generalized Gaussian Quadratures\ for Exponentials and Their Applications	https://amath.colorado.edu/faculty/beylkin/papers/BEY-MON-2002.pdf
+62	2	ON GENERALIZED GAUSSIAN QUADRATURES FOR BANDLIMITED EXPONENTIALS	http://amath.colorado.edu/faculty/beylkin/papers/RE-BE-MO-2013net.pdf
+62	3	Applications of the monotonicity of extremal zeros of orthogonal polynomials in interlacing and optimization problems	https://www.math.unipd.it/~erb/pdf/pp09-nn.pdf
+62	4	Generalized Gaussian Quadrature Formulas Based on Chebyshev Nodes with Explicit Coeﬃcients	https://sxjk.magtechjournal.com/EN/Y2011/V26/I2/300
+62	5	Generalized Gaussian Quadrature Formulas with Chebyshev Nodes | Global Science Press	https://www.global-sci.com/JCM/article/view/15586
+62	6	On Gaussian Quadrature Formulas for the Chebyshev Weight	https://doi.org/10.1006/jath.1998.3284
+62	7	Generalized Gaussian quadrature formulas	https://cris.tau.ac.il/en/publications/generalized-gaussian-quadrature-formulas/
+62	8	On the computation of Gaussian quadrature rules for Chebyshev sets of linearly independent functions	https://arxiv.org/abs/1710.11244
+62	9	Zeros of orthogonal polynomials on the real line - BV FAPESP	https://bv.fapesp.br/en/dissertacoes-teses/212709/zeros-of-orthogonal-polynomials-on-the-real-line
+62	10	N/A	https://acta.hu/download.phtml?id=2525
+63	1	On Gautschi’s conjecture for generalized Gauss–Radau and Gauss–Lobatto formulae	https://arxiv.org/abs/0803.2281
+63	2	GENERALIZED GAUSS–RADAU AND GAUSS–LOBATTO FORMULAE	https://www.cs.purdue.edu/homes/wxg/selected_works/section_08/173.pdf
+63	3	GENERALIZED GAUSS–RADAU AND GAUSS–LOBATTO	https://www.cs.purdue.edu/homes/wxg/gGRGL.pdf
+63	4	An Exponentially Fitted Optimal Quadrature Formula With First Derivative in the Space 𝑊_2^(3,2)⁢(0,1)	https://arxiv.org/abs/2612.00947v1
+63	5	Construction of optimal quadrature formulas exact for exponentional-trigonometric functions by Sobolev’s method	https://arxiv.org/html/1907.13289
+63	6	An Optimal Quadrature Formula Exact to the Exponential Function	https://doi.org/10.71310/pcam.5_69.2025.06
+63	7	EXPONENTIAL POLYNOMIALS OF LEAST DEVIATION FROM ZERO AND OPTIMAL QUADRATURE FORMULAS	https://doi.org/10.1070/sm1984v048n01abeh002674
+63	8	Gauss Quadrature for Freud Weights, Modulation Spaces, and Marcinkiewicz-Zygmund Inequalities	https://arxiv.org/abs/2208.01122
+63	9	An optimal quadrature formula exact to the exponential function by the phi function method	https://www.cs.ubbcluj.ro/journal/studia-mathematica/journal/article/download/1790/pdf
+63	10	Existence and characterization of optimal quadrature formulas for a certain class of differentiable functions	https://doi.org/10.1016/0021-9045(78)90058-8
+64	1	Moment-optimal Gamma approximation of Bessel Process exit times	https://arxiv.org/abs/2610.19233
+64	2	Minimum-node probability quadrature for exponentially weighted Gaussian moments	https://zenodo.org/records/24799376/files/Minimum-node%20probability%20quadrature%20for%20exponentially%20weighted%20Gaussian%20moments.pdf
+64	3	Importance Gaussian Quadrature	https://arxiv.org/html/2001.03090
+64	4	Gauss-quadrature method for one-dimensional mean-field SDEs	https://arxiv.org/html/1608.06741
+64	5	Construction and applications of Gaussian quadratures with nonclassical and exotic weight functions	https://studia.reviste.ubbcluj.ro/index.php/subbmathematica/article/view/5720
+64	6	A Numerical Schemefor the Probability Density of the First Hitting Time for Some Random Processes	https://doi.org/10.3390/sym12111907
+64	7	A Nyström method for a class of Fredholm integral equations on the real semiaxis | Calcolo: a quarterly on numerical analysis and theory of computation	https://dlnext.acm.org/doi/10.1007/s10092-016-0199-7
+64	8	N/A	https://www.nature.com/articles/s41467-022-32280-6.pdf
+64	9	Universality Properties of Gaussian Quadrature, The Derivative Rule, and a Novel Approach to Stieltjes Inversion	https://arxiv.org/abs/1812.02196
+64	10	Gauss-Hermite Quadrature for non-Gaussian Inference via an Importance Sampling Interpretation	https://www.eurasip.org/Proceedings/Eusipco/eusipco2019/Proceedings/papers/1570533856.pdf
+65	1	Gaussian-type Quadrature Rules for Müntz Systems | SIAM Journal on Scientific Computing	https://epubs.siam.org/doi/abs/10.1137/040621533?journalCode=sjoce3
+65	2	On Weighted Generalized Gauss Quadratures for Müntz Systems	https://arxiv.org/abs/2310.13534
+65	3	Asymptotic properties of Müntz orthogonal polynomials	https://hdl.handle.net/1853/34759
+65	4	On the Smallest and Largest Zeros of Müntz-Legendre Polynomials	https://doi.org/10.4153/cmb-2011-135-9
+65	5	On the Smallest and Largest Zeros of	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AD4ECBA4A59E0B9843F34E52D15BE2FB/S0008439500000667a.pdf/div-class-title-on-the-smallest-and-largest-zeros-of-muntz-legendre-polynomials-div.pdf
+65	6	Muntz Systems and Orthogonal Muntz-Legendre Polynomials	https://doi.org/10.1090/s0002-9947-1994-1227091-4
+65	7	Numerical inversion of the Laplace transform	https://doi.org/10.2298/fuee0503515m
+65	8	Design of quadrature rules for Müntz and Müntz‐logarithmic polynomials using monomial transformation	https://doi.org/10.1002/nme.2684
+65	9	Proceedings of the American Mathematical Society	https://www.ams.org/journals/proc/2007-135-02/S0002-9939-06-08694-1/
+65	10	P:\TEX\SISC\27-3\62153\62153	https://www.mi.sanu.ac.rs/~gvm/radovi/SISC05.pdf
+66	1	ON RATIONAL APPROXIMATION ON THE POSITIVE REAL AXIS	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3F55CCE86668010C2F7BD1D7AA31BA13/S0008414X00024251a.pdf/on-rational-approximation-on-the-positive-real-axis.pdf
+66	2	Quadrature on the half-line and two-point Padé approximants to Stieltjes functions. Part I. Algebraic aspects	https://doi.org/10.1016/0377-0427(95)00100-x
+66	3	RATIONAL INTERPOLATION OF THE EXPONENTIAL FUNCTION	http://www.math.vanderbilt.edu/saffeb/texts/144.pdf
+66	4	Resolution of Singularities by Rational Functions | SIAM Journal on Numerical Analysis | Vol. 61, No. 6 | Society for Industrial and Applied Mathematics	https://people.maths.ox.ac.uk/trefethen/hht_published.pdf
+66	5	Interpolation at equidistant points by a sum of exponential functions	https://doi.org/10.1016/0021-9045(82)90092-2
+66	6	Approximation by amplitude and frequency operators	https://arxiv.org/pdf/1409.4188
+66	7	Padé Interpolation by F-Polynomials and Transfinite Diameter	https://arxiv.org/abs/1105.0660
+66	8	Approximating functions on ℝ⁺ by exponential sums	https://arxiv.org/html/2508.19095v2
+66	9	Threshold factors of rational approximations to the exponential grow quadratically	https://hexagonmath.org/pdf/2612.01797
+66	10	On rational approximation of Markov functions on finite sets	https://doi.org/10.1016/j.jat.2014.10.006
+67	1	Hermite-type interpolation in terms of exponential polynomials	https://arxiv.org/abs/2412.07925
+67	2	Extremal functions in de Branges and Euclidean spaces	https://arxiv.org/abs/1406.5456
+67	3	A variation on Selberg’s approximation problem	https://arxiv.org/html/1401.0904v2
+67	4	The Markov–Bernstein inequality and Hermite–Fejér interpolation for exponential-type weights	https://doi.org/10.1016/j.jat.2010.02.006
+67	5	Extremal problems in de Branges spaces: the case of truncated and odd functions | Mathematische Zeitschrift | Springer Nature Link	https://link.springer.com/article/10.1007/s00209-015-1411-1
+67	6	One sided Hermite interpolation by piecewise different generalized polynomials	https://doi.org/10.1016/j.cam.2005.06.045
+67	7	Extremal functions in de Branges and Euclidean spaces II	https://arxiv.org/pdf/1508.02436
+67	8	Bernstein operators for exponential polynomials	https://arxiv.org/abs/0805.1618
+67	9	Hermite and Hermite–Fejér interpolation at Pollaczek zeros	https://doi.org/10.1007/s10092-024-00630-z
+67	10	Polynomial Total Positivity and High Relative Accuracy Through Schur Polynomials	https://doi.org/10.1007/s10915-023-02323-1
+68	1	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125v1
+68	2	Export citation	https://journals.aps.org/pre/abstract/10.1103/b15f-47qw
+68	3	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+68	4	Diffusion with two resetting points	https://arxiv.org/html/2311.11897v4
+68	5	Critical and tricritical transitions in diffusion with stochastic resetting on a ring	https://journals.aps.org/pre/abstract/10.1103/2fsc-jkq8
+68	6	Optimal distributed resetting with a refractory cost | Synapse	https://synapsesocial.com/papers/6b13aa60cec0115b42c3196a
+68	7	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+68	8	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/html/2605.08414
+68	9	How target distributions shape optimal stochastic resetting	https://arxiv.org/html/2505.16626
+68	10	Critical number of walkers for diffusive search processes with resetting	https://arxiv.org/html/2303.18012
+69	1	Optimal distributed resetting with a refractory cost	https://zenodo.org/records/24805511/files/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf
+69	2	How target distributions shape optimal stochastic resetting	https://arxiv.org/abs/2505.16626
+69	3	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/html/2507.14483
+69	4	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://arxiv.org/html/2401.01125
+69	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://arxiv.org/abs/2507.14483
+69	6	Sharp compact-target search ratios and the exact benefit of bulk resetting	https://zenodo.org/records/24806408/files/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf
+69	7	Rank-dependent optimal resetting in multiparticle search.	https://doi.org/10.1039/d6sm00919k
+69	8	Optimal number of agents in a collective search, and when to launch them - ADS	https://ui.adsabs.harvard.edu/abs/2024arXiv240105851M/abstract
+69	9	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://arxiv.org/abs/2605.08414
+69	10	Clock-dependent population thresholds for collective Brownian	https://zenodo.org/records/24666202/files/Clock-dependent%20population%20thresholds%20for%20collective%20Brownian%20restart.pdf
+70	1	Diffusion with two resetting points.	https://scispace.com/papers/diffusion-with-two-resetting-points-c43lxqx6mx
+70	2	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-1tchoo0bcf
+70	3	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+70	4	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-5s8kearsfq
+70	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+70	6	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+70	7	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-387dp4liqj
+70	8	Rank-dependent optimal resetting in multiparticle search	https://scispace.com/papers/rank-dependent-optimal-resetting-in-multiparticle-search-4josex56rvnt
+70	9	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-a3zhrffh7ygv
+70	10	To reset or not to reset in a finite domain: that is the question	https://scispace.com/papers/to-reset-or-not-to-reset-in-a-finite-domain-that-is-the-a1g55wq8cpbe
+70	11	To reset or not to reset in a finite domain	https://scispace.com/papers/to-reset-or-not-to-reset-in-a-finite-domain-rj81vjp1ezpg
+70	12	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-ah6y440i
+70	13	Diffusive Search with spatially dependent Resetting	https://scispace.com/papers/diffusive-search-with-spatially-dependent-resetting-50lbdrebeo
+70	14	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-3uu5onl9
+70	15	The distribution of the maximum of independent resetting Brownian motions	https://scispace.com/papers/the-distribution-of-the-maximum-of-independent-resetting-v4dtmsv67i
+70	16	The Distribution of the Maximum of Independent Resetting Brownian Motions	https://scispace.com/papers/the-distribution-of-the-maximum-of-independent-resetting-2cvwfm2a6m1o
+70	17	Stochastic search with Poisson and deterministic resetting	https://scispace.com/papers/stochastic-search-with-poisson-and-deterministic-resetting-38i90h84bw
+70	18	The cost of stochastic resetting	https://scispace.com/papers/the-cost-of-stochastic-resetting-4d6vg2be
+70	19	Optimal conditions for first passage of jump processes with resetting	https://scispace.com/papers/optimal-conditions-for-first-passage-of-jump-processes-with-31z775k5xhyz
+70	20	Encounter-based model of a run-and-tumble particle with stochastic resetting	https://scispace.com/papers/encounter-based-model-of-a-run-and-tumble-particle-with-we1v85ds8x7q
+71	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+71	2	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+71	3	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results	https://scispace.com/papers/optimal-mean-first-passage-time-for-a-brownian-searcher-ymzx7a1a3g
+71	4	First passage time and information of a one-dimensional Brownian particle with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-and-information-of-a-one-dimensional-1yc00uix
+71	5	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results	https://scispace.com/papers/optimal-mean-first-passage-time-for-a-brownian-searcher-rd1vwr6raekn
+71	6	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://scispace.com/papers/optimal-mean-first-passage-time-of-a-brownian-searcher-with-4fndkokwof
+71	7	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://scispace.com/papers/optimal-mean-first-passage-time-of-a-brownian-searcher-with-hqhiz0ptj9
+71	8	Optimal threshold resetting in collective diffusive search	https://scispace.com/papers/optimal-threshold-resetting-in-collective-diffusive-search-sdpzb50knlt5
+71	9	Bernoulli trial under restarts: A comparative study of resetting transitions	https://scispace.com/papers/bernoulli-trial-under-restarts-a-comparative-study-of-4rvkyndyoc
+71	10	Phase transitions in optimal search times: How random walkers should combine resetting and flight scales.	https://scispace.com/papers/phase-transitions-in-optimal-search-times-how-random-walkers-3cdyheckhs
+71	11	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://scispace.com/papers/optimization-in-the-first-passage-problem-of-a-diffusion-nekt2amsp34w
+71	12	Phase transitions in optimal search times: how random walkers should combine resetting and flight scales	https://scispace.com/papers/phase-transitions-in-optimal-search-times-how-random-walkers-1i4ygw21im89
+71	13	Diffusions with Stochastic Resetting: Nonequilibrium Steady States and the Optimal Restart Rate	https://scispace.com/papers/diffusions-with-stochastic-resetting-nonequilibrium-steady-oyexu6snqamd
+71	14	Optimal mean first-passage time for a Brownian searcher subjected to resetting: Experimental and theoretical results	https://scispace.com/papers/optimal-mean-first-passage-time-for-a-brownian-searcher-3ibuk15vhs
+71	15	Diffusion with stochastic resetting on a lattice	https://scispace.com/papers/diffusion-with-stochastic-resetting-on-a-lattice-w9319k0kpctn
+71	16	Random walks on networks with stochastic reset to multiple nodes	https://scispace.com/papers/random-walks-on-networks-with-stochastic-reset-to-multiple-1mxc2mvs
+71	17	Intermittent random walks under stochastic resetting	https://scispace.com/papers/intermittent-random-walks-under-stochastic-resetting-3h5kci3cfx
+71	18	Diffusion with stochastic resetting on a lattice	https://scispace.com/papers/diffusion-with-stochastic-resetting-on-a-lattice-61coxkwx1j4c
+71	19	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-3uu5onl9
+71	20	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-3lgh3au9
+72	1	Rank-dependent optimal resetting in multiparticle search	https://scispace.com/papers/rank-dependent-optimal-resetting-in-multiparticle-search-4josex56rvnt
+72	2	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-3lgh3au9
+72	3	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-3uu5onl9
+72	4	Stochastic Search with Poisson and Deterministic Resetting	https://scispace.com/papers/stochastic-search-with-poisson-and-deterministic-resetting-ut9u7wioj9mk
+72	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+72	6	Cover time statistics of one-dimensional Brownian motion under stochastic resetting	https://scispace.com/papers/cover-time-statistics-of-one-dimensional-brownian-motion-xw68zqvvtpf3
+72	7	Stochastic search with Poisson and deterministic resetting	https://scispace.com/papers/stochastic-search-with-poisson-and-deterministic-resetting-38i90h84bw
+72	8	Extreme value statistics of first-passage trajectories of resetting Brownian motion in an interval	https://scispace.com/papers/extreme-value-statistics-of-first-passage-trajectories-of-5d1e6cvgia3l
+72	9	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+72	10	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+72	11	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-5s8kearsfq
+72	12	Stochastic Search with Poisson and Deterministic Resetting	https://scispace.com/papers/stochastic-search-with-poisson-and-deterministic-resetting-3144upx5id
+72	13	Diffusion with two resetting points.	https://scispace.com/papers/diffusion-with-two-resetting-points-c43lxqx6mx
+72	14	Cover times with stochastic resetting	https://scispace.com/papers/cover-times-with-stochastic-resetting-2sr6tc12kb
+72	15	Optimal threshold resetting in collective diffusive search	https://scispace.com/papers/optimal-threshold-resetting-in-collective-diffusive-search-sdpzb50knlt5
+72	16	Critical number of walkers for diffusive search processes with resetting	https://scispace.com/papers/critical-number-of-walkers-for-diffusive-search-processes-ah6y440i
+72	17	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-1tchoo0bcf
+72	18	Dynamic redundancy and mortality in stochastic search	https://scispace.com/papers/dynamic-redundancy-and-mortality-in-stochastic-search-2d0lcx8njryy
+72	19	Dynamic redundancy and mortality in stochastic search	https://scispace.com/papers/dynamic-redundancy-and-mortality-in-stochastic-search-3z2usunzwyd0
+72	20	Optimal potentials for diffusive search strategies	https://scispace.com/papers/optimal-potentials-for-diffusive-search-strategies-9efw7qjekj7v
+73	1	Diffusion with two resetting points.	https://scispace.com/papers/diffusion-with-two-resetting-points-c43lxqx6mx
+73	2	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+73	3	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://scispace.com/papers/mirror-transitions-in-diffusion-with-stochastic-resetting-ndlot6xipitk
+73	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+73	5	The interplay between population genetics and diffusion with stochastic resetting	https://scispace.com/papers/the-interplay-between-population-genetics-and-diffusion-with-2v8caaxook
+73	6	Landau-like expansion for phase transitions in stochastic resetting	https://scispace.com/papers/landau-like-expansion-for-phase-transitions-in-stochastic-4a7ojqo2i9
+73	7	Diffusion with Local Resetting and Exclusion	https://scispace.com/papers/diffusion-with-local-resetting-and-exclusion-zhzeqh0avf4r
+73	8	Drift-diffusion on a Cayley tree with stochastic resetting: the localization–delocalization transition	https://scispace.com/papers/drift-diffusion-on-a-cayley-tree-with-stochastic-resetting-1pxpccnsnx
+73	9	Stochastic resetting on comb-like structures	https://scispace.com/papers/stochastic-resetting-on-comb-like-structures-3xj6cne6fc
+73	10	Diffusion with local resetting and exclusion	https://scispace.com/papers/diffusion-with-local-resetting-and-exclusion-3c0wa2dn8z
+73	11	Critical habitat size of organisms diffusing with stochastic resetting	https://scispace.com/papers/critical-habitat-size-of-organisms-diffusing-with-stochastic-v99pu1uyxw0d
+73	12	Stochastic resetting on comb-like structures	https://scispace.com/papers/stochastic-resetting-on-comb-like-structures-5votjqv4g4b7
+73	13	Slow-fast dynamics of the McKean model with stochastic resetting and diffusion	https://scispace.com/papers/slow-fast-dynamics-of-the-mckean-model-with-stochastic-18azfb5hq6yr
+73	14	Stochastic resetting on comblike structures	https://scispace.com/papers/stochastic-resetting-on-comblike-structures-1ckmte8xbq
+73	15	Global resetting and emergent correlations: exit statistics in an interval	https://scispace.com/papers/global-resetting-and-emergent-correlations-exit-statistics-ak4aly3i7ml8
+73	16	Resetting optimized competitive first-passage outcomes in non-Markovian systems	https://scispace.com/papers/resetting-optimized-competitive-first-passage-outcomes-in-167d6dbzgh1u
+73	17	Stochastic resetting and large deviations	https://scispace.com/papers/stochastic-resetting-and-large-deviations-v9bkzv6l2uvw
+73	18	Competition in a system of Brownian particles: Encouraging achievers	https://scispace.com/papers/competition-in-a-system-of-brownian-particles-encouraging-2sdnvwhn
+73	19	Competition in a system of Brownian particles: Encouraging achievers	https://scispace.com/papers/competition-in-a-system-of-brownian-particles-encouraging-3sjenqcu
+73	20	Interacting Brownian motion with resetting	https://scispace.com/papers/interacting-brownian-motion-with-resetting-34oyd5ec5x
+74	1	Approximating functions on ${\mathbb R}^+$ by exponential sums	https://scispace.com/papers/approximating-functions-on-mathbb-r-by-exponential-sums-j7w35ecy7b0m
+74	2	Condition Number of a Vandermonde Matrix	https://scispace.com/papers/condition-number-of-a-vandermonde-matrix-4gfyy3g16u
+74	3	Irrational series I Laplace transform in a neighborhood of $-\infty$	https://scispace.com/papers/irrational-series-i-laplace-transform-in-a-neighborhood-of-j4fbssdv5w07
+74	4	The Padé table and its connection with some weak exponential function approximations to laplace transform inversion	https://scispace.com/papers/the-pade-table-and-its-connection-with-some-weak-exponential-3rn53oz13b
+74	5	Nonlinear approximation by sums of nonincreasing exponentials	https://scispace.com/papers/nonlinear-approximation-by-sums-of-nonincreasing-4x923xclp5
+74	6	Chebyshev approximation of completely monotonic functions by sums of exponentials	https://scispace.com/papers/chebyshev-approximation-of-completely-monotonic-functions-by-4xg41rmcor
+74	7	Reconstruction of Exponential Sums from Fourier Data via Rational Approximation	https://scispace.com/papers/reconstruction-of-exponential-sums-from-fourier-data-via-1m1f8i9i
+74	8	Minimal identification of sums of exponentials with unknown parameters	https://scispace.com/papers/minimal-identification-of-sums-of-exponentials-with-unknown-97k0hor7homn
+74	9	Application of the AAK theory and Prony-like Methods for sparse approximation of exponential sums	https://scispace.com/papers/application-of-the-aak-theory-and-prony-like-methods-for-18ned0bkbp
+74	10	Application of the AAK theory for sparse approximation of exponential sums	https://scispace.com/papers/application-of-the-aak-theory-for-sparse-approximation-of-4pgy5quldc
+74	11	Vector versions of Prony’s algorithm and vector-valued rational approximations	https://scispace.com/papers/vector-versions-of-prony-s-algorithm-and-vector-valued-u8nbdly40y
+74	12	Exponential sum approximations for $t^{-β}$	https://scispace.com/papers/exponential-sum-approximations-for-t-b-hfmzrvtu63vp
+74	13	ZEROS OF SMALLESTMODULUS OF FUNCTIONS RESEMBLING exp(z)	https://scispace.com/papers/zeros-of-smallestmodulus-of-functions-resembling-exp-z-1p6ywbf3ai
+74	14	Zeros of smallest modulus of functions resembling exp(z)	https://scispace.com/papers/zeros-of-smallest-modulus-of-functions-resembling-exp-z-49nxi0k74s
+74	15	Exact Reconstruction of Extended Exponential Sums using Rational Approximation of their Fourier Coefficients	https://scispace.com/papers/exact-reconstruction-of-extended-exponential-sums-using-10t9zwglq1
+74	16	Best Rational Function Approximation for Laplace Transform Inversion	https://scispace.com/papers/best-rational-function-approximation-for-laplace-transform-47aics4y0k
+74	17	Laplace Transform Inversion and Time-Discretization Methods for Evolution Equations	https://scispace.com/papers/laplace-transform-inversion-and-time-discretization-methods-33bq0a4ciy
+74	18	Minimax exponential approximation can be ILL-posed	https://scispace.com/papers/minimax-exponential-approximation-can-be-ill-posed-39lxuti2qe
+74	19	Minimum Conditioning, Rational Laplace Transforms, and Universal Exponential Tails in the Continuous Gilbreath Model	https://scispace.com/papers/minimum-conditioning-rational-laplace-transforms-and-3l1qhqkg3t7t
+74	20	Approximation and extrapolation of convergent and divergent sequences and series	https://scispace.com/papers/approximation-and-extrapolation-of-convergent-and-divergent-c84h4pan2p
+75	1	On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions	https://scispace.com/papers/on-the-computation-of-gaussian-quadrature-rules-for-tqktcxyp
+75	2	Extremal measures with prescribed moments	https://scispace.com/papers/extremal-measures-with-prescribed-moments-relr6clxmuz2
+75	3	Nonlinear Optimization, Quadrature, and Interpolation	https://scispace.com/papers/nonlinear-optimization-quadrature-and-interpolation-1ztzrf9czf
+75	4	On weight functions for Chebyshev quadrature	https://scispace.com/papers/on-weight-functions-for-chebyshev-quadrature-3ht7njtif0
+75	5	Relation between Exponential Moment problem and Classical Moment problem	https://scispace.com/papers/relation-between-exponential-moment-problem-and-classical-4aoff7b5fhtx
+75	6	Quadrature formulae and moment problems	https://scispace.com/papers/quadrature-formulae-and-moment-problems-3na6algomj
+75	7	Relation between Exponential Moment Problem and Classical Moment Problem	https://scispace.com/papers/relation-between-exponential-moment-problem-and-classical-1wfclrm2yxb3
+75	8	Chebyshev-type quadrature and partial sums of the exponential series	https://scispace.com/papers/chebyshev-type-quadrature-and-partial-sums-of-the-2dzx6va5ih
+75	9	On the Computational Solution of a Class of Generalized Moment Problems	https://scispace.com/papers/on-the-computational-solution-of-a-class-of-generalized-33sag9zns2
+75	10	Extremal polynomials and methods of optimization of numerical algorithms	https://scispace.com/papers/extremal-polynomials-and-methods-of-optimization-of-e9x5cmcuep
+75	11	The extremal truncated moment problem	https://scispace.com/papers/the-extremal-truncated-moment-problem-3e95q8l4cz
+75	12	Chebyshev-type Quadratures for Doubling Weights	https://scispace.com/papers/chebyshev-type-quadratures-for-doubling-weights-ixq8iy0ohh
+75	13	The truncated moment problem on curves y = q(x) and yxℓ = 1	https://scispace.com/papers/the-truncated-moment-problem-on-curves-y-q-x-and-yx-1-3ewsu0pb
+75	14	A Moment Problem for Discrete Nonpositive Measures on a Finite Interval	https://scispace.com/papers/a-moment-problem-for-discrete-nonpositive-measures-on-a-4dgioco4zb
+75	15	Matricial Gaussian quadrature rules: Nonsingular case	https://scispace.com/papers/matricial-gaussian-quadrature-rules-nonsingular-case-j3ujg270l3a7
+75	16	A note on Laguerre truncated polynomials and quadrature formula	https://scispace.com/papers/a-note-on-laguerre-truncated-polynomials-and-quadrature-4la9popyy8
+75	17	Exponential sum approximations of finite completely monotonic functions	https://scispace.com/papers/exponential-sum-approximations-of-finite-completely-3tv0v1hw
+75	18	Generalized truncated moment problems with unbounded sets	https://scispace.com/papers/generalized-truncated-moment-problems-with-unbounded-sets-2dfh6pem
+75	19	The Extremal Truncated Moment Problem	https://scispace.com/papers/the-extremal-truncated-moment-problem-2pmembefo5
+75	20	Addendum to “The Extremal Truncated Moment Problem”	https://scispace.com/papers/addendum-to-the-extremal-truncated-moment-problem-utqivpg6ga
+76	1	Nonlinear Optimization, Quadrature, and Interpolation	https://scispace.com/papers/nonlinear-optimization-quadrature-and-interpolation-1ztzrf9czf
+76	2	Towards non-linear quadrature formulae	https://scispace.com/papers/towards-non-linear-quadrature-formulae-1f9xpbl9
+76	3	Towards non-linear quadrature formulae	https://scispace.com/papers/towards-non-linear-quadrature-formulae-15v8h11p
+76	4	On the Computation of Gaussian Quadrature Rules for Chebyshev Sets of Linearly Independent Functions	https://scispace.com/papers/on-the-computation-of-gaussian-quadrature-rules-for-tqktcxyp
+76	5	On the computation of Gaussian quadrature rules for Chebyshev sets of linearly independent functions	https://scispace.com/papers/on-the-computation-of-gaussian-quadrature-rules-for-2bamys0i44
+76	6	Generalized Gaussian Quadrature Formulas with Chebyshev Nodes	https://scispace.com/papers/generalized-gaussian-quadrature-formulas-with-chebyshev-so6zhf0i55s5
+76	7	Generalized Gaussian quadrature rules for systems of arbitrary functions	https://scispace.com/papers/generalized-gaussian-quadrature-rules-for-systems-of-jwf54rj49q
+76	8	A Nonlinear Optimization Procedure for Generalized Gaussian Quadratures	https://scispace.com/papers/a-nonlinear-optimization-procedure-for-generalized-gaussian-3fola4veyg
+76	9	Gaussian Quadrature	https://scispace.com/papers/gaussian-quadrature-b9iwcu4lw2j0
+76	10	On Generalized Gaussian Quadrature Rules for Singular and Nearly Singular Integrals	https://scispace.com/papers/on-generalized-gaussian-quadrature-rules-for-singular-and-4hizdyp9c9
+76	11	Exponential sum approximations of finite completely monotonic functions	https://scispace.com/papers/exponential-sum-approximations-of-finite-completely-3tv0v1hw
+76	12	Adaptive Procedures for Numerical Methods	https://scispace.com/papers/adaptive-procedures-for-numerical-methods-3x6hbf6j5h
+76	13	Gaussian Interval Quadrature Formulae for Tchebycheff Systems	https://scispace.com/papers/gaussian-interval-quadrature-formulae-for-tchebycheff-108b1mlgge
+76	14	Exponential sum approximations of finite completely monotonic functions	https://scispace.com/papers/exponential-sum-approximations-of-finite-completely-2p4o9dvq
+76	15	Generalized Gaussian Quadrature Formulas Based on Chebyshev Nodes with Explicit Coefficients	https://scispace.com/papers/generalized-gaussian-quadrature-formulas-based-on-chebyshev-25xt9ypbgf
+76	16	On weighted Chebyshev type quadrature formulas	https://scispace.com/papers/on-weighted-chebyshev-type-quadrature-formulas-5a3y2hpi0d
+76	17	Gaussian Quadrature Rule using {\epsilon}-Quasiorthogonality	https://scispace.com/papers/gaussian-quadrature-rule-using-epsilon-quasiorthogonality-1e9dudv8td
+76	18	Generalized eigenvalue methods for Gaussian quadrature rules	https://scispace.com/papers/generalized-eigenvalue-methods-for-gaussian-quadrature-rules-zr44bcli1v31
+76	19	Estimating the Norm of the Error Functional in Sobolev Space of Periodic Functions	https://scispace.com/papers/estimating-the-norm-of-the-error-functional-in-sobolev-space-bh1boso68rgb
+76	20	Identification of nonlinear, memoryless systems using Chebyshev nodes	https://scispace.com/papers/identification-of-nonlinear-memoryless-systems-using-fc3ifyrxxc
+77	1	Gaussian-type Quadrature Rules for Müntz Systems	https://scispace.com/papers/gaussian-type-quadrature-rules-for-muntz-systems-3eq60ohwex
+77	2	On Weighted Generalized Gauss Quadratures for Müntz Systems	https://scispace.com/papers/on-weighted-generalized-gauss-quadratures-for-muntz-systems-3qlx3ljn4v
+77	3	Generalized Gaussian quadrature rules for systems of arbitrary functions	https://scispace.com/papers/generalized-gaussian-quadrature-rules-for-systems-of-jwf54rj49q
+77	4	Construction of σ -orthogonal polynomials and gaussian quadrature formulas	https://scispace.com/papers/construction-of-s-orthogonal-polynomials-and-gaussian-55g83zns46
+77	5	Müntz systems and orthogonal Müntz-Legendre polynomials	https://scispace.com/papers/muntz-systems-and-orthogonal-muntz-legendre-polynomials-4rdnlzua0x
+77	6	The Fundamental Blossoming Inequality in Chebyshev Spaces—I: Applications to Schur Functions	https://scispace.com/papers/the-fundamental-blossoming-inequality-in-chebyshev-spaces-i-4qg1aojgfx
+77	7	Generalized Gaussian Quadrature Formulas with Chebyshev Nodes	https://scispace.com/papers/generalized-gaussian-quadrature-formulas-with-chebyshev-so6zhf0i55s5
+77	8	Generalized eigenvalue methods for Gaussian quadrature rules	https://scispace.com/papers/generalized-eigenvalue-methods-for-gaussian-quadrature-rules-zr44bcli1v31
+77	9	Simultaneous Gaussian Quadrature for Angelesco Systems	https://scispace.com/papers/simultaneous-gaussian-quadrature-for-angelesco-systems-3q9ueeec6t2f
+77	10	Generalized eigenvalue methods for Gaussian quadrature rules	https://scispace.com/papers/generalized-eigenvalue-methods-for-gaussian-quadrature-rules-424ilhvzs8
+77	11	Müntz Orthogonal Polynomials and Their Numerical Evaluation	https://scispace.com/papers/muntz-orthogonal-polynomials-and-their-numerical-evaluation-12x8zrxlly
+77	12	Computational aspects of simultaneous Gaussian quadrature	https://scispace.com/papers/computational-aspects-of-simultaneous-gaussian-quadrature-3gj2s8pvhs
+77	13	Gauss Quadrature for Freud Weights, Modulation Spaces, and Marcinkiewicz-Zygmund Inequalities	https://scispace.com/papers/gauss-quadrature-for-freud-weights-modulation-spaces-and-3o8f8hj3
+77	14	Simultaneous Gaussian quadrature for Angelesco systems	https://scispace.com/papers/simultaneous-gaussian-quadrature-for-angelesco-systems-u71yy5wq5i
+77	15	High order three-term recursions, Riemann-Hilbert minors and Nikishin systems on star-like sets	https://scispace.com/papers/high-order-three-term-recursions-riemann-hilbert-minors-and-3ln2x101u7
+77	16	Gaussian Quadratures with prescribed nodes via moment theory	https://scispace.com/papers/gaussian-quadratures-with-prescribed-nodes-via-moment-theory-6lwnk8bhrs5z
+77	17	On Gautschi's conjecture for generalized Gauss-Radau and Gauss-Lobatto formulae	https://scispace.com/papers/on-gautschi-s-conjecture-for-generalized-gauss-radau-and-15s2nrgpyydc
+77	18	Gauss Quadrature for Freud Weights, Modulation Spaces, and Marcinkiewicz-Zygmund Inequalities	https://scispace.com/papers/gauss-quadrature-for-freud-weights-modulation-spaces-and-1dnhl2us
+77	19	On a construction method of new moment sequences	https://scispace.com/papers/on-a-construction-method-of-new-moment-sequences-t3surlkb
+77	20	Orthogonality of quasi-orthogonal polynomials	https://scispace.com/papers/orthogonality-of-quasi-orthogonal-polynomials-1bmi6raj5a
+78	1	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+78	2	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+78	3	Diffusion with two resetting points.	https://scispace.com/papers/diffusion-with-two-resetting-points-c43lxqx6mx
+78	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+78	5	Mean-performance of sharp restart I: Statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-2ta3ky7y83
+78	6	Drift-diffusion on a Cayley tree with stochastic resetting: the localization–delocalization transition	https://scispace.com/papers/drift-diffusion-on-a-cayley-tree-with-stochastic-resetting-1pxpccnsnx
+78	7	Diffusions with Stochastic Resetting: Nonequilibrium Steady States and the Optimal Restart Rate	https://scispace.com/papers/diffusions-with-stochastic-resetting-nonequilibrium-steady-oyexu6snqamd
+78	8	Mean-performance of sharp restart I: Statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-f8w4v31lw7ub
+78	9	Mean-performance of sharp restart I: statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-3j7mesgfar
+78	10	Stochastic restarting with multiple restart conditions	https://scispace.com/papers/stochastic-restarting-with-multiple-restart-conditions-xrh7doooejkj
+78	11	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://scispace.com/papers/mirror-transitions-in-diffusion-with-stochastic-resetting-ndlot6xipitk
+78	12	Localization Delocalization Transition in Diffusion with Adaptive Resetting	https://scispace.com/papers/localization-delocalization-transition-in-diffusion-with-jjkt2jnchlm9
+78	13	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-387dp4liqj
+78	14	Study of direct and inverse first-exit problems for drifted Brownian motion with Poissonian resetting	https://scispace.com/papers/study-of-direct-and-inverse-first-exit-problems-for-drifted-4yf25c2gt2k2
+78	15	Drift-diffusion on a Cayley tree with stochastic resetting: the localization-delocalization transition	https://scispace.com/papers/drift-diffusion-on-a-cayley-tree-with-stochastic-resetting-32ud0mi3if
+78	16	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-a3zhrffh7ygv
+78	17	Non-linear diffusion with stochastic resetting	https://scispace.com/papers/non-linear-diffusion-with-stochastic-resetting-guqts80i8o5z
+78	18	Non-linear diffusion with stochastic resetting	https://scispace.com/papers/non-linear-diffusion-with-stochastic-resetting-1ptxofndbt
+78	19	Comparing the roles of time overhead and spatial dimensions on optimal resetting rate vanishing transitions, in Brownian processes with potential bias and stochastic resetting	https://scispace.com/papers/comparing-the-roles-of-time-overhead-and-spatial-dimensions-2s1bz63w
+78	20	First passage of a diffusing particle under stochastic resetting in bounded domains with spherical symmetry	https://scispace.com/papers/first-passage-of-a-diffusing-particle-under-stochastic-z37mob53899t
+79	1	Diffusion with two resetting points.	https://scispace.com/papers/diffusion-with-two-resetting-points-c43lxqx6mx
+79	2	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+79	3	Mirror transitions in diffusion with stochastic resetting confined on a ring	https://scispace.com/papers/mirror-transitions-in-diffusion-with-stochastic-resetting-ndlot6xipitk
+79	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+79	5	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+79	6	Diffusion with optimal resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-p9selhaxt9
+79	7	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-a3zhrffh7ygv
+79	8	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-387dp4liqj
+79	9	Spectral Duality and Reset-Neutral Distributions in Random Walks with Multi-Site Geometric Resetting	https://scispace.com/papers/spectral-duality-and-reset-neutral-distributions-in-random-7368uc68g6no
+79	10	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: experiments, theory and numerical tests	https://scispace.com/papers/optimal-mean-first-passage-time-of-a-brownian-searcher-with-hqhiz0ptj9
+79	11	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-1tchoo0bcf
+79	12	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-5s8kearsfq
+79	13	Optimal mean first-passage time of a Brownian searcher with resetting in one and two dimensions: Experiments, theory and numerical tests	https://scispace.com/papers/optimal-mean-first-passage-time-of-a-brownian-searcher-with-4fndkokwof
+79	14	Optimal mean first-passage time for a Brownian searcher subjected to resetting: experimental and theoretical results	https://scispace.com/papers/optimal-mean-first-passage-time-for-a-brownian-searcher-rd1vwr6raekn
+79	15	Spectral duality structures and the Fisher--Rao geometry of reset distributions	https://scispace.com/papers/spectral-duality-structures-and-the-fisher-rao-geometry-of-p1swkc25q1zs
+79	16	Separatrix structure and the geometry of reset distributions	https://scispace.com/papers/separatrix-structure-and-the-geometry-of-reset-distributions-pcx4345vmfny
+79	17	To reset or not to reset in a finite domain	https://scispace.com/papers/to-reset-or-not-to-reset-in-a-finite-domain-rj81vjp1ezpg
+79	18	To reset or not to reset in a finite domain: that is the question	https://scispace.com/papers/to-reset-or-not-to-reset-in-a-finite-domain-that-is-the-a1g55wq8cpbe
+79	19	Minimizing the Profligacy of Searches with Reset	https://scispace.com/papers/minimizing-the-profligacy-of-searches-with-reset-1dbh00xq9g
+79	20	Optimal resetting strategies for search processes in heterogeneous environments	https://scispace.com/papers/optimal-resetting-strategies-for-search-processes-in-287suykm44
+80	1	The P\'{o}lya and Sisyphus lattice random walks with resetting -- a first passage under restart approach	https://scispace.com/papers/the-p-o-lya-and-sisyphus-lattice-random-walks-with-resetting-3xrihogm7h
+80	2	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://scispace.com/papers/optimization-in-the-first-passage-problem-of-a-diffusion-nekt2amsp34w
+80	3	Mean-performance of sharp restart I: Statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-2ta3ky7y83
+80	4	Diffusions with Stochastic Resetting: Nonequilibrium Steady States and the Optimal Restart Rate	https://scispace.com/papers/diffusions-with-stochastic-resetting-nonequilibrium-steady-oyexu6snqamd
+80	5	Minimization of the expected first-passage time of a Brownian motion with Poissonian resetting	https://scispace.com/papers/minimization-of-the-expected-first-passage-time-of-a-0x4fqjzcim8e
+80	6	Mean-performance of sharp restart I: statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-3j7mesgfar
+80	7	Search processes with stochastic resetting and multiple targets	https://scispace.com/papers/search-processes-with-stochastic-resetting-and-multiple-snfwpx8ntr
+80	8	First Passage under Restart.	https://scispace.com/papers/first-passage-under-restart-59bs54cv2n
+80	9	Mean-performance of sharp restart I: Statistical roadmap	https://scispace.com/papers/mean-performance-of-sharp-restart-i-statistical-roadmap-f8w4v31lw7ub
+80	10	Escape of a lamb to safe haven in pursuit by a lion under restarts	https://scispace.com/papers/escape-of-a-lamb-to-safe-haven-in-pursuit-by-a-lion-under-ozgh24gy
+80	11	First Passage Under Restart	https://scispace.com/papers/first-passage-under-restart-dl0ozcfkzt7d
+80	12	Escape of a lamb to safe haven in pursuit by a lion under restarts	https://scispace.com/papers/escape-of-a-lamb-to-safe-haven-in-pursuit-by-a-lion-under-a6o662je
+80	13	Study of direct and inverse first-exit problems for drifted Brownian motion with Poissonian resetting	https://scispace.com/papers/study-of-direct-and-inverse-first-exit-problems-for-drifted-4yf25c2gt2k2
+80	14	First passage under stochastic resetting in an interval.	https://scispace.com/papers/first-passage-under-stochastic-resetting-in-an-interval-3g9kb4u4al
+80	15	Stochastic restarting with multiple restart conditions	https://scispace.com/papers/stochastic-restarting-with-multiple-restart-conditions-xrh7doooejkj
+80	16	First passage under stochastic resetting in an interval	https://scispace.com/papers/first-passage-under-stochastic-resetting-in-an-interval-y9kid1n67cvt
+80	17	Using Restart Sequences to Determine Beneficial First Passage Under Restart	https://scispace.com/papers/using-restart-sequences-to-determine-beneficial-first-3qs1hldm
+80	18	First-passage Brownian functionals with stochastic resetting	https://scispace.com/papers/first-passage-brownian-functionals-with-stochastic-resetting-1ccxsn05
+80	19	Markov Processes with Restart	https://scispace.com/papers/markov-processes-with-restart-19gtarlxky
+80	20	First Passage with Restart in Discrete Time: with applications to biased random walks on the half-line	https://scispace.com/papers/first-passage-with-restart-in-discrete-time-with-289kdke1eb
+81	1	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-a3zhrffh7ygv
+81	2	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-1tchoo0bcf
+81	3	First-passage time of a Brownian searcher with stochastic resetting to random positions	https://scispace.com/papers/first-passage-time-of-a-brownian-searcher-with-stochastic-5s8kearsfq
+81	4	Efficiency of a Stochastic Search with Punctual and Costly Restarts	https://scispace.com/papers/efficiency-of-a-stochastic-search-with-punctual-and-costly-uw2r4azyl2
+81	5	Optimal potentials for diffusive search strategies	https://scispace.com/papers/optimal-potentials-for-diffusive-search-strategies-9efw7qjekj7v
+81	6	Optimization in the First-passage Problem of a Diffusion with Poissonian Resetting	https://scispace.com/papers/optimization-in-the-first-passage-problem-of-a-diffusion-nekt2amsp34w
+81	7	Diffusion with Optimal Resetting	https://scispace.com/papers/diffusion-with-optimal-resetting-387dp4liqj
+81	8	Optimal potentials for diffusive search strategies	https://scispace.com/papers/optimal-potentials-for-diffusive-search-strategies-mt46enrxbb
+81	9	Nonstandard diffusion under Markovian resetting in bounded domains.	https://scispace.com/papers/nonstandard-diffusion-under-markovian-resetting-in-bounded-15ui3233
+81	10	First Order Transition for the Optimal Search Time of Lévy Flights with Resetting	https://scispace.com/papers/first-order-transition-for-the-optimal-search-time-of-levy-3v0467p3ba
+81	11	Random Search with Resetting: A Unified Renewal Approach	https://scispace.com/papers/random-search-with-resetting-a-unified-renewal-approach-3jjrqvylkb
+81	12	Optimal potentials for diffusive search strategies	https://scispace.com/papers/optimal-potentials-for-diffusive-search-strategies-4bgub0najl
+81	13	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-fnlji7ia2v98
+81	14	Abrupt transitions in the optimization of diffusion with distributed resetting	https://scispace.com/papers/abrupt-transitions-in-the-optimization-of-diffusion-with-67qxsadii7ku
+81	15	To reset or not to reset in a finite domain	https://scispace.com/papers/to-reset-or-not-to-reset-in-a-finite-domain-rj81vjp1ezpg
+81	16	Diffusion with two resetting points	https://scispace.com/papers/diffusion-with-two-resetting-points-30vu7f7zfg
+81	17	Comparison of jump and bridge resetting in diffusive search for a random target on the line and in space	https://scispace.com/papers/comparison-of-jump-and-bridge-resetting-in-diffusive-search-3awo1kue
+81	18	Nonstandard diffusion under Markovian resetting in bounded domains	https://scispace.com/papers/nonstandard-diffusion-under-markovian-resetting-in-bounded-3txgpyzp
+81	19	Intermittent random walks under stochastic resetting	https://scispace.com/papers/intermittent-random-walks-under-stochastic-resetting-1aw5w8wm9f
+81	20	Diffusive Search with spatially dependent Resetting	https://scispace.com/papers/diffusive-search-with-spatially-dependent-resetting-50lbdrebeo
+82	1	How many reset locations does it take to prescribe optimal rates?	https://www.alphaxiv.org/abs/2612.reset-locations-optimal-rates-first-passage
+82	2	How Many Optimal Resetting Rates Can a Y-Shaped Diffusion Have?	https://www.alphaxiv.org/abs/2612.optimal-resetting-rates-y-shaped-diffusion
+82	3	Diffusion with two resetting points	https://www.alphaxiv.org/abs/2311.11897
+82	4	Abrupt transitions in the optimization of diffusion with distributed resetting	https://www.alphaxiv.org/abs/2507.14483
+82	5	Approach to Steady-State in Nested Resetting Processes	https://www.alphaxiv.org/abs/2609.25252
+82	6	Optimal threshold resetting in collective diffusive search	https://www.alphaxiv.org/abs/2603.25338

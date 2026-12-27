@@ -1,0 +1,97 @@
+id	database	hits	query
+1	Exa	14	"The spatial cost of coexisting optimal Brownian resetting rates" Laguerre limit optimal
+2	Exa	14	"brownian-resetting-span" analytic answer D_m upper Gaussian
+3	Exa	14	"coexisting optimal" "resetting rates" spatial Brownian search asymptotic 2026
+4	Exa	14	"optimal rates" "distributed resetting" proof finite spatial cost Brownian θ(m²)
+5	Exa	14	Brownian stochastic resetting many global minimizers spatial cost multiple optimal rates site:zenodo.org
+6	Exa	14	"optimal resetting rates" coexistence Brownian first passage site:github.com
+7	Exa	14	number of coexisting optimal restart times Brownian search site:alphaxiv.org
+8	Exa	14	how many global minima Brownian resetting initial distribution site:arxiv.org
+9	Exa	14	distributed restart "quadrature" invent sites Brownian reset frequencies minimizing contact span site:github.com
+10	Exa	14	"multiple optimal" stochastic resetting Brownian minimum MFPT distribution resetting positions coexisting
+11	Exa	14	最优重置率 布朗运动 共存 位置 分布 空间 代价 渐近
+12	Exa	14	布朗重置 最优速率 多重极小值 共存 位置 比值 极限
+13	Exa	14	Brownsche Bewegung mehrere optimale Rücksetzraten Suchzeit Startverteilung diskret
+14	Exa	14	оптимальные скорости стохастического сброса броуновское движение несколько минимумов распределение
+15	Exa	14	site:research.luminaryoddities.org Brownian resetting "rates" distribution optimal rates minimizers span
+16	Exa	14	resetting "Laguerre" "optimal" Bessel zeros coexisting Brownian resetting rates 2026
+17	Exa	14	resetting rates coexistence spatial cost quadratic Aoireumhal Dm ratio conjecture Chinese proof
+18	Exa	14	number of minimizers MFPT Brownian restart discrete distribution k points theoretical estimates Lean 2026
+19	Exa	14	Laguerre interpolation multipoint extremal exponential mixture "optimal resetting" resetting to random positions
+20	Exa	14	generalized Gaussian quadrature derivative nodes Chebyshev systems exponent shifts Markov monotonic Gaussian nodes Laguerre
+21	Exa	14	Müntz Gaussian quadrature zeros Markov comparison theorem monotonicity exponents Karlin Studden total positivity
+22	Exa	14	Gauss quadrature extreme ratios simultaneous optimization exponential systems extremal nodes Markov Chebyshev
+23	Exa	14	“smallest interval” positive Gauss quadrature Chebyshev exponentials support containment eigenvalues Laguerre
+24	Exa	14	Laguerre Bessel first zero diameter of support truncated moment problem lower bound Laplace transforms sum of exponentials
+25	Exa	15	"resetting" "span" refractory "distributed resetting" minimum launch distances
+26	Exa	15	"optimal" resetting rates coexistence "waiting time" refractoriness sharp count spatial span
+27	Exa	15	"optimal resetting" "span" Laguerre asymptotic site ratio 2026
+28	Exa	15	"optimal resetting" "spatial cost" coexistence span Airy Bessel Brownian
+29	Exa	15	"mean first passage" "arbitrarily many" optimal "resetting" rates support ratio launch
+30	Exa	15	"resetting rates" "launch law" coexistence ratio cost prescribed refractory He Brownian
+31	Exa	15	"stochastic resetting" transition discontinuous refractory delays coexistence phase distributed compact support
+32	Exa	15	"Brownian" "resetting rates" "quadrature" optimal delay coexistence
+33	Exa	15	"resetting" "arbitrary" "coexisting" optimum reset rates spatial distribution smooth support
+34	Exa	15	"phase transitions" multiple optimal resetting rates distributed power law restart refractory cost
+35	Exa	15	site:github.com "resetting" "Airy" "span" Laguerre refractory
+36	Exa	15	site:github.com "distributed resetting" "inverse design" costs
+37	Exa	15	site:alphaxiv.org resetting coexisting rate Brownian launch wait multiple optima
+38	Exa	15	site:arxiv.org "resetting" "coexistence" launch distribution two resetting positions optimal
+39	Exa	15	"optimal resetting" "span" multiple rates distance optimal repeated minimizer waiting time
+40	Exa	15	"refractory" "optimal resetting" Brownian distributed law multiple optima rate transition bifurcation
+41	Exa	15	"capture time" optimal resetting multiple global minima reset location refractory penalty
+42	Exa	15	"resetting" "coexistence" "multiple" "cost" optimal rates site spacing
+43	Exa	15	布朗运动 重置速率 最优共存 多个重置位置 跨度 渐近 平均首次通过时间
+44	Exa	15	分布式重置 最优速率 共存 冷却 等待时间 距离 Laguerre 极小值
+45	Exa	15	ランダムリセット 最適 リセット率 共存 待機時間 ブラウン運動
+46	Exa	15	optimal stochastic restarting refractory return resetting over multiple positions MFPT Poisson minimizers spread spatial
+47	Exa	10	Papers resolving the spatial cost of coexisting optimal Brownian resetting rates for arbitrary numbers of launch sites, sharp minimal span coalescence and the two cluster endpoint balance
+48	Exa	10	Exact solution of the Brownian resetting span conjecture for m reset points, threshold D_m from a single flat contact and classification of minimizing layouts
+49	Exa	10	"Brownian resetting" "span" coexisting minimizers rate sites sharp largest smallest distance multiple global optima hitting time finite layouts Laguerre extremizer
+50	Exa	10	Rigorous proof of the optimal spatial ratio of initial positions for multiple globally minimizing Poisson rates of a first passage search critical multiplicity, self-consistent quadrature
+51	Exa	10	Poisson restarting optimal rates spatial coexistence cost classified via sharp generalized Laguerre quadrature and stationarity endpoint balance for Brownian hitting times
+52	Exa	10	site:github.com "brownian-resetting-span" m sites all m global proof or fork optimality layout
+53	Exa	10	site:github.com "distributed-resetting" global optimizer sites minimal scale ratio permitted supports Brownian resetting inverse
+54	Exa	10	site:zenodo.org "coexisting optimal" Brownian resetting span Laguerre minimal sites optimal reset rate first passage
+55	Exa	10	site:worldresearchstate.com stochastic resetting Brownian spatial cost many optimal rates single cluster extremal span
+56	Exa	10	site:arxiv.org optimal resetting rates coexistence classification of launch laws Laguerre zeros multiple minimal resetting times
+57	Exa	10	布朗重置 最优速率 多重共存 最小跨度 全部 m 点 构型 极值 拉盖尔 单簇 端点 平衡
+58	Exa	10	布朗重置 最优重置率 多重最优值 最小空间代价 全局证明 有限布点 端点条件 合并
+59	Exa	10	最優リセット率 複数の大域的最小値 ブラウン運動 拡散 再設定 点 空間比率 同時
+60	Exa	10	Сосуществование оптимальных скоростей стохастического сброса для броуновской частицы пространственный минимум точек полиномы Лагерра
+61	Exa	10	On extremal support ratios for quadrature rules of exponential polynomials with distribution-dependent weights, dilation condition, Hermite interpolation and Laguerre
+62	Exa	10	Generalized Gaussian quadrature monotone dependence of nodes under changes of exponents for exponential Chebyshev systems derivative formula min max location of extreme nodes
+63	Exa	10	An extremal problem for quadrature formulas in exponential spaces fixing the largest node or ratio using total positivity and shape of endpoint derivatives
+64	Exa	10	Gaussian quadrature rule with weight expected minimum distribution self consistency exponential contact least spread stochastic processes target FPT
+65	Exa	10	Müntz Gaussian quadrature monotonicity of nodes as exponents vary zeros comparison theorem maximal ratio of extreme abscissas Laplace transforms
+66	Exa	10	Mathematical papers giving the minimum ratio of extreme exponents of a discrete Laplace transform tangent to a rational function at m double points on the positive half-line
+67	Exa	10	Exponential polynomial Hermite interpolation majorants sharp endpoint balance total positivity principal representation extremal support logarithmic diameter
+68	Exa	10	Diffusion with distributed resetting 'optimal' 'number of sites' critical point coalescence lower bound solutions extremal law
+69	Exa	10	Preprints as of December 2026 on sharp support diameter bound for multiple equal optimal restart rates spatially distributed resetting independent launch positions
+70	SciSpace	20	Which mathematical papers determine the sharp spatial cost of coexisting optimal Brownian resetting rates on a half-line when all attempts start at independent draws from the same finite distribution?
+71	SciSpace	20	Has the exact threshold for three or more global minima of mean first-passage time under instantaneous Poisson resetting to random distances been obtained for all support sizes?
+72	SciSpace	20	Where is the minimal span for a prescribed number of simultaneous globally optimal rates of a one-dimensional Brownian search with stochastic restart calculated using coalescing minima?
+73	SciSpace	20	Which papers study global versus local coexistence at critical points in diffusion with stochastic resetting to multiple sites, and prove merger or nonattainment results for competing stationary branches?
+74	SciSpace	20	What is known about ratios of the largest to smallest exponents of discrete Laplace transforms with many points of contact with a rational function, including approximation by sums of exponentials?
+75	SciSpace	20	Which quadrature methods determine the extremal support or the least ratio of extreme support points in a truncated moment problem with exponential Chebyshev systems?
+76	SciSpace	20	How have principal representations and Chebyshev systems been used to minimize the ratio of extreme nodes in nonlinear generalized Gaussian quadrature with exponential test functions?
+77	SciSpace	20	Which results give the change of generalized Gaussian quadrature nodes with exponents in Müntz systems by positivity of minors and covariance inequalities?
+78	SciSpace	20	Which stochastic restart or diffusion problems have sharp bounds on multiple coexisting optimal rate thresholds involving Laguerre polynomials or inverse design of distributed resetting?
+79	SciSpace	20	Have the positions and weights of multiple resetting sites on the half-line been chosen to realize an optimal resetting transition at minimum distance ratio with continuous resetting distributions?
+80	SciSpace	20	Which sharp support bounds for multiple stationary contacts in first passage with Poisson restart follow from integral identities involving the first moment of the reset position distribution?
+81	SciSpace	20	What analytic results characterize global optimality for mean search time in reset diffusion using a distribution function bound, a moment balance or generalized quadrature?
+82	alphaXiv	6	Has the least spatial span for coexisting optimal Brownian resetting rates with an arbitrary number of sites been determined? Check partial results on the single-cluster and two-cluster comparison, compact distributions, and the connection to generalized Gaussian quadrature.
+83	GitHub code	0	"8.0618187645419395633864"
+84	GitHub code	0	"8.0618187645419"
+85	GitHub code	0	"coexisting optimal Brownian resetting"
+86	GitHub code	0	"Brownian resetting span"
+87	GitHub code	0	"布朗重置跨度"
+88	GitHub code	0	"端点平衡" "双簇"
+89	GitHub code	0	"三个全局最优重置率"
+90	GitHub code	0	"finite-layouts.zh-CN"
+91	GitHub code	0	"brownian-resetting-span"
+92	GitHub code	0	"multiple optimal Brownian resetting rates"
+93	GitHub code	0	"optimal rates" "distributed resetting" "Laguerre"
+94	GitHub code	0	"distributed-resetting" "fancy13513"
+95	GitHub code	0	"minimum spatial span" "resetting"
+96	GitHub code	0	"sharp span" "resetting rates"
