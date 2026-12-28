@@ -32,16 +32,24 @@ The finite comparison assumes the listed contact and balance conditions. It does
 
 ## Reproduction
 
-Use Python 3.10 or newer, Lean 4.28.0 and a built copy of [Mathlib v4.28.0](https://github.com/leanprover-community/mathlib4/tree/8f9d9cff6bd728b17a24e163c9402775d9e6a365) with its dependencies. Ensure all imported Mathlib modules, including Mathlib.Analysis.Real.Pi.Bounds, are available. The verification script itself performs no downloads.
+The verification uses Python 3.10 or newer, Lean 4.28.0 and a built copy of [Mathlib v4.28.0](https://github.com/leanprover-community/mathlib4/tree/8f9d9cff6bd728b17a24e163c9402775d9e6a365) with its dependencies. Include all imported modules, in particular `Mathlib.Analysis.Real.Pi.Bounds`. No verification script fetches dependencies.
 
-Run these commands on Linux from the extracted directory with the matching Lean compiler on PATH. Set MATHLIB_DIR to your own Mathlib checkout.
+Run from this directory on Linux with the toolchain on PATH. When using elan, run `export LEAN="$(elan which lean)"` here first so that the scripts use the selected compiler even when they change directories. Set `MATHLIB_DIR` to your local Mathlib checkout.
 
 ~~~sh
 sha256sum -c SHA256SUMS
 export MATHLIB_DIR=/absolute/path/to/mathlib4
-python3 -B verify.py
+work=$(mktemp -d)
+python3 -B verify.py --work "$work/objects"
+python3 -B audit/replay.py "$work/objects"
 ~~~
 
-The default command compiles project sources in dependency order in a temporary directory. It imports the root module, checks that the expected local declarations are present in the Lean environment and collects their axiom dependencies. See [the audit code](audit/CheckAxioms.lean.in) and [recorded result](audit/verification.txt). Each OK line lists a module, its source SHA-256 and the build's object SHA-256. The object hashes can vary between environments.
+The [build script](verify.py) needs a new directory for the objects. It checks the import graph, compiles all project modules in dependency order and runs the [axiom audit](audit/CheckAxioms.lean.in). Omit `--work` for a temporary build if separate replay is unnecessary. When a Mathlib build is split across directories, `EXTRA_MATHLIB_PATH` accepts additional colon-separated directories built from the same revision.
 
-The recorded run used incremental verification. The verifier rebuilt changed modules and reused existing objects only when their source, dependency hashes and object hashes matched its build records. The audit ran on the resulting 123-module set. It did not perform a separate full kernel replay. For an optional fresh kernel replay including imports use `LEAN_REPLAY=1 python3 -B verify.py`. This can be substantially more resource intensive.
+The [replay script](audit/replay.py) checks the source and object hashes against the build records. It then runs `leanchecker --verbose` on each module individually. Add `--jobs 2` to check two modules at a time. Each check replays the module’s declarations against its imports. It uses the installed Lean kernel and trusts the imported libraries. The optional `LEAN_REPLAY=1 python3 -B verify.py` also replays imported declarations from an empty environment and requires substantially more resources.
+
+## Verification record
+
+On 28 December 2026 UTC we completed a clean build of all 123 project modules, starting from an empty directory for the project objects. The [compiler and axiom log](audit/verification.txt) contains 167 individual reports. The aggregate audit checked 1,381 local declaration entries, including 1,143 theorem entries. These totals include generated declarations. The only axiom dependencies found were `propext`, `Quot.sound` and `Classical.choice`.
+
+The [per-module kernel replay](audit/kernel.txt) passed for the same 123 objects. Each `OK` line in the compiler log and each `PASS` line in the replay log gives the module name, source SHA-256 and object SHA-256. Object hashes can vary across installations. These checks cover the formal statements and do not establish the remaining analytic steps or historical priority.
